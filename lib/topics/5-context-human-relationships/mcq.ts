@@ -68,7 +68,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "attraction-biological-cognitive-social",
         strategy: "Cognitive mechanisms of attraction",
         question:
-          "Why did Montoya, Horton & Kirchner's (2008) meta-analysis conclude that *perceived* similarity predicts relationship satisfaction more strongly than *actual* similarity in established couples?",
+          "Why did Montoya, Horton & Kirchner's (2008) meta-analysis conclude that *perceived* similarity predicts attraction more strongly than *actual* similarity in existing relationships?",
         options: [
           "Actual personality similarity cannot be measured reliably with quantitative psychometric scales.",
           "Biological MHC dissimilarity automatically cancels out actual attitude similarity after one year.",
@@ -542,7 +542,7 @@ export const mcqPapers: Paper[] = [
           "Only British participants endured longer pain for closer relatives while Zulu participants helped everyone equally.",
           "Participants refused to hold the painful posture for anyone other than identical twins or parents.",
           "Persistence depended solely on monetary value and showed zero relationship to genetic relatedness.",
-          "Endurance increased linearly with genetic relatedness in both cultures, with high empathy toward close friends.",
+          "Endurance rose steadily (though not perfectly linearly) with genetic relatedness in both cultures, with high empathy toward close friends.",
         ],
         answerIndex: 3,
         hints: [
@@ -635,7 +635,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Across 23 large cities worldwide, Levine et al. (2001) measured non-emergency helping (dropped pen, hurt leg, blind pedestrian). Which pair of sociocultural variables best predicted higher helping rates?",
         options: [
-          "Lower national economic productivity (slower pace of life) and cultural norms of simpatía",
+          "Lower national economic productivity (purchasing power per capita) and cultural norms of simpatía",
           "Higher national GDP per capita and strict individualistic cultural values across Europe",
           "Larger city population density combined with high scores on explicit empathy questionnaires",
           "Higher temperatures year-round combined with mandatory secondary-school volunteering laws",
@@ -646,7 +646,7 @@ export const mcqPapers: Paper[] = [
           "Surprisingly, individualism–collectivism alone was NOT the strongest predictor.",
         ],
         explanation:
-          "Levine et al. (2001) found that countries with **lower economic productivity / slower pace of life** and cultural traditions emphasising **simpatía** (warm, friendly social harmony, e.g. Brazil, Costa Rica) showed much higher stranger helping than wealthier, faster-paced cities.",
+          "Levine et al. (2001) found that countries with **lower economic productivity (purchasing power per capita)** and cultural traditions emphasising **simpatía** (warm, friendly social harmony, e.g. Brazil, Costa Rica) showed much higher stranger helping than wealthier, faster-paced cities.",
       },
       {
         id: "5-context-human-relationships-m2-q07",
@@ -828,17 +828,17 @@ export const mcqPapers: Paper[] = [
           "What crucial refinement did Pettigrew & Tropp's (2006) meta-analysis of 515 studies add to Allport's original Contact Hypothesis?",
         options: [
           "Intergroup contact only reduces prejudice if all four optimal conditions are strictly satisfied simultaneously.",
-          "Contact still modestly reduces prejudice without all four conditions, mainly by lowering anxiety and raising empathy.",
+          "Contact still modestly reduces prejudice even when not all four optimal conditions are met.",
           "Intergroup contact increases prejudice in most workplace settings unless financial bonuses are offered.",
           "Allport's four conditions work for ethnic prejudice but fail completely for age, disability, or gender prejudice.",
         ],
         answerIndex: 1,
         hints: [
           "Did Pettigrew & Tropp treat Allport's 4 conditions as *strictly necessary* or as *facilitating* conditions?",
-          "Recall the two emotional mediators they identified (`r = −0.21` overall).",
+          "Recall the overall effect size they reported (`r = −0.21`).",
         ],
         explanation:
-          "Pettigrew & Tropp (2006) found a robust overall negative correlation between contact and prejudice ({{r = -0.21}}) across many target groups. Allport's four conditions significantly *amplified* the benefit, yet contact still reduced prejudice even when not all four were met — mediated chiefly by **reduced intergroup anxiety** and **increased empathy**.",
+          "Pettigrew & Tropp (2006) found a robust overall negative correlation between contact and prejudice ({{r = -0.21}}) across many target groups. Allport's four conditions significantly *amplified* the benefit, yet contact still reduced prejudice even when not all four were met — their follow-up meta-analysis (Pettigrew & Tropp, 2008) then identified **reduced intergroup anxiety** and **increased empathy** as the main mediators.",
       },
       {
         id: "5-context-human-relationships-m2-q15",
@@ -1030,7 +1030,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "prejudice-stereotyping-conflict",
         strategy: "HL Measurement: IAT Validity & Reliability",
         question:
-          "Based on Oswald et al.'s (2013) meta-analysis, what is the primary **Measurement** criticism of using a single Implicit Association Test (IAT) score to diagnose an individual's real-world prejudice?",
+          "Based on IAT psychometric research (including Oswald et al.'s 2013 meta-analysis), what is the primary **Measurement** criticism of using a single Implicit Association Test (IAT) score to diagnose an individual's real-world prejudice?",
         options: [
           "Participants can easily read the reaction-time algorithm and always score identically across sessions.",
           "Individual IAT scores show modest test–retest reliability and weak correlation with discriminatory behaviour.",
@@ -1043,7 +1043,7 @@ export const mcqPapers: Paper[] = [
           "Does a single person's IAT score stay rock-solid over weeks and strongly predict their hiring or social choices?",
         ],
         explanation:
-          "Oswald et al. (2013) found that individual IAT scores exhibit only **modest test–retest reliability** (`r ≈ 0.4–0.5`) and **weak predictive validity** for specific discriminatory acts, and may conflate personal bias with mere cultural awareness of stereotypes.",
+          "IAT research shows individual scores have only **modest test–retest reliability** (`r ≈ 0.4–0.5`), and Oswald et al. (2013) found **weak predictive validity** for specific discriminatory acts, and may conflate personal bias with mere cultural awareness of stereotypes.",
       },
       {
         id: "5-context-human-relationships-m3-q03",
@@ -1106,7 +1106,7 @@ export const mcqPapers: Paper[] = [
         options: [
           "Participant demand characteristics forced every girl in large schools to exaggerate test anxiety.",
           "Random allocation failed exclusively in European studies published after 2005.",
-          "Publication bias inflated estimated laboratory effect sizes relative to pre-registered field findings.",
+          "Publication bias likely inflated the estimated average stereotype-threat effect size.",
           "Working memory measurements were statistically impossible to administer to adolescents.",
         ],
         answerIndex: 2,
@@ -1414,7 +1414,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "prosocial-bystander-altruism",
         strategy: "Comparing all three smoke-room conditions (75% vs 38% vs 10%)",
         question:
-          "In Latané & Darley's (1968) smoke-filled room study, **38%** of participants sitting with two naive strangers reported smoke, compared with **75%** alone and only **10%** sitting with two passive confederates. Why did the naive-stranger condition sit between the other two?",
+          "In Latané & Darley's (1968) smoke-filled room study, someone reported the smoke in **38%** of groups of three naive participants, compared with **75%** alone and only **10%** sitting with two passive confederates. Why did the naive-stranger condition sit between the other two?",
         options: [
           "Naive strangers were instructed secretly by researchers to cough loudly and leave after one minute.",
           "Naive strangers still damped down alarm via mutual calm, yet occasional visible worry sometimes broke pluralistic ignorance.",
@@ -1763,7 +1763,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "maintenance-communication-breakdown",
         strategy: "Duck's psychological thresholds between phases",
         question:
-          "After months of privately tallying her partner's faults, Elena reaches the mental threshold 'I can't stand this anymore' and schedules a serious face-to-face conversation to confront her partner. Which transition in Duck's (1982) model has just occurred?",
+          "After months of privately tallying her partner's faults, Elena reaches the mental threshold 'I would be justified in withdrawing' and schedules a serious face-to-face conversation to confront her partner. Which transition in Duck's (1982) model has just occurred?",
         options: [
           "Moving from the Dyadic phase into the Social phase by announcing the breakup to relatives",
           "Moving from the Social phase into the Grave-Dressing phase by crafting a public narrative",
@@ -1772,11 +1772,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         hints: [
-          "Match the exact threshold *'I can't stand this anymore'* to Duck's I-D-S-G progression.",
+          "Match the exact threshold *'I would be justified in withdrawing'* to Duck's I-D-S-G progression.",
           "She has moved from private internal brooding to direct two-person confrontation.",
         ],
         explanation:
-          "Crossing the threshold **'I can't stand this anymore'** moves a dissatisfied partner out of private rumination (**Intrapsychic phase**) into direct confrontation and negotiation with the partner (**Dyadic phase**). Students frequently confuse this first threshold with the later Dyadic-to-Social threshold ('I would be justified in withdrawing' / 'I mean it').",
+          "Crossing the threshold **'I would be justified in withdrawing'** moves a dissatisfied partner out of private rumination (**Intrapsychic phase**) into direct confrontation and negotiation with the partner (**Dyadic phase**). Students frequently confuse this threshold with the earlier entry threshold into the Intrapsychic phase ('I can't stand this anymore') or the later Dyadic-to-Social threshold ('I mean it').",
       },
       {
         id: "5-context-human-relationships-m4-q13",
@@ -1907,7 +1907,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "maintenance-communication-breakdown",
         strategy: "Duck's (2007) updated Resurrection phase & non-linear looping",
         question:
-          "How did Duck's (2007) revision refine the original four-phase model of relationship dissolution to better reflect real-world **Change**?",
+          "How did Rollie & Duck's (2006) revision refine the original four-phase model of relationship dissolution to better reflect real-world **Change**?",
         options: [
           "It removed the Grave-Dressing phase entirely and claimed breakups end as soon as couples tell friends.",
           "It allowed couples to loop backward toward repair at earlier phases and added a fifth Resurrection phase of growth.",

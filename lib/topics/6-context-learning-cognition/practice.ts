@@ -614,7 +614,7 @@ export const practice: TopicPractice = {
             "Tie structural synaptic strengthening explicitly to durable biological **Change** underlying learning.",
           ],
           modelAnswer:
-            "Long-Term Potentiation embodies biological Change at the cellular level, first observed in rabbit hippocampal slices by Bliss & Lømo (1973). When presynaptic neurons fire at high frequency, abundant glutamate binds postsynaptic AMPA receptors, admitting sodium and strongly depolarizing the spine. That depolarization expels magnesium plugs blocking NMDA channels, permitting calcium influx that activates intracellular kinases. Consequently, neurons insert additional AMPA receptors into the membrane and enlarge dendritic spines, making future postsynaptic responses stronger and more sensitive.",
+            "Long-Term Potentiation embodies biological Change at the cellular level, first observed in the hippocampus of anaesthetized rabbits by Bliss & Lømo (1973). When presynaptic neurons fire at high frequency, abundant glutamate binds postsynaptic AMPA receptors, admitting sodium and strongly depolarizing the spine. That depolarization expels magnesium plugs blocking NMDA channels, permitting calcium influx that activates intracellular kinases. Consequently, neurons insert additional AMPA receptors into the membrane and enlarge dendritic spines, making future postsynaptic responses stronger and more sensitive.",
           markScheme: [
             {
               point: "Cites Hebbian/hippocampal context (Bliss & Lømo) and high-frequency presynaptic glutamate release.",
@@ -731,10 +731,10 @@ export const practice: TopicPractice = {
             "For Measurement: note the N = 1 case-study limit (low generalizability) and subjective, unblinded observational recording (experimenter bias).",
           ],
           modelAnswer:
-            "From an ethical Responsibility standpoint, Watson & Rayner gravely violated modern standards protecting vulnerable child participants: they deliberately conditioned lasting distress in a nine-month-old infant by clanging a steel bar behind his head, continued testing despite crying, and failed to extinguish or decondition his generalized fear before he left the hospital. From a Measurement perspective, although the study demonstrated stimulus generalization to furry objects, relying on a single infant (N = 1) prevents population generalizability, and qualitative filming without blinded raters introduced severe experimenter expectancy bias.",
+            "From an ethical Responsibility standpoint, Watson & Rayner gravely violated modern standards protecting vulnerable child participants: they deliberately conditioned lasting distress in an 11-month-old infant by clanging a steel bar behind his head, continued testing despite crying, and failed to extinguish or decondition his generalized fear before he left the hospital. From a Measurement perspective, although the study demonstrated stimulus generalization to furry objects, relying on a single infant (N = 1) prevents population generalizability, and qualitative filming without blinded raters introduced severe experimenter expectancy bias.",
           markScheme: [
             {
-              point: "Identifies deliberate psychological harm/distress inflicted on a vulnerable nine-month-old infant (Responsibility).",
+              point: "Identifies deliberate psychological harm/distress inflicted on a vulnerable 11-month-old infant (Responsibility).",
               keywords: ["vulnerable", "deliberately", "steel bar", "distress"],
             },
             {

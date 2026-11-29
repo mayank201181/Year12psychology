@@ -28,7 +28,7 @@ export const guide: TopicGuide = {
 
 ### 1. Localization of Function vs Distributed Neural Networks
 **Strict localization** argues that specific brain regions execute distinct functions, whereas **relative localization / distributed networks** recognizes that complex behaviours rely on dynamic circuits across interacting regions:
-- **Hippocampus** (medial temporal lobe): consolidates new explicit/declarative memories and builds spatial maps; bilateral damage produces severe anterograde amnesia (Case of **H.M.**, Milner & Scoville, 1957).
+- **Hippocampus** (medial temporal lobe): consolidates new explicit/declarative memories and builds spatial maps; bilateral damage produces severe anterograde amnesia (Case of **H.M.**, Scoville & Milner, 1957).
 - **Amygdala** (limbic system): evaluates emotional salience, threat detection, and fear conditioning, modulating how strongly emotional memories are consolidated via hippocampal links.
 - **Prefrontal Cortex (PFC)**: governs executive functions — working-memory updating, impulse inhibition, decision-making, and emotional regulation (illustrated historically by Phineas Gage and modern fMRI studies).
 - **Neuroimaging & Measurement**: **Structural MRI** captures high-resolution static anatomy (grey-matter volume, e.g. Maguire et al., 2000; Draganski et al., 2004), whereas **fMRI** tracks blood-oxygen-level-dependent (BOLD) haemodynamic changes to infer active regions during tasks (strong spatial resolution, ~1–2 s temporal lag, correlational rather than strictly causal).
@@ -222,7 +222,7 @@ Because sensory input far exceeds processing bandwidth, **selective attention** 
 
 - **Supporting evidence**:
   - **Serial Position Effect (Glanzer & Cunitz, 1966)**: participants recalling a 15-word list remember the earliest words (**primacy effect** — rehearsed into LTM) and the final words (**recency effect** — still active in STM). Inserting a 30-second counting distractor task eliminates the recency effect while leaving primacy intact, confirming separate STM and LTM stores.
-  - **Neuropsychological double dissociation**: **H.M. (Milner & Scoville, 1957)** had bilateral hippocampal removal, retaining normal STM digit span (~18 s) while losing the ability to consolidate new explicit LTM (anterograde amnesia); **Clive Wearing** similarly retained procedural piano skill despite devastated episodic LTM.
+  - **Neuropsychological double dissociation**: **H.M. (Scoville & Milner, 1957)** had bilateral hippocampal removal, retaining normal STM digit span (~18 s) while losing the ability to consolidate new explicit LTM (anterograde amnesia); **Clive Wearing** similarly retained procedural piano skill despite devastated episodic LTM.
 - **Limitations**: Overly passive and linear — treats STM as a single unitary box and overemphasizes rote maintenance rehearsal over meaningful elaborative encoding (Craik & Lockhart's Levels of Processing).
 
 ### 2. The Working Memory Model (Baddeley & Hitch, 1974; Baddeley, 2000)

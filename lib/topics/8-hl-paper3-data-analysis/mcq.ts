@@ -1029,7 +1029,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Under the NEW FA2027 IB Psychology guide, **HL Paper 3** runs **1h 45m**, carries **30 marks (`30%` of HL)**, and requires analysing an unseen **quantitative + qualitative** source packet contextualised in the HL Extensions (**Culture, Motivation, and Technology**).",
+          "Under the NEW FA2027 IB Psychology guide, **HL Paper 3** runs **1h 45m**, carries **30 marks (`30%` of HL)**, and requires analysing an unseen **quantitative + qualitative** source packet drawn from one HL Extension (**Culture, Motivation, or Technology**).",
         hints: [
           "Recall the FA2027 HL Paper 3 duration (`1h 45m`), mark total (`30`), weighting (`30%`), and mixed-method focus.",
         ],
@@ -1204,7 +1204,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Justify",
         guideRef: "paper3-exam-strategy",
         question:
-          "Source A shows a short 7-day spike in study minutes after introducing virtual XP badges (`d = 0.72`), which examiners suspect reflects a **novelty effect**. Which Q4 follow-up design best tests whether genuine motivational **Change** persists?",
+          "Source A shows a short 7-day spike in study minutes after introducing virtual XP badges (`d = 0.72`), which examiners suspect reflects a **novelty effect**. Which follow-up design best tests whether genuine motivational **Change** persists?",
         options: [
           "A single-day cross-sectional survey comparing Year 10 and Year 12 badge preferences.",
           "Increasing the 7-day sample from N = 40 to N = 400 using the exact same leaderboard.",
@@ -1250,7 +1250,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Justify",
         guideRef: "paper3-exam-strategy",
         question:
-          "Source A in a Paper 3 packet compared Singapore students (App X) with Swedish students (App Y), confounding culture and technology. What is the strongest **Q4 follow-up design** to disentangle Culture from Technology?",
+          "Source A in a Paper 3 packet compared Singapore students (App X) with Swedish students (App Y), confounding culture and technology. What is the strongest **follow-up design** to disentangle Culture from Technology?",
         options: [
           "Randomly allocate participants within both Singapore and Sweden to either App X or App Y (2 × 2 design).",
           "Test App X only in Singapore with triple the sample size and compute Spearman's rho.",
@@ -1342,7 +1342,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Justify",
         guideRef: "paper3-exam-strategy",
         question:
-          "When writing a **Paper 3 Q4 follow-up design** proposing a tightly controlled laboratory experiment to fix a correlational field survey's confounds, why should a top-band candidate include an explicit **trade-off**?",
+          "When writing a **follow-up design** proposing a tightly controlled laboratory experiment to fix a correlational field survey's confounds, why should a top-band candidate include an explicit **trade-off**?",
         options: [
           "Because IB rubrics forbid proposing experimental designs in response to survey source packets.",
           "Because acknowledging a trade-off proves the original study had zero methodological limitations.",
@@ -1351,7 +1351,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "No psychological method is flaw-free. Explicitly evaluating a realistic **trade-off** of your own Q4 design — e.g., gaining **Causality** via lab randomization at the cost of reduced **ecological validity** or higher longitudinal attrition — demonstrates sophisticated Level 3 IB evaluation.",
+          "No psychological method is flaw-free. Explicitly evaluating a realistic **trade-off** of your own follow-up design — e.g., gaining **Causality** via lab randomization at the cost of reduced **ecological validity** or higher longitudinal attrition — demonstrates sophisticated Level 3 IB evaluation.",
         hints: [
           "In methodology, fixing one weakness (like confounds) often introduces another tension — why does recognizing it earn top marks?",
           "Contrast internal validity (**Causality**) with ecological realism when moving from field surveys to controlled labs.",
@@ -1433,7 +1433,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "paper3-exam-strategy",
         question:
-          "In a Paper 3 Question 4 follow-up, a candidate tries to repair a study that recruited paid university psychology students using an unadapted English scale solely by proposing: *“Recruit 500 more volunteers from the same university pool.”* Why does this fail?",
+          "In a follow-up design task, a candidate tries to repair a study that recruited paid university psychology students using an unadapted English scale solely by proposing: *“Recruit 500 more volunteers from the same university pool.”* Why does this fail?",
         options: [
           "Because statistical software cannot run inferential tests once sample sizes exceed 500 participants.",
           "Because larger university samples automatically increase Type II error and hide real cultural gaps.",
@@ -1442,7 +1442,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Increasing `N` boosts statistical power (precision), **not** representativeness or construct validity! Adding `500` more volunteers from the same WEIRD pool on an unadapted scale simply creates a larger biased dataset. A common exam trap is writing 'use a bigger sample' in Q4 instead of fixing the underlying **Bias** (sampling frame) and **Measurement** (cultural adaptation) flaws.",
+          "Increasing `N` boosts statistical power (precision), **not** representativeness or construct validity! Adding `500` more volunteers from the same WEIRD pool on an unadapted scale simply creates a larger biased dataset. A common exam trap is writing 'use a bigger sample' in a follow-up design instead of fixing the underlying **Bias** (sampling frame) and **Measurement** (cultural adaptation) flaws.",
         hints: [
           "Ask whether multiplying `N` fixes a WEIRD sampling frame or an untranslated scale.",
           "Separate sample size (precision/power) from sampling bias and construct validity.",
@@ -1465,7 +1465,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Deliberately telling minors they rank in the 'bottom 10%' via covert algorithmic manipulation inflicts avoidable **psychological harm** (anxiety, self-efficacy damage) and relies on **deception** without informed consent, violating core **Responsibility** standards and requiring full debriefing and institutional ethics scrutiny. A frequent trap is focusing only on statistical quirks when Q3 explicitly probes ethical harm to minors.",
+          "Deliberately telling minors they rank in the 'bottom 10%' via covert algorithmic manipulation inflicts avoidable **psychological harm** (anxiety, self-efficacy damage) and relies on **deception** without informed consent, violating core **Responsibility** standards and requiring full debriefing and institutional ethics scrutiny. A frequent trap is focusing only on statistical quirks when a question explicitly probes ethical harm to minors.",
         hints: [
           "Consider both the participants' age (`15`) and the emotional effect of false 'bottom 10%' peer rankings.",
           "Identify which ethical principles under **Responsibility** are breached by deceptive social-comparison feedback.",
@@ -1479,7 +1479,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Design",
         guideRef: "paper3-exam-strategy",
         question:
-          "A Paper 3 within-subjects experiment gave all `40` students a paper reading comprehension test first and an AI-summarised reading test immediately second, finding lower AI scores (`p = 0.02`). Which Q4 design adjustment directly neutralises fatigue and practice order effects?",
+          "A Paper 3 within-subjects experiment gave all `40` students a paper reading comprehension test first and an AI-summarised reading test immediately second, finding lower AI scores (`p = 0.02`). Which design adjustment directly neutralises fatigue and practice order effects?",
         options: [
           "Replacing the experimental comparison with a cross-sectional correlation between age and reading speed.",
           "Counterbalancing condition order across participants using equivalent-difficulty reading passages.",
@@ -2317,7 +2317,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Identify",
         guideRef: "qualitative-coding-trustworthiness",
         question:
-          "Two analysts independently code a subset of `20` interviews on online peer tutoring, audit their inter-coder consistency, and ask an uninvolved colleague to scrutinize their coding decisions (**peer debriefing**). Which pillar is primarily strengthened?",
+          "Two analysts independently code a subset of `20` interviews on online peer tutoring, audit their inter-coder consistency, and keep a time-stamped **audit trail** of every coding decision. Which pillar is primarily strengthened?",
         options: [
           "Transferability, by describing the demographic background of all 20 tutoring sites.",
           "Statistical significance, by lowering the p-value below the Bonferroni threshold.",
@@ -2326,10 +2326,10 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Under Lincoln & Guba's pillars, **inter-coder consistency checks**, **peer debriefing**, and **audit trails** verify that analytical decisions are consistent, transparent, and traceable — primarily strengthening **dependability** (the qualitative counterpart to reliability). A common trap is assigning peer debriefing and coding consistency to transferability instead of dependability.",
+          "Under Lincoln & Guba's pillars, **inter-coder consistency checks** and **audit trails** verify that analytical decisions are consistent, transparent, and traceable — primarily strengthening **dependability** (the qualitative counterpart to reliability). A common trap is assigning coding consistency and audit trails to transferability instead of dependability.",
         hints: [
           "Which trustworthiness pillar parallels quantitative **reliability** (procedural consistency and traceability)?",
-          "Recall the three verification techniques paired with **dependability** in the guide table.",
+          "Recall which verification techniques Lincoln & Guba pair with **dependability**.",
         ],
       },
       {
@@ -2490,7 +2490,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Identify",
         guideRef: "paper3-exam-strategy",
         question:
-          "Under the NEW FA2027 IB Diploma Psychology syllabus, every unseen HL Paper 3 source packet is contextualised within which three HL Extension domains?",
+          "Under the NEW FA2027 IB Diploma Psychology syllabus, each unseen HL Paper 3 source packet is drawn from one of which three HL Extension domains?",
         options: [
           "Culture, Motivation, and Technology.",
           "Abnormal Psychology, Developmental Trauma, and Forensic Profiling.",
@@ -2499,7 +2499,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Every FA2027 HL Paper 3 unseen mixed-method source packet is anchored in the three HL Extensions — **Culture, Motivation, and Technology** — evaluated through the 6 Core Concepts. A common trap is confusing FA2027 HL Paper 3 with legacy optional essays (such as Abnormal Psychology) or the SL Contexts.",
+          "Every FA2027 HL Paper 3 unseen mixed-method source packet is anchored in one of the three HL Extensions — **Culture, Motivation, or Technology** — evaluated through the 6 Core Concepts. A common trap is confusing FA2027 HL Paper 3 with legacy optional essays (such as Abnormal Psychology) or the SL Contexts.",
         hints: [
           "Recall the three HL Extension pillars covered in Topic 7 and examined in unseen HL Paper 3 source packets.",
         ],
@@ -2516,14 +2516,14 @@ export const mcqPapers: Paper[] = [
         options: [
           "Question 1 proposes a longitudinal experiment, whereas Question 4 calculates descriptive statistics.",
           "Question 1 audits ethical consent with minors, whereas Question 4 summarises qualitative transcripts.",
-          "Question 1 extracts and interprets source findings, whereas Question 4 designs a follow-up repairing diagnosed flaws.",
+          "Question 1 explains one issue limiting interpretation of a source's data, whereas Question 4 evaluates a claim by synthesising at least three sources.",
           "Question 1 evaluates cross-cultural perspective, whereas Question 4 lists memorised textbook studies.",
         ],
         answerIndex: 2,
         explanation:
-          "Paper 3 progresses logically from **Q1** (extracting and interpreting exact statistics, trends, and themes directly from the sources) through **Q2** (methodological evaluation) and **Q3** (ethics & cultural/theoretical perspective) to **Q4** (justifying a concrete follow-up study that repairs earlier flaws). A common trap is writing design recommendations in Q1 or repeating Q1 data summaries instead of designing a study in Q4.",
+          "Paper 3 progresses logically from **Q1** (explaining one issue that limits interpretation of a source's data, 3 marks) through **Q2** (analysing one source's findings and stating a conclusion, 6 marks) and **Q3** (a research consideration such as credibility, bias or transferability, 6 marks) to **Q4** (synthesising at least three sources to evaluate a stated claim, 15 marks). A common trap is treating Q4 as a study-design task instead of a cross-source evaluation of the claim.",
         hints: [
-          "Trace the four-step arc of HL Paper 3 from reading the data first to repairing the study last.",
+          "Trace the four-step arc of HL Paper 3 from interpreting one source's data first to synthesising several sources last.",
         ],
       },
       {
@@ -2580,7 +2580,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Justify",
         guideRef: "paper3-exam-strategy",
         question:
-          "Before deploying an English intrinsic-motivation questionnaire in Nairobi and Osaka, a Q4 follow-up proposal specifies **independent back-translation** and **local pilot cognitive interviews**. What methodological flaw does this step directly prevent?",
+          "Before deploying an English intrinsic-motivation questionnaire in Nairobi and Osaka, a follow-up proposal specifies **independent back-translation** and **local pilot cognitive interviews**. What methodological flaw does this step directly prevent?",
         options: [
           "Type I error inflation caused by running a single independent-samples t-test.",
           "Longitudinal attrition caused by testing students over more than two academic terms.",
@@ -2672,7 +2672,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Examine",
         guideRef: "paper3-exam-strategy",
         question:
-          "A Paper 3 Question 4 follow-up proposes testing a new AI study-habit app with `14`-year-old students during school lessons. Which consent procedure satisfies IB ethical **Responsibility** standards?",
+          "A follow-up study proposes testing a new AI study-habit app with `14`-year-old students during school lessons. Which consent procedure satisfies IB ethical **Responsibility** standards?",
         options: [
           "Institutional approval, written parental/guardian informed consent, plain-language student assent, and penalty-free withdrawal.",
           "Verbal approval from the headteacher alone so students behave naturally without knowing they are studied.",
@@ -2727,7 +2727,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Bringing **Biological** (circadian/melatonin), **Cognitive** (attentional switching), and **Sociocultural** (peer norms) lenses together to explain one unseen Technology & Motivation scenario directly operationalizes the Core Concept of **Perspective** (central to Paper 3 Q3). A common trap is reducing Perspective solely to emic/etic culture while overlooking multi-level theoretical perspectives.",
+          "Bringing **Biological** (circadian/melatonin), **Cognitive** (attentional switching), and **Sociocultural** (peer norms) lenses together to explain one unseen Technology & Motivation scenario directly operationalizes the Core Concept of **Perspective**. A common trap is reducing Perspective solely to emic/etic culture while overlooking multi-level theoretical perspectives.",
         hints: [
           "Identify the three psychological approaches represented by melatonin disruption, attentional switching, and peer norms.",
           "Match multi-level theoretical synthesis to its exact FA2027 Core Concept.",
@@ -2750,7 +2750,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "When `42` **low-scoring** participants drop out disproportionately (**differential attrition**), the remaining `58` completers are already higher achievers, artificially lifting the Week 8 average even if individual learners barely improved — creating an illusion of positive **Change** (remedied in Q4 via **intention-to-treat** analysis). A common trap is treating longitudinal drop-out as harmless as long as `58` completers remain.",
+          "When `42` **low-scoring** participants drop out disproportionately (**differential attrition**), the remaining `58` completers are already higher achievers, artificially lifting the Week 8 average even if individual learners barely improved — creating an illusion of positive **Change** (addressed via **intention-to-treat** analysis). A common trap is treating longitudinal drop-out as harmless as long as `58` completers remain.",
         hints: [
           "Notice *which* learners dropped out (`42 low-scoring students`) before Week 8 averages were computed.",
           "Ask how removing the bottom 42% of scores changes the group mean even with zero true learning.",
@@ -2764,19 +2764,19 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Analyse",
         guideRef: "quantitative-descriptive-visual",
         question:
-          "Source A tests `3` study-app arms (`n = 50/arm`) against control at Bonferroni-adjusted `α = 0.017`: **Arm 1** `p = 0.006, d = 0.78, M = 74.2, Med = 74.0, SD = 6.1`; **Arm 2** `p = 0.014, d = 0.14, M = 70.1, Med = 69.8, SD = 15.0`; **Arm 3** `p = 0.032, d = 0.45, M = 79.0, Med = 65.0, SD = 21.4`. Which synthesis is sharpest?",
+          "Source A tests `3` study-app arms against control at Bonferroni-adjusted `α = 0.017` (Arms 1 and 3: `n = 50` per group; Arm 2, a district-wide rollout: `n = 600` per group): **Arm 1** `p = 0.0002, d = 0.78, M = 74.2, Med = 74.0, SD = 6.1`; **Arm 2** `p = 0.015, d = 0.14, M = 70.1, Med = 69.8, SD = 15.0`; **Arm 3** `p = 0.027, d = 0.45, M = 79.0, Med = 65.0, SD = 21.4`. Which synthesis is sharpest?",
         options: [
           "Arm 3 is the most effective intervention because its mean of 79.0 exceeds Arms 1 and 2.",
-          "Arm 1 combines adjusted significance with a clean large effect, while Arm 2 is trivial and Arm 3 is skewed and non-significant.",
+          "Arm 1 combines adjusted significance with a clean near-large effect, while Arm 2 is trivial and Arm 3 is skewed and non-significant.",
           "All three arms remain statistically significant because every p-value sits below the standard 0.05 cutoff.",
           "Arm 2 outperforms Arm 1 because its larger standard deviation indicates greater student improvement.",
         ],
         answerIndex: 1,
         explanation:
-          "**Arm 1** passes Bonferroni (`0.006 < 0.017`), shows symmetric consistency (`74.2 ≈ 74.0, SD = 6.1`), and achieves a near-large practical effect (`d = 0.78`). **Arm 2** passes `0.017` (`0.014`) yet is practically negligible (`d = 0.14 < 0.20`). **Arm 3** has an outlier-inflated mean (`79.0` vs median `65.0`, huge `SD = 21.4`) and **fails Bonferroni** (`0.032 > 0.017`). A common trap is picking Arm 3 for its highest mean (`79.0`) or forgetting the `0.017` cutoff.",
+          "**Arm 1** passes Bonferroni (`0.0002 < 0.017`), shows symmetric consistency (`74.2 ≈ 74.0, SD = 6.1`), and achieves a near-large practical effect (`d = 0.78`). **Arm 2** passes `0.017` (`0.015`) only because of its very large sample (`n = 600` per group), yet is practically negligible (`d = 0.14 < 0.20`). **Arm 3** has an outlier-inflated mean (`79.0` vs median `65.0`, huge `SD = 21.4`) and **fails Bonferroni** (`0.027 > 0.017`). A common trap is picking Arm 3 for its highest mean (`79.0`) or forgetting the `0.017` cutoff.",
         hints: [
           "Check each arm against THREE filters: Bonferroni `α = 0.017`, Cohen's `d` (`< 0.20` negligible), and skew (`Mean` vs `Median`).",
-          "Look closely at Arm 3's `Mean = 79.0` vs `Median = 65.0` and `p = 0.032` vs `0.017`.",
+          "Look closely at Arm 3's `Mean = 79.0` vs `Median = 65.0` and `p = 0.027` vs `0.017`.",
         ],
       },
       {
@@ -2787,7 +2787,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Design",
         guideRef: "paper3-exam-strategy",
         question:
-          "In Paper 3 Question 4, a candidate proposes running a randomized controlled trial of AI writing scaffolds first, followed by purposive interviews with both high-gain and low-gain outliers to unpack wide score dispersion. What is this design called, and why is it strong?",
+          "In a follow-up design task, a candidate proposes running a randomized controlled trial of AI writing scaffolds first, followed by purposive interviews with both high-gain and low-gain outliers to unpack wide score dispersion. What is this design called, and why is it strong?",
         options: [
           "A covert naturalistic observation, eliminating demand characteristics across classrooms.",
           "A cross-sectional correlational survey, maximizing r² without manipulating variables.",
@@ -2796,7 +2796,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Running Phase 1 quantitative testing first and then using Phase 2 purposive qualitative interviews to explain *why* quantitative outcomes or large SDs occurred is an **explanatory sequential mixed-method design** — a gold-standard Q4 strategy that pairs causal rigour with emic meaning. A common trap is confusing mixed-method sequential designs with pure observation or meta-analysis.",
+          "Running Phase 1 quantitative testing first and then using Phase 2 purposive qualitative interviews to explain *why* quantitative outcomes or large SDs occurred is an **explanatory sequential mixed-method design** — a gold-standard follow-up strategy that pairs causal rigour with emic meaning. A common trap is confusing mixed-method sequential designs with pure observation or meta-analysis.",
         hints: [
           "Notice the two-phase sequence: Quantitative RCT first, then Qualitative interviews to *explain* the numerical results.",
           "Match this exact two-phase architecture to its standard mixed-methods name.",
@@ -2833,7 +2833,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Justify",
         guideRef: "paper3-exam-strategy",
         question:
-          "In a Paper 3 experiment testing an AI essay coach, the app's lead developer personally grades all student essays while knowing which scripts used her product, reporting `d = 0.92`. Which Q4 safeguard best resolves this **Bias**?",
+          "In a Paper 3 experiment testing an AI essay coach, the app's lead developer personally grades all student essays while knowing which scripts used her product, reporting `d = 0.92`. Which safeguard best resolves this **Bias**?",
         options: [
           "Replacing essay grading with an unpiloted Likert self-report asking students if they felt smarter.",
           "Doubling the sample size while allowing the same developer to continue scoring all scripts.",
@@ -2879,7 +2879,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Apply",
         guideRef: "paper3-exam-strategy",
         question:
-          "Suppose a Q4 randomized controlled trial demonstrates that an autonomy-supportive digital study guide substantially improves exam readiness (`d = 0.74, p < 0.001`) relative to a plain control guide. Which **Responsibility** step should follow trial completion?",
+          "Suppose a follow-up randomized controlled trial demonstrates that an autonomy-supportive digital study guide substantially improves exam readiness (`d = 0.74, p < 0.001`) relative to a plain control guide. Which **Responsibility** step should follow trial completion?",
         options: [
           "Keep control participants unaware of their group assignment permanently to preserve ecological validity.",
           "Debrief all participants transparently and offer control-group students post-trial access to the effective guide.",
@@ -2888,7 +2888,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "When an educational trial discovers a clearly beneficial learning tool (`d = 0.74`), ethical **Responsibility** calls for transparent **debriefing** and **post-trial waitlist equity** — giving control-group students access to the beneficial study guide so they are not academically disadvantaged by random allocation. A common trap is forgetting post-trial fairness toward control participants in Q4 ethics.",
+          "When an educational trial discovers a clearly beneficial learning tool (`d = 0.74`), ethical **Responsibility** calls for transparent **debriefing** and **post-trial waitlist equity** — giving control-group students access to the beneficial study guide so they are not academically disadvantaged by random allocation. A common trap is forgetting post-trial fairness toward control participants in follow-up ethics.",
         hints: [
           "Think about fairness toward the students randomly placed in the less effective control condition once the study ends.",
           "Combine transparent **debriefing** with equitable post-trial access.",
@@ -2948,7 +2948,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "paper3-exam-strategy",
         question:
-          "Which quality most decisively elevates an HL Paper 3 **Question 4** follow-up design from a mid-band response to top-band examiner standard?",
+          "Which quality most decisively elevates a follow-up study design (an extension task beyond the four Paper 3 questions) from a mid-band response to top-band examiner standard?",
         options: [
           "Proposing a bigger sample size without altering the original study's flawed variables or sampling frame.",
           "Reciting three memorised textbook studies from Core Foundations without modifying the unseen packet's design.",
@@ -2957,9 +2957,9 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Top-band Paper 3 Q4 designs **target the exact limitations diagnosed earlier** in the source packet, specifying matched sampling, operationalized variables/controls, rigour checks (stats or trustworthiness), ethical **Responsibility**, and **one realistic remaining trade-off** (showing Level 3 maturity). A common trap is claiming a new design is 'completely bias-free' or merely suggesting 'use a bigger sample'.",
+          "Top-band follow-up designs **target the exact limitations diagnosed earlier** in the source packet, specifying matched sampling, operationalized variables/controls, rigour checks (stats or trustworthiness), ethical **Responsibility**, and **one realistic remaining trade-off** (showing Level 3 maturity). A common trap is claiming a new design is 'completely bias-free' or merely suggesting 'use a bigger sample'.",
         hints: [
-          "Recall the four Q4 blueprint pillars from the guide — including the hallmark of Level 3 methodological maturity at the end.",
+          "Recall the follow-up design blueprint pillars — including the hallmark of Level 3 methodological maturity at the end.",
           "Eliminate any option promising a 'flawless' study or simply enlarging `N`.",
         ],
       },

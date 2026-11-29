@@ -300,7 +300,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "hl-culture-emic-etic",
         strategy: "Chiao et al. (2009) cultural neuroscience",
         question:
-          "Chiao et al. (2009) scanned bicultural and monocultural adults while making general vs contextual self-judgements. What key **Perspective** insight did their findings add beyond simple East-vs-West country comparisons?",
+          "Chiao et al. (2009) scanned Japanese and Caucasian-American adults while making general vs contextual self-judgements. What key **Perspective** insight did their findings add beyond simple East-vs-West country comparisons?",
         options: [
           "Neural self-representation depends exclusively on native spoken language grammar",
           "Endorsed individualistic vs collectivistic values predicted mPFC activity beyond nationality",
@@ -1108,7 +1108,7 @@ export const mcqPapers: Paper[] = [
           "To force the correlation between smartphones and depression to exceed r = −0.50",
           "To convert qualitative teen interview transcripts into fMRI activation maps",
           "To ensure participants were randomly allocated to screen-free homes for five years",
-          "To test hundreds of thousands of valid analytical choices and prevent researcher cherry-picking",
+          "To test tens of thousands of valid analytical choices and prevent researcher cherry-picking",
         ],
         answerIndex: 3,
         hints: [
@@ -2486,18 +2486,18 @@ export const mcqPapers: Paper[] = [
         question:
           "In Ophir, Nass, and Wagner's (2009) laboratory experiments comparing Heavy Media Multitaskers (HMMs) and Light Media Multitaskers (LMMs), what specific cognitive-control deficits did HMMs exhibit?",
         options: [
-          "HMMs reacted faster on rule switches yet forgot every single blue rectangle immediately",
-          "HMMs ignored red distractors effortlessly yet failed to recognize printed alphabet letters",
-          "HMMs struggled to filter irrelevant red distractors and carried lingering prior rule sets across switches",
+          "HMMs reacted faster on rule switches yet forgot every single red target rectangle immediately",
+          "HMMs ignored blue distractors effortlessly yet failed to recognize printed alphabet letters",
+          "HMMs struggled to filter irrelevant blue distractors and carried lingering prior rule sets across switches",
           "HMMs outperformed LMMs on both filtering and task switching once smartphone alerts were muted",
         ],
         answerIndex: 2,
         hints: [
-          "Recall the two laboratory paradigms in Ophir et al. (2009): tracking blue while ignoring red rectangles, and switching between letter and number rules.",
+          "Recall the two laboratory paradigms in Ophir et al. (2009): tracking red while ignoring blue rectangles, and switching between letter and number rules.",
           "Did Heavy Media Multitaskers filter irrelevant information better or worse than Light Media Multitaskers?",
         ],
         explanation:
-          "Contrary to the 'digital native' myth, **Ophir et al. (2009)** found that **Heavy Media Multitaskers** were more disrupted by irrelevant red rectangles and incurred larger **task-switching reaction-time costs** on letter–number shifts because previous rule sets lingered in working memory. Selecting superior HMM switching reflects the textbook misconception that frequent multitasking trains attentional control.",
+          "Contrary to the 'digital native' myth, **Ophir et al. (2009)** found that **Heavy Media Multitaskers** were more disrupted by irrelevant blue rectangles and incurred larger **task-switching reaction-time costs** on letter–number shifts because previous rule sets lingered in working memory. Selecting superior HMM switching reflects the textbook misconception that frequent multitasking trains attentional control.",
       },
       {
         id: "7-hl-extensions-m6-q04",
@@ -2751,7 +2751,7 @@ export const mcqPapers: Paper[] = [
           "After reading Ophir, Nass, and Wagner (2009), a school board announces: 'This study proves switching between media streams damaged our teenagers' attentional filters.' Which causal critique exposes why this announcement overreaches?",
         options: [
           "Ophir et al. randomly assigned high-schoolers to six months of forced media switching",
-          "Heavy Media Multitaskers actually scored higher on filtering red rectangles than Light Multitaskers",
+          "Heavy Media Multitaskers actually scored higher on filtering out blue distractor rectangles than Light Multitaskers",
           "Pre-existing distractibility may drive people to seek multiple streams (self-selection / reverse causality)",
           "Reaction times measured in milliseconds cannot detect differences in working-memory switching costs",
         ],

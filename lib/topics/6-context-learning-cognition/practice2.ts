@@ -385,11 +385,11 @@ export const morePapers: Paper[] = [
         question:
           "Explain **Roediger & Karpicke's (2006) testing effect** — including the contrast between 5-minute and 1-week recall — and explain how **spaced repetition (Cepeda et al., 2006)** counters the metacognitive **Bias** fostered by passive rereading.",
         hints: [
-          "State the crossover: rereading slightly edges out testing at 5 minutes (~81% vs 75%), yet testing vastly beats rereading at 1 week (~61% vs 40%).",
+          "State the crossover: rereading beats repeated testing at 5 minutes (~83% vs 71%), yet testing vastly beats rereading at 1 week (~61% vs 40%).",
           "Explain the illusion of fluency (metacognitive Bias) and why spacing introduces productive slight forgetting + repeated retrieval/LTP sleep cycles.",
         ],
         modelAnswer:
-          "Roediger & Karpicke (2006) demonstrated that actively retrieving studied passages from memory dramatically slows long-term forgetting compared with passive repeated reading. Although rereaders held a slight advantage on an immediate five-minute test (~81% versus ~75%), retrieval learners far outperformed them after one week (~61% versus ~40%) because effortful reconstruction strengthens durable retrieval routes. Passive rereading feels smooth and familiar during study, fostering a metacognitive Bias known as the illusion of fluency that tricks learners into overpredicting delayed exam performance. Spaced repetition (Cepeda et al., 2006) breaks that illusion by distributing practice across days, allowing slight inter-session forgetting that forces effortful retrieval alongside intervening slow-wave sleep LTP consolidation.",
+          "Roediger & Karpicke (2006) demonstrated that actively retrieving studied passages from memory dramatically slows long-term forgetting compared with passive repeated reading. Although rereaders held an advantage on an immediate five-minute test (~83% versus ~71%), retrieval learners far outperformed them after one week (~61% versus ~40%) because effortful reconstruction strengthens durable retrieval routes. Passive rereading feels smooth and familiar during study, fostering a metacognitive Bias known as the illusion of fluency that tricks learners into overpredicting delayed exam performance. Spaced repetition (Cepeda et al., 2006) breaks that illusion by distributing practice across days, allowing slight inter-session forgetting that forces effortful retrieval alongside intervening slow-wave sleep LTP consolidation.",
         markScheme: [
           {
             point:
@@ -398,8 +398,8 @@ export const morePapers: Paper[] = [
           },
           {
             point:
-              "States the 5-minute vs 1-week crossover pattern accurately (~81% vs 75% immediately; ~40% vs 61% at one week).",
-            keywords: ["81%", "61%", "40%"],
+              "States the 5-minute vs 1-week crossover pattern accurately (~83% vs 71% immediately; ~40% vs 61% at one week).",
+            keywords: ["83%", "61%", "40%"],
           },
           {
             point:

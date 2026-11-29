@@ -868,7 +868,7 @@ export const morePapers: Paper[] = [
         hints: [
           "Respect FA2027 IA structure: hypothetical design within 2,200 words, no participant data collection, ≥ 5-item appendix instrument.",
           "Justify purposive sampling and build ≥ 5 neutral open-ended prompts opening with rapport warm-ups plus neutral probes.",
-          "Choose inductive or deductive thematic analysis and name two concrete HL qualitative trustworthiness checks (e.g. member checking, reflexivity, thick description, audit trail, researcher triangulation).",
+          "Choose inductive or deductive thematic analysis and name two concrete qualitative trustworthiness checks (e.g. member checking, reflexivity, thick description, audit trail, researcher triangulation).",
           "Tailor ethics specifically to minors: parental consent + assent, confidentiality (not anonymity), right to withdraw, and wellbeing support.",
         ],
         modelAnswer:

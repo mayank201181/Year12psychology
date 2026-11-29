@@ -454,7 +454,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "problem-solving-environmental-cognition",
         question:
-          "[HL] Longitudinal early-enrichment programmes such as the Abecedarian Project and unconditional income-support trials report measurable executive-function gains among children from low-income households. Which FA2027 Core Concept conclusion does this evidence best substantiate?",
+          "[HL] Longitudinal early-enrichment programmes such as the Abecedarian Project and unconditional income-support trials report measurable cognitive or brain-development gains among children from low-income households. Which FA2027 Core Concept conclusion does this evidence best substantiate?",
         options: [
           "Socioeconomic gaps reflect immutable genetic ceilings resistant to policy",
           "Neurocognitive Change is achievable because poverty risks are modifiable",
@@ -570,7 +570,7 @@ export const mcqPapers: Paper[] = [
           "What happened (or failed to happen) after researchers conditioned Albert to cry at furry objects?",
         ],
         explanation:
-          "Watson & Rayner deliberately induced distress in a 9-month-old infant, did not halt despite obvious crying, and never deconditioned his fear before Albert left the hospital — violating protection from psychological harm, informed withdrawal, and debriefing (**Responsibility**).",
+          "Watson & Rayner deliberately induced distress in an 11-month-old infant, did not halt despite obvious crying, and never deconditioned his fear before Albert left the hospital — violating protection from psychological harm, informed withdrawal, and debriefing (**Responsibility**).",
       },
       {
         id: "6-context-learning-cognition-m2-q05",
@@ -672,7 +672,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "problem-solving-environmental-cognition",
         question:
-          "According to Schmader & Johns's (2003) integrated process model, through which immediate cognitive pathway does stereotype threat depress performance on challenging problem-solving tests?",
+          "According to Schmader, Johns & Forbes's (2008) integrated process model, through which immediate cognitive pathway does stereotype threat depress performance on challenging problem-solving tests?",
         options: [
           "It erases semantic facts permanently from cortical long-term memory stores",
           "It eliminates visual acuity so examinees misread printed exam equations",
@@ -685,7 +685,7 @@ export const mcqPapers: Paper[] = [
           "What happens to working memory when part of it is occupied worrying about confirming a negative stereotype?",
         ],
         explanation:
-          "Schmader & Johns (2003) showed that physiological stress, vigilance, and active suppression of anxious thoughts siphon off **working-memory capacity**, leaving insufficient executive bandwidth for complex reasoning.",
+          "Schmader & Johns (2003) showed that reduced working-memory capacity mediates stereotype-threat deficits, and Schmader, Johns & Forbes (2008) proposed that physiological stress, vigilance, and active suppression of anxious thoughts siphon off **working-memory capacity**, leaving insufficient executive bandwidth for complex reasoning.",
       },
       {
         id: "6-context-learning-cognition-m2-q10",
@@ -1290,11 +1290,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         hints: [
-          "Think about generalizing invasive animal-slice electrophysiology to complex human semantic studying.",
+          "Think about generalizing invasive animal electrophysiology to complex human semantic studying.",
           "Which ethical framework governs animal experimentation in IB Psychology?",
         ],
         explanation:
-          "Moving from anesthetized rabbit hippocampal slices to human academic learning requires evaluating cross-species generalization/**Causality** alongside **Responsibility** under the **3Rs** (Replacement, Reduction, Refinement) of animal ethics.",
+          "Moving from recordings in anaesthetized rabbits' hippocampi to human academic learning requires evaluating cross-species generalization/**Causality** alongside **Responsibility** under the **3Rs** (Replacement, Reduction, Refinement) of animal ethics.",
       },
       {
         id: "6-context-learning-cognition-m3-q16",
@@ -1637,7 +1637,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Explain",
         guideRef: "neurobiology-memory-cognitive-load",
         question:
-          "In Roediger & Karpicke (2006), repeated reading slightly edged out retrieval practice on an *immediate* 5-minute test (~81% vs ~75%), yet fell far behind one week later (~40% vs ~61%). What does this time-delay crossover reveal about revision strategies?",
+          "In Roediger & Karpicke (2006), repeated reading outperformed repeated retrieval practice on an *immediate* 5-minute test (~83% vs ~71%), yet fell far behind one week later (~40% vs ~61%). What does this time-delay crossover reveal about revision strategies?",
         options: [
           "Retrieval practice damages short-term reading comprehension permanently",
           "Rereading works only when learners also highlight every paragraph twice",
@@ -1646,11 +1646,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         hints: [
-          "Compare how much each group *forgot* between 5 minutes and 1 week (81%→40% vs 75%→61%).",
+          "Compare how much each group *forgot* between 5 minutes and 1 week (83%→40% vs 71%→61%).",
           "Why does a quick boost right after rereading trick students preparing for delayed exams?",
         ],
         explanation:
-          "Rereading creates transient surface fluency that aids a 5-minute quiz but decays steeply over a week (81% → 40%), whereas effortful **retrieval practice** dramatically slows forgetting (75% → 61%) by strengthening retrieval routes. Judging a study technique solely by immediate post-study ease fuels the **illusion of fluency (Bias)**.",
+          "Rereading creates transient surface fluency that aids a 5-minute quiz but decays steeply over a week (83% → 40%), whereas effortful **retrieval practice** dramatically slows forgetting (71% → 61%) by strengthening retrieval routes. Judging a study technique solely by immediate post-study ease fuels the **illusion of fluency (Bias)**.",
       },
       {
         id: "6-context-learning-cognition-m4-q11",
@@ -2225,7 +2225,7 @@ export const mcqPapers: Paper[] = [
         question:
           "[HL] Because invasive hippocampal LTP electrode recordings cannot ethically be performed on healthy adolescents, how do cognitive neuroscientists strengthen **Causality** and **Measurement** when linking cellular plasticity to human classroom learning?",
         options: [
-          "By assuming rabbit slice recordings transfer directly to human essay writing",
+          "By assuming rabbit hippocampal recordings transfer directly to human essay writing",
           "By triangulating human neuroimaging and sleep-EEG data with controlled trials",
           "By replacing randomized classroom retention studies with animal maze tasks",
           "By removing control groups from revision experiments to boost sample size",
@@ -2236,7 +2236,7 @@ export const mcqPapers: Paper[] = [
           "Which non-invasive human methods pair with animal cellular models to test sleep consolidation and retrieval learning?",
         ],
         explanation:
-          "Extrapolating rodent cellular LTP to human studying requires converging **non-invasive human neuroimaging**, **sleep-EEG replay studies** (Diekelmann & Born, 2010), and **randomized behavioural retention experiments** (**Measurement & Perspective**). Assuming rabbit slices generalize directly ignores cross-species biological reductionism.",
+          "Extrapolating animal cellular LTP to human studying requires converging **non-invasive human neuroimaging**, **sleep-EEG replay studies** (Diekelmann & Born, 2010), and **randomized behavioural retention experiments** (**Measurement & Perspective**). Assuming rabbit recordings generalize directly ignores cross-species biological reductionism.",
       },
       {
         id: "6-context-learning-cognition-m5-q16",

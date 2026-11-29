@@ -210,13 +210,13 @@ export const morePapers: Paper[] = [
         strategy: "Compute equal-n SD_pooled, Cohen's d, classify magnitude, and test α = 0.05 vs α = 0.01",
         marks: 4,
         question:
-          "In a randomized cross-cultural Motivation experiment (`n₁ = 32, n₂ = 32`), students reading culturally relevant peer stories score `M₁ = 69.0 (SD₁ = 6.0)` while generic-story controls score `M₂ = 61.0 (SD₂ = 8.0)`, with two-tailed `p = 0.014`. Calculate the equal-`n` **pooled standard deviation** and **Cohen's `d`**, classify its practical magnitude, and state the statistical decision at both **`α = 0.05`** and **`α = 0.01`**.",
+          "In a randomized cross-cultural Motivation experiment (`n₁ = 11, n₂ = 11`), students reading culturally relevant peer stories score `M₁ = 69.0 (SD₁ = 6.0)` while generic-story controls score `M₂ = 61.0 (SD₂ = 8.0)`, with two-tailed `p = 0.014`. Calculate the equal-`n` **pooled standard deviation** and **Cohen's `d`**, classify its practical magnitude, and state the statistical decision at both **`α = 0.05`** and **`α = 0.01`**.",
         hints: [
           "First average the *variances* (`6² = 36` and `8² = 64`), then take the square root to get `SD_pooled ≈ 7.07`.",
           "Divide `M₁ − M₂ = 8.0` by `7.07` for Cohen's `d`, compare `|d|` with `0.80`, and compare `p = 0.014` separately against `0.05` and `0.01`.",
         ],
         modelAnswer:
-          "For equal group sizes (`n = 32` each), average both variances before taking the square root: {{SD_\"pooled\" = sqrt((6^2 + 8^2) / 2) = sqrt((36 + 64) / 2) = sqrt(50) ≈ 7.07}}. Dividing the `8.0`-point mean advantage by `SD_pooled` yields {{d = (69.0 - 61.0) / 7.07 ≈ 1.13}}. Under Cohen's benchmarks (`0.2` small, `0.5` medium, `0.8` large), **`d = 1.13`** represents a **large** practical effect exceeding one full standard deviation. Inferentially, at **`α = 0.05`** the finding is statistically significant (`0.014 < 0.05`), so analysts **reject `H₀`**; however, at the stricter **`α = 0.01`** cutoff (`0.014 >= 0.01`), analysts must **fail to reject `H₀`**.",
+          "For equal group sizes (`n = 11` each), average both variances before taking the square root: {{SD_\"pooled\" = sqrt((6^2 + 8^2) / 2) = sqrt((36 + 64) / 2) = sqrt(50) ≈ 7.07}}. Dividing the `8.0`-point mean advantage by `SD_pooled` yields {{d = (69.0 - 61.0) / 7.07 ≈ 1.13}}. Under Cohen's benchmarks (`0.2` small, `0.5` medium, `0.8` large), **`d = 1.13`** represents a **large** practical effect exceeding one full standard deviation. Inferentially, at **`α = 0.05`** the finding is statistically significant (`0.014 < 0.05`), so analysts **reject `H₀`**; however, at the stricter **`α = 0.01`** cutoff (`0.014 >= 0.01`), analysts must **fail to reject `H₀`**.",
         markScheme: [
           {
             point: "Computes equal-n pooled SD accurately: sqrt((36 + 64)/2) = sqrt(50) ≈ 7.07.",
@@ -775,7 +775,7 @@ export const morePapers: Paper[] = [
         strategy: "Full Paper 3 Q4 blueprint repairing self-selection, 6-day novelty, missing qualitative voice, ethics, and trade-off",
         marks: 6,
         question:
-          "**HL Paper 3 Q4 Task:** An unseen packet found a `6`-day spike in study minutes (`d = 0.78`) when Year 12 volunteers self-selected into a public XP-leaderboard app compared with non-volunteers using a plain checklist, with no qualitative follow-up. Design and justify a **follow-up mixed-method experiment** repairing these flaws, specifying: (1) sampling and random allocation, (2) operationalized IV/DV and active control, (3) longitudinal post-removal **Change** check, (4) reflexive qualitative triangulation, (5) ethical **Responsibility**, and (6) one realistic methodological **trade-off**.",
+          "**Follow-up Design Task (extension practice):** An unseen packet found a `6`-day spike in study minutes (`d = 0.78`) when Year 12 volunteers self-selected into a public XP-leaderboard app compared with non-volunteers using a plain checklist, with no qualitative follow-up. Design and justify a **follow-up mixed-method experiment** repairing these flaws, specifying: (1) sampling and random allocation, (2) operationalized IV/DV and active control, (3) longitudinal post-removal **Change** check, (4) reflexive qualitative triangulation, (5) ethical **Responsibility**, and (6) one realistic methodological **trade-off**.",
         hints: [
           "Use an **explanatory sequential** 10-week randomized controlled trial (Phase 1 Quant → Phase 2 Qual) with an a priori power check.",
           "Include an identically styled **single-blind active control** interface, an **unrewarded post-removal** wave to test overjustification, minor ethics (`parental consent + assent`), and an honest **trade-off** (e.g., attrition or ecological realism).",

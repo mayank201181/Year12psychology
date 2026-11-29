@@ -283,7 +283,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "cognitive-memory-schemas",
         strategy: "Interpret Brewer & Treyens (1981) office schema results",
         question:
-          "In **Brewer & Treyens (1981)**, participants waited 35 seconds in a staged office before recalling its items. Nearly a third falsely recalled seeing books that were never there, yet most accurately recalled an unexpected human skull. What does this reveal about **Schema Theory**?",
+          "In **Brewer & Treyens (1981)**, participants waited 35 seconds in a staged office before recalling its items. Nearly a third falsely recalled seeing books that were never there, yet several participants still recalled an unexpected human skull. What does this reveal about **Schema Theory**?",
         options: [
           "Schemas strictly block any memory of objects that contradict everyday room expectations",
           "Schemas drive false intrusion of expected items while highly salient anomalies still draw encoding",
@@ -1391,7 +1391,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "Critics describe the **Central Executive** as an unexplained 'little manager' (**homunculus**): because its supervisory functions (task switching, inhibition, attentional allocation) were left broadly defined, it is difficult to operationalize precisely or falsify cleanly (**Measurement**). Students often wrongly confuse the Central Executive's ~2 s critique with the Phonological Loop, whose 2-second capacity is actually well operationalized.",
+          "Critics describe the **Central Executive** as an unexplained 'little manager' (**homunculus**): because its supervisory functions (task switching, inhibition, attentional allocation) were left broadly defined, it is difficult to operationalize precisely or falsify cleanly (**Measurement**). A two-second auditory limit describes the Phonological Loop (whose capacity is comparatively well operationalized), not the Central Executive.",
         hints: [
           "Recall the 'homunculus' critique mentioned in evaluations of the Working Memory Model.",
           "Think about which component lacks clear boundaries and precise experimental operationalization.",
@@ -1944,7 +1944,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "cognitive-memory-schemas",
         strategy: "HL Measurement critique: falsifiability paradox in Schema Theory (Brewer & Treyens)",
         question:
-          "In **Brewer & Treyens (1981)**, participants poorly recalled a mildly schema-inconsistent picnic basket yet strongly recalled a bizarrely schema-inconsistent human skull. Why do philosophers of science cite this dual pattern as a **Measurement** challenge for **Schema Theory**?",
+          "In **Brewer & Treyens (1981)**, participants poorly recalled a mildly schema-inconsistent picnic basket yet some participants still recalled a bizarrely schema-inconsistent human skull. Why do philosophers of science cite this dual pattern as a **Measurement** challenge for **Schema Theory**?",
         options: [
           "It shows office schemas are strictly inherited through monozygotic genetic concordance",
           "It proves participants had no functional visuospatial sketchpad during the 35-second wait",
@@ -2518,7 +2518,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "biological-approach",
         strategy: "Connect H.M.'s intact STM vs impaired new explicit LTM to hippocampal consolidation",
         question:
-          "Following bilateral removal of his hippocampi (**Milner & Scoville, 1957**), patient **H.M.** retained a normal ~18-second short-term digit span as long as he kept rehearsing, yet forgot new conversations and doctors minutes after distraction. What exact memory deficit and brain-function principle does H.M. demonstrate?",
+          "Following bilateral removal of his hippocampi (**Scoville & Milner, 1957**), patient **H.M.** retained a normal short-term digit span as long as he kept rehearsing, yet forgot new conversations and doctors minutes after distraction. What exact memory deficit and brain-function principle does H.M. demonstrate?",
         options: [
           "Retrograde sensory blindness proving the hippocampus stores visual iconic flashes",
           "Complete loss of short-term acoustic rehearsal proving STM resides inside the hippocampus",

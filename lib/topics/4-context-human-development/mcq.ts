@@ -380,7 +380,7 @@ export const mcqPapers: Paper[] = [
           "Both sensory areas and the prefrontal cortex finish pruning completely by age two",
           "The prefrontal cortex peaks during infancy while visual cortex prunes into the twenties",
           "Sensory cortices never undergo pruning whereas prefrontal synapses double after puberty",
-          "Visual and auditory areas peak around ages 1–2 while prefrontal pruning continues into the mid-20s",
+          "Visual and auditory areas peak within about the first year while prefrontal pruning continues into the mid-20s",
         ],
         answerIndex: 3,
         hints: [
@@ -388,7 +388,7 @@ export const mcqPapers: Paper[] = [
           "Executive control networks mature much more gradually than early sensory systems.",
         ],
         explanation:
-          "Primary sensory areas such as the visual and auditory cortices reach peak synaptic density earliest (around ages 1–2), whereas the **prefrontal cortex (PFC)** peaks later and continues experience-dependent pruning well into the mid-20s (Huttenlocher, 1990; Petanjek et al., 2011). A common trap is reversing the order or assuming all brain pruning finishes in toddlerhood.",
+          "Primary sensory areas such as the visual and auditory cortices reach peak synaptic density earliest (within roughly the first year of life), whereas the **prefrontal cortex (PFC)** peaks later and continues experience-dependent pruning well into the mid-20s (Huttenlocher, 1990; Petanjek et al., 2011). A common trap is reversing the order or assuming all brain pruning finishes in toddlerhood.",
       },
       {
         id: "4-context-human-development-m1-q17",
@@ -1069,7 +1069,7 @@ export const mcqPapers: Paper[] = [
         answerIndex: 0,
         hints: [
           "Check two facts: first, 35% is NOT even a majority; second, group averages cannot predict an individual.",
-          "Recall the HL Culture concept of applying country-level statistics stereotypicallly to individuals.",
+          "Recall the HL Culture concept of applying country-level statistics stereotypically to individuals.",
         ],
         explanation:
           "Inferring an individual infant's attachment from a national percentage commits the **ecological fallacy** (a core HL Culture critique) AND misreads the data: **57%** of West German infants were **Secure (Type B)**, and intra-cultural variation was 1.5× inter-cultural variation.",
@@ -2200,7 +2200,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "identity-moral-socioemotional",
         strategy: "Social Cognitive Theory & historical shifts in gender roles",
         question:
-          "Compared with 50 years ago, contemporary children's television and schoolbooks depict far more female engineers and male nurses, and children's career drawings have become noticeably less gender-segregated. How does **Bandura & Bussey's (1999) Social Cognitive Theory of Gender** explain this historical **Change**?",
+          "Compared with 50 years ago, contemporary children's television and schoolbooks depict far more female engineers and male nurses, and children's career drawings have become noticeably less gender-segregated. How does **Bussey & Bandura's (1999) Social Cognitive Theory of Gender** explain this historical **Change**?",
         options: [
           "Human prenatal androgen chromosomes mutated rapidly across the last two generations",
           "Evolving media models and shifted social reinforcement reshape the standards children internalize",
@@ -2209,11 +2209,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         hints: [
-          "Focus on Bandura & Bussey's three sociocultural mechanisms: observational learning, differential reinforcement, and internalized self-regulation.",
+          "Focus on Bussey & Bandura's three sociocultural mechanisms: observational learning, differential reinforcement, and internalized self-regulation.",
           "Can rapid 50-year shifts in children's career aspirations be explained purely by genetic mutation?",
         ],
         explanation:
-          "**Bandura & Bussey (1999)** highlight **observational learning** from cultural media/peers, **differential reinforcement**, and internalized **self-regulation**, explaining how changing cultural representations rapidly reshape gendered behaviour across historical eras (**Change**). Genetic evolution cannot operate over 50 years, nor have children stopped forming gender schemas.",
+          "**Bussey & Bandura (1999)** highlight **observational learning** from cultural media/peers, **differential reinforcement**, and internalized **self-regulation**, explaining how changing cultural representations rapidly reshape gendered behaviour across historical eras (**Change**). Genetic evolution cannot operate over 50 years, nor have children stopped forming gender schemas.",
       },
       {
         id: "4-context-human-development-m5-q12",
@@ -2889,10 +2889,10 @@ export const mcqPapers: Paper[] = [
         answerIndex: 3,
         hints: [
           "If biological chromosomes are constant across countries while gendered career norms flip, which approaches explain the cross-cultural difference?",
-          "Balance biological predispositions with Martin & Halverson (1981) and Bandura & Bussey (1999).",
+          "Balance biological predispositions with Martin & Halverson (1981) and Bussey & Bandura (1999).",
         ],
         explanation:
-          "Cross-national reversals in gendered careers show biology sets at most broad early predispositions, whereas **gender schemas** (Martin & Halverson, 1981) and **observational learning/differential reinforcement** (Bandura & Bussey, 1999) construct culture-specific occupational roles (**Perspective** & **Change**). Claiming chromosomes dictate fixed jobs ignores cross-cultural evidence.",
+          "Cross-national reversals in gendered careers show biology sets at most broad early predispositions, whereas **gender schemas** (Martin & Halverson, 1981) and **observational learning/differential reinforcement** (Bussey & Bandura, 1999) construct culture-specific occupational roles (**Perspective** & **Change**). Claiming chromosomes dictate fixed jobs ignores cross-cultural evidence.",
       },
       {
         id: "4-context-human-development-m6-q20",

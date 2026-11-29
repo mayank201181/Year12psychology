@@ -475,7 +475,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "six-core-concepts",
         strategy: "Open Science, replication & Bias/Measurement control",
         question:
-          "After the Open Science Collaboration (2015) found that fewer than 40% of 100 landmark psychology studies replicated their original significant results, journals promoted study pre-registration and shared operationalised protocols. How do these reforms strengthen Measurement and Bias control?",
+          "After the Open Science Collaboration (2015) found that fewer than 40% of 100 published psychology studies replicated their original significant results, journals promoted study pre-registration and shared operationalised protocols. How do these reforms strengthen Measurement and Bias control?",
         options: [
           "They guarantee that every pre-registered hypothesis will achieve statistical significance below 0.05",
           "They remove the ethical obligation to seek informed consent or debrief adult research volunteers",
@@ -1243,7 +1243,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "six-core-concepts",
         strategy: "HL Perspective: emic vs imposed etic",
         question:
-          "A research group administers an unchanged Western individualism-based coping checklist to an Indigenous Amazonian community and labels low scores as 'poor coping skills'. Which HL conceptual flaw is illustrated?",
+          "A research group administers an unchanged Western individualism-based coping checklist to an Indigenous Amazonian community and labels low scores as 'poor coping skills'. Which conceptual flaw is illustrated?",
         options: [
           "Imposed etic Perspective — assuming Western constructs apply universally across cultures",
           "Emic insider reflexivity — tailoring local constructs too narrowly to a single village",
@@ -2395,7 +2395,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "interviews-observations",
         strategy: "HL Qualitative Trustworthiness — Confirmability vs Credibility",
         question:
-          "Within the HL Qualitative Trustworthiness Quartet (Credibility, Transferability, Dependability, Confirmability), how does **confirmability** primarily differ from **credibility**?",
+          "Within the Qualitative Trustworthiness Quartet (Credibility, Transferability, Dependability, Confirmability), how does **confirmability** primarily differ from **credibility**?",
         options: [
           "Confirmability shows themes arise from data rather than researcher bias (reflexivity), whereas credibility checks fidelity to participants' lived reality (member checking)",
           "Confirmability calculates exact test–retest correlation coefficients, whereas credibility calculates proportional stratified sample sizes",

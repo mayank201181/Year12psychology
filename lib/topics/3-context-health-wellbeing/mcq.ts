@@ -413,7 +413,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "DSM-5-TR highlights **Cultural Concepts of Distress** — including *hikikomori* (acute social withdrawal documented in Japan and globally), *ataque de nervios*, and *khyâl cap* — so clinicians adopt an **emic** insider **Perspective** rather than forcing distress into a mismatched *etic* Western label. A common mistake is thinking cultural formulation abandons structured assessment altogether rather than refining its validity.",
+          "DSM-5-TR highlights **Cultural Concepts of Distress** — including *hikikomori* (prolonged, severe social withdrawal documented in Japan and globally), *ataque de nervios*, and *khyâl cap* — so clinicians adopt an **emic** insider **Perspective** rather than forcing distress into a mismatched *etic* Western label. A common mistake is thinking cultural formulation abandons structured assessment altogether rather than refining its validity.",
         hints: [
           "Identify the specific Japanese-documented cultural idiom of prolonged social withdrawal mentioned in the guide.",
           "Contrast rigid outsider (*etic*) labelling with culturally informed insider (*emic*) clinical formulation.",
@@ -1213,7 +1213,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "treatments-interventions",
         question:
-          "In **Griner & Smith's (2006)** meta-analysis of 76 studies (N = 25,225), culturally adapted mental-health interventions achieved a mean effect size of *d* = 0.45 over unadapted care, with even larger gains when delivered in clients' native language. Which FA2027 concept pairing best frames this finding?",
+          "In **Griner & Smith's (2006)** meta-analysis of 76 studies (N = 25,225), culturally adapted mental-health interventions achieved a mean effect size of *d* = 0.45 relative to comparison conditions, with even larger gains when delivered in clients' native language. Which FA2027 concept pairing best frames this finding?",
         options: [
           "Causality and Biological Reductionism — showing language alters presynaptic SERT density directly",
           "Perspective and Responsibility — showing emic cultural fit improves therapeutic Change and equity",
@@ -1351,7 +1351,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Analyse",
         guideRef: "stress-addiction-health-promotion",
         question:
-          "Under prolonged, uncontrollable psychosocial stress, why does the **HPA axis** fail to switch off cleanly, accelerating **allostatic load** (Sapolsky)?",
+          "Under prolonged, uncontrollable psychosocial stress, why does the **HPA axis** fail to switch off cleanly, accelerating **allostatic load** (McEwen)?",
         options: [
           "Adrenal medulla adrenaline permanently replaces anterior pituitary ACTH inside the bloodstream",
           "Parasympathetic nerve impulses stimulate continuous CRH release from the adrenal cortex",
