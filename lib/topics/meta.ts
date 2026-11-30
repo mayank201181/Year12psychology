@@ -329,7 +329,7 @@ export const TOPIC_META: TopicMeta[] = [
         id: "paper3-exam-strategy",
         heading: "Mastering the 4-Question HL Paper 3 Source Packet",
         level: "HL",
-        covers: "Deconstructing unseen mixed-method Paper 3 source packs grounded in Culture, Motivation & Technology: Q1 identifying/interpreting findings directly from quantitative/qualitative sources, Q2 evaluating methodological Bias/Measurement/Causality, Q3 ethical Responsibility & cultural Perspective, and Q4 proposing justified follow-up designs/extensions.",
+        covers: "Deconstructing unseen mixed-method Paper 3 source packs grounded in Culture, Motivation & Technology: Q1 explaining one issue that limits interpretation of the graph or table in Source 1 (3 marks), Q2 analysing the findings of a source and stating a conclusion (6 marks), Q3 discussing credibility, bias or transferability of qualitative findings (6 marks), and Q4 discussing the paper's claim using own knowledge and at least three of Sources 2–5 (15 marks).",
       },
     ],
   },

@@ -437,7 +437,7 @@ const gottmanRusbultDuck: Drill = {
 
     // Rusbult inverse solve for A or I
     const S = rng.int(3, 9);
-    const A = rng.int(1, 8);
+    const A = rng.int(1, Math.min(8, S + 1));
     const I = rng.int(3, 10);
     const C = S - A + I;
     if (rng.bool(0.5)) {

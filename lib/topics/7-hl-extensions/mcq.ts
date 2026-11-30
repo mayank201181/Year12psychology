@@ -38,7 +38,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "hl-culture-emic-etic",
         strategy: "WEIRD benchmark recall (Henrich et al., 2010)",
         question:
-          "In Henrich, Heine, and Norenzayan's (2010) landmark audit of top behavioural science journals, approximately what proportion of world population vs research participants came from WEIRD societies?",
+          "In Henrich, Heine, and Norenzayan's (2010) landmark review (drawing on Arnett's 2008 audit of top psychology journals), approximately what proportion of world population vs research participants came from WEIRD societies?",
         options: [
           "About 12% of the world population, yet roughly 96% of study participants",
           "About 48% of the world population, yet roughly 62% of study participants",
@@ -2167,7 +2167,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "hl-motivation-reward-sdt",
         strategy: "Converting Sisk et al. (2018) correlation to R² variance explained",
         question:
-          "Sisk et al.'s (2018) meta-analysis of 273 studies (N > 365,000) reported an average correlation of approximately `r = 0.10` between growth mindset and academic achievement. Approximately what percentage of variance (`R² × 100%`) in achievement does growth mindset explain on average?",
+          "Sisk et al.'s (2018) meta-analysis of 273 effect sizes (N > 365,000) reported an average correlation of approximately `r = 0.10` between growth mindset and academic achievement. Approximately what percentage of variance (`R² × 100%`) in achievement does growth mindset explain on average?",
         options: [
           "10.0% of variance in academic achievement",
           "1.0% of variance in academic achievement",

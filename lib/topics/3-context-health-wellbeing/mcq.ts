@@ -1917,7 +1917,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Evaluate",
         guideRef: "treatments-interventions",
         question:
-          "Following **Kirsch et al.'s (2008)** exposure of unpublished null antidepressant trials, how did mandatory public trial pre-registration (such as **ClinicalTrials.gov**) strengthen psychological **Measurement**?",
+          "Following **Turner et al.'s (2008)** exposure of unpublished negative antidepressant trials, how did mandatory public trial pre-registration (such as **ClinicalTrials.gov**) strengthen psychological **Measurement**?",
         options: [
           "By banning randomized controlled trials from comparing active medications against placebo groups",
           "By requiring every pharmaceutical trial to recruit at least 50,000 monozygotic twin pairs worldwide",

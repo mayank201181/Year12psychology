@@ -416,7 +416,7 @@ export const morePapers: Paper[] = [
           "Apply Responsibility explicitly: replacing tutoring with mindset slogans individualizes structural disadvantage and blames under-resourced students.",
         ],
         modelAnswer:
-          "Evaluating Policy 1, offering expected, tangible cash vouchers per revision booklet may generate short-term compliance among amotivated pupils via external regulation, yet **Lepper, Greene, and Nisbett (1973)** and **Self-Determination Theory** warn that expected controlling rewards trigger the **overjustification effect**, thwarting **Autonomy** and depressing voluntary study among previously interested learners once vouchers cease. From a **Measurement** perspective, counting completed booklets also rewards shallow surface completion rather than genuine conceptual mastery or Competence. Evaluating Policy 2, **Dweck's growth mindset** framework highlights adaptive mastery goals, yet **Sisk et al.'s (2018)** meta-analysis across 273 studies (`N > 365,000`) found a weak overall correlation with grades (`r ≈ 0.10`, ~1% variance) and tiny average intervention gains (`d ≈ 0.08`), demonstrating under **Measurement** that a lone one-hour assembly cannot deliver large universal exam jumps. Although Sisk et al. did identify meaningfully larger gains for **academically at-risk and lower-SES students**, cutting material tutoring to fund mindset talks violates ethical **Responsibility**: it individualizes structural inequality, implying disadvantaged students fail through insufficient effort while removing tangible scaffolding. An evidence-based alternative would retain tutoring resources, replace controlling vouchers with **informational mastery feedback**, and embed targeted mindset coaching specifically to support at-risk learners.",
+          "Evaluating Policy 1, offering expected, tangible cash vouchers per revision booklet may generate short-term compliance among amotivated pupils via external regulation, yet **Lepper, Greene, and Nisbett (1973)** and **Self-Determination Theory** warn that expected controlling rewards trigger the **overjustification effect**, thwarting **Autonomy** and depressing voluntary study among previously interested learners once vouchers cease. From a **Measurement** perspective, counting completed booklets also rewards shallow surface completion rather than genuine conceptual mastery or Competence. Evaluating Policy 2, **Dweck's growth mindset** framework highlights adaptive mastery goals, yet **Sisk et al.'s (2018)** meta-analysis across 273 effect sizes (`N > 365,000`) found a weak overall correlation with grades (`r ≈ 0.10`, ~1% variance) and tiny average intervention gains (`d ≈ 0.08`), demonstrating under **Measurement** that a lone one-hour assembly cannot deliver large universal exam jumps. Although Sisk et al. did identify meaningfully larger gains for **academically at-risk and lower-SES students**, cutting material tutoring to fund mindset talks violates ethical **Responsibility**: it individualizes structural inequality, implying disadvantaged students fail through insufficient effort while removing tangible scaffolding. An evidence-based alternative would retain tutoring resources, replace controlling vouchers with **informational mastery feedback**, and embed targeted mindset coaching specifically to support at-risk learners.",
         markScheme: [
           {
             point: "Evaluates cash vouchers via Lepper et al. (1973) / SDT overjustification effect (thwarting Autonomy once expected tangible rewards stop), while noting any nuanced short-term external compliance.",
@@ -427,7 +427,7 @@ export const morePapers: Paper[] = [
             keywords: ["surface", "quantity", "shallow", "mastery", "completion"],
           },
           {
-            point: "Applies Sisk et al. (2018) quantitative evidence (273 studies, r ≈ 0.10 / ~1% variance, d ≈ 0.08 overall) to show modest average impact of mindset assemblies.",
+            point: "Applies Sisk et al. (2018) quantitative evidence (273 effect sizes, r ≈ 0.10 / ~1% variance, d ≈ 0.08 overall) to show modest average impact of mindset assemblies.",
             keywords: ["0.10", "0.08", "273", "meta-analysis", "tiny", "weak"],
           },
           {
@@ -629,7 +629,7 @@ export const morePapers: Paper[] = [
         hints: [
           "Specify the scale of Orben and Przybylski (2019): three large UK/US datasets (N = 355,358 adolescents).",
           "Explain how Specification Curve Analysis tests hundreds of thousands of defensible analytical models to curb cherry-picking / analytical flexibility (Bias).",
-          "Explain the benchmark comparison (~0.4% variance ≈ eating potatoes or wearing glasses, far smaller than bullying, sleep loss, or family conflict).",
+          "Explain the benchmark comparison (~0.4% variance ≈ eating potatoes, and smaller than wearing glasses, far smaller than bullying, sleep loss, or family conflict).",
           "Discuss the policy takeaway: shifting from simplistic total-screen-time panic toward targeted high-impact factors (bullying, sleep, passive feeds, family support).",
         ],
         modelAnswer:

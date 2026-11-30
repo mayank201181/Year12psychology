@@ -1410,7 +1410,7 @@ export const mcqPapers: Paper[] = [
         commandTerm: "Apply",
         guideRef: "paper3-exam-strategy",
         question:
-          "In HL Paper 3 Question 2, a candidate notes that Source A measured screen addiction using self-report Likert items. What essential step upgrades this point from generic critique to top-band **Measurement** evaluation?",
+          "In an HL Paper 3 answer, a candidate notes that Source A measured screen addiction using self-report Likert items. What essential step upgrades this point from generic critique to top-band **Measurement** evaluation?",
         options: [
           "Listing five textbook definitions of reliability and validity without referencing Source A again.",
           "Explaining how social desirability or recall bias specifically distorted Source A's figures and conclusions.",

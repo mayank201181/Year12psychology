@@ -597,7 +597,7 @@ export const practice: TopicPractice = {
             },
           ],
           solution: [
-            "Judging probability by how closely an individual fits a mental prototype while ignoring objective base rates (95 vs 5) is the **representativeness heuristic** (Tversky & Kahneman, 1983).",
+            "Judging probability by how closely an individual fits a mental prototype while ignoring objective base rates (95 vs 5) is the **representativeness heuristic** (Tversky & Kahneman, 1974).",
           ],
           hints: [
             "The guest is asking: 'How closely does this person *represent* my stereotype of a curator?'",
@@ -716,7 +716,7 @@ export const practice: TopicPractice = {
           question:
             "Explain how **schemas** can produce reconstructive distortion in memory, referring to **one empirical study**. *(4 marks — IB Paper 1 Section A SAQ)*",
           modelAnswer:
-            "Schemas are organized cognitive frameworks of prior knowledge and expectations stored in long-term memory that actively fill gaps during encoding and retrieval, making recall reconstructive rather than a literal recording. When post-event cues activate a particular schema, new schema-consistent details can blend with the original memory trace and introduce systematic bias. In Loftus and Palmer (1974), participants watched traffic-accident films and estimated car speed after hearing different critical verbs; the violent verb 'smashed' triggered a severe-collision schema yielding a mean estimate of 40.5 mph versus 31.8 mph for 'contacted'. Crucially, one week later in Experiment 2, 32% of participants in the 'smashed' condition falsely recalled seeing non-existent broken glass compared with 14% for 'hit', demonstrating that schema activation actively reconstructs memory.",
+            "Schemas are organized cognitive frameworks of prior knowledge and expectations stored in long-term memory that actively fill gaps during encoding and retrieval, making recall reconstructive rather than a literal recording. When post-event cues activate a particular schema, new schema-consistent details can blend with the original memory trace and introduce systematic bias. In Loftus and Palmer (1974), participants watched traffic-accident films and estimated car speed after hearing different critical verbs; the violent verb 'smashed' triggered a severe-collision schema yielding a mean estimate of 40.8 mph versus 31.8 mph for 'contacted'. Crucially, one week later in Experiment 2, 32% of participants in the 'smashed' condition falsely recalled seeing non-existent broken glass compared with 14% for 'hit', demonstrating that schema activation actively reconstructs memory.",
           markScheme: [
             {
               point: "Defines schemas as organized prior knowledge frameworks that actively guide encoding/retrieval.",
@@ -731,8 +731,8 @@ export const practice: TopicPractice = {
               keywords: ["loftus", "smashed", "bartlett", "ghosts", "brewer", "office"],
             },
             {
-              point: "Provides specific empirical results demonstrating false/altered recall (e.g. 40.5 mph & 32% broken glass, or 30% books, or assimilation).",
-              keywords: ["40.5", "broken glass", "32%", "boats", "books", "assimilation"],
+              point: "Provides specific empirical results demonstrating false/altered recall (e.g. 40.8 mph & 32% broken glass, or 30% books, or assimilation).",
+              keywords: ["40.8", "broken glass", "32%", "boats", "books", "assimilation"],
             },
           ],
           hints: [
@@ -880,25 +880,25 @@ export const practice: TopicPractice = {
           guideRef: "cognitive-memory-schemas",
           strategy: "Compute relative percentage increase between Loftus & Palmer verb conditions",
           question:
-            "In **Loftus & Palmer (1974)**, participants asked how fast the cars were going when they **'contacted'** estimated a mean speed of **31.8 mph**, while participants hearing **'smashed'** estimated **40.5 mph**. Calculate the percentage increase from 'contacted' to 'smashed', rounded to **1 decimal place**.",
-          answer: { type: "number", value: 27.4, tolerance: 0.1, display: "27.4%" },
+            "In **Loftus & Palmer (1974)**, participants asked how fast the cars were going when they **'contacted'** estimated a mean speed of **31.8 mph**, while participants hearing **'smashed'** estimated **40.8 mph**. Calculate the percentage increase from 'contacted' to 'smashed', rounded to **1 decimal place**.",
+          answer: { type: "number", value: 28.3, tolerance: 0.1, display: "28.3%" },
           traps: [
             {
-              spec: { type: "number", value: 8.7, tolerance: 0.05 },
-              feedback: "8.7 mph is the raw speed difference — divide by the baseline (31.8) and multiply by 100 for the percentage increase.",
+              spec: { type: "number", value: 9, tolerance: 0.05 },
+              feedback: "9.0 mph is the raw speed difference — divide by the baseline (31.8) and multiply by 100 for the percentage increase.",
             },
             {
-              spec: { type: "number", value: 21.5, tolerance: 0.1 },
-              feedback: "You divided by 40.5 instead of the baseline 31.8 ('from contacted to smashed').",
+              spec: { type: "number", value: 22.1, tolerance: 0.1 },
+              feedback: "You divided by 40.8 instead of the baseline 31.8 ('from contacted to smashed').",
             },
           ],
           solution: [
-            "Difference = {{40.5 - 31.8 = 8.7}} mph.",
-            "Percentage increase = {{(8.7 / 31.8) * 100 ≈ 27.358%}}, which rounds to **27.4%**.",
+            "Difference = {{40.8 - 31.8 = 9.0}} mph.",
+            "Percentage increase = {{(9.0 / 31.8) * 100 ≈ 28.302%}}, which rounds to **28.3%**.",
           ],
           hints: [
-            "Use {{((V_2 - V_1) / V_1) * 100}} with {{V_1 = 31.8}} and {{V_2 = 40.5}}.",
-            "Compute {{8.7 / 31.8 * 100}} and round to 1 decimal place.",
+            "Use {{((V_2 - V_1) / V_1) * 100}} with {{V_1 = 31.8}} and {{V_2 = 40.8}}.",
+            "Compute {{9.0 / 31.8 * 100}} and round to 1 decimal place.",
           ],
         },
         {

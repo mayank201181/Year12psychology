@@ -259,7 +259,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "cognitive-memory-schemas",
         strategy: "Distinguish response bias vs reconstructive memory change in Loftus & Palmer",
         question:
-          "In **Loftus & Palmer (1974)**, Experiment 1 showed higher speed estimates for 'smashed' (40.5 mph) than 'hit' (34.0 mph), and Experiment 2 showed 32% of the 'smashed' group falsely recalled broken glass a week later versus 14% for 'hit'. Why was Experiment 2 crucial?",
+          "In **Loftus & Palmer (1974)**, Experiment 1 showed higher speed estimates for 'smashed' (40.8 mph) than 'hit' (34.0 mph), and Experiment 2 showed 32% of the 'smashed' group falsely recalled broken glass a week later versus 14% for 'hit'. Why was Experiment 2 crucial?",
         options: [
           "It demonstrated that participants could calculate exact car velocities using physics equations",
           "It confirmed that participants forgot the film completely unless given a visual photograph",
@@ -1025,13 +1025,13 @@ export const mcqPapers: Paper[] = [
           "A neuroscientist wants to measure *real-time blood-oxygen changes* in the amygdala while participants view fearful versus neutral faces. Which imaging technique fits best, and what is its key **Measurement** limitation?",
         options: [
           "Structural MRI; it cannot image subcortical limbic structures beneath the skull",
-          "fMRI; BOLD blood-flow signals lag neural firing by 1–2 seconds and are correlational",
+          "fMRI; BOLD blood-flow signals lag neural firing by 4–6 seconds and are correlational",
           "Twin concordance analysis; it measures brain activity only during waking physical exercise",
           "Single-case lesion mapping; it requires surgically removing the prefrontal cortex first",
         ],
         answerIndex: 1,
         explanation:
-          "**fMRI** tracks haemodynamic BOLD responses during active cognitive/emotional tasks, offering strong spatial resolution — yet blood flow lags electrical firing by ~1–2 seconds (modest temporal resolution) and brain-behaviour activation maps remain **correlational** unless paired with causal manipulation.",
+          "**fMRI** tracks haemodynamic BOLD responses during active cognitive/emotional tasks, offering strong spatial resolution — yet blood flow lags electrical firing by ~4–6 seconds (modest temporal resolution) and brain-behaviour activation maps remain **correlational** unless paired with causal manipulation.",
         hints: [
           "Structural MRI takes a *static* anatomical snapshot (e.g. Maguire's volume study); which scan tracks live activity?",
           "Remember that BOLD measures blood oxygenation, not direct electrical spikes.",
@@ -1439,7 +1439,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "High-tech neuroimaging does not abolish **Measurement** or **Bias** challenges: fMRI measures indirect haemodynamic blood oxygenation (BOLD) with a ~1–2 s lag, depends on researcher-chosen statistical thresholds, restricts participants to simplified tasks inside noisy scanners, and frequently draws on small WEIRD samples. Assuming fMRI records single-neuron firing instantaneously is a common technical misconception.",
+          "High-tech neuroimaging does not abolish **Measurement** or **Bias** challenges: fMRI measures indirect haemodynamic blood oxygenation (BOLD) that lags neural activity by ~4–6 s, depends on researcher-chosen statistical thresholds, restricts participants to simplified tasks inside noisy scanners, and frequently draws on small WEIRD samples. Assuming fMRI records single-neuron firing instantaneously is a common technical misconception.",
         hints: [
           "Does fMRI measure direct electrical spikes, or indirect blood oxygenation requiring statistical processing?",
           "Consider ecological validity inside a scanner and sample representativeness in neuroimaging studies.",

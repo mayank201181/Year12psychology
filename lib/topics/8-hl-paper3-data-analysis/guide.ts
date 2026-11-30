@@ -285,12 +285,12 @@ export const guide: TopicGuide = {
         {
           title: "Calculating Pooled SD, Cohen's d & Evaluating α Thresholds",
           problem:
-            "In a Motivation & Technology experiment (`n₁ = 30, n₂ = 30`), students using an autonomy-supportive AI coach score `M₁ = 78.0 (SD₁ = 8.0)` while directive-coach students score `M₂ = 70.0 (SD₂ = 6.0)`. An independent t-test reports two-tailed `p = 0.018`. Calculate Cohen's `d` and evaluate statistical vs practical significance at `α = 0.05` and `α = 0.01`.",
+            "In a Motivation & Technology experiment (`n₁ = 10, n₂ = 10`), students using an autonomy-supportive AI coach score `M₁ = 78.0 (SD₁ = 8.0)` while directive-coach students score `M₂ = 70.0 (SD₂ = 6.0)`. An independent t-test reports two-tailed `p = 0.021`. Calculate Cohen's `d` and evaluate statistical vs practical significance at `α = 0.05` and `α = 0.01`.",
           steps: [
             "Compute pooled SD for equal group sizes: {{SD_\"pooled\" = sqrt((8^2 + 6^2)/2) = sqrt((64 + 36)/2) = sqrt(50) ≈ 7.07}}.",
             "Compute Cohen's {{d}}: {{d = (78.0 - 70.0)/7.07 ≈ 1.13}}.",
             "Classify practical magnitude: `d = 1.13 ≥ 0.80` → a **large** practical effect size (over one full standard deviation of separation).",
-            "Evaluate significance: at `α = 0.05`, `p = 0.018 < 0.05` → **statistically significant** (reject `H₀`). At a stricter `α = 0.01`, `p = 0.018 > 0.01` → **not significant** (fail to reject `H₀`, showing how stricter `α` protects against Type I error but raises Type II risk).",
+            "Evaluate significance: at `α = 0.05`, `p = 0.021 < 0.05` → **statistically significant** (reject `H₀`). At a stricter `α = 0.01`, `p = 0.021 > 0.01` → **not significant** (fail to reject `H₀`, showing how stricter `α` protects against Type I error but raises Type II risk).",
           ],
           answer: "d ≈ 1.13 (large effect); significant at α = 0.05 (reject H₀), not significant at α = 0.01.",
           yourTurn: {
@@ -334,7 +334,7 @@ export const guide: TopicGuide = {
         "When writing about non-significant results (`p = 0.09`), avoid 'there is no effect' — write 'the study **failed to reject {{H_0}}**, possibly due to low statistical power (`n = 15`).'",
       ],
       thinkDeeper:
-        "In 2019, Orben & Przybylski analysed over 350,000 adolescents and found that digital-technology use explained only `r² ≈ 0.4%` of wellbeing variance (`p < 0.001`) — roughly the same tiny association as wearing glasses or eating potatoes! How should policy-makers weigh **Responsibility** when an effect is statistically significant at massive `N` yet tiny at the individual level?",
+        "In 2019, Orben & Przybylski analysed over 350,000 adolescents and found that digital-technology use explained only `r² ≈ 0.4%` of wellbeing variance (`p < 0.001`) — roughly the same tiny association as eating potatoes, and smaller than wearing glasses! How should policy-makers weigh **Responsibility** when an effect is statistically significant at massive `N` yet tiny at the individual level?",
     },
 
     // =========================================================================
@@ -486,7 +486,7 @@ export const guide: TopicGuide = {
           "Candidate A wrote generic textbook boilerplate that could be pasted onto any study without reading the packet. Candidate B **triangulated specific quantitative numbers (`M, SD, p, d`) with a verbatim qualitative quote (`P4`)** and linked them explicitly to an FA2027 Core Concept (**Measurement**). In HL Paper 3, **source specificity is oxygen**: every claim must cite concrete figures, design features, or participant words from the unseen packet!",
       },
       body: [
-        "The **NEW FA2027 IB Psychology HL Paper 3** lasts **1 hour 45 minutes**, carries **30 marks**, and accounts for **30% of your final HL grade**. Every Paper 3 presents an unseen **mixed-method source packet** (typically combining a quantitative dataset/graph, qualitative transcript/open-ended excerpts, and a methodological summary) contextualised within **Culture, Motivation, and/or Technology**.",
+        "The **NEW FA2027 IB Psychology HL Paper 3** lasts **1 hour 45 minutes**, carries **30 marks**, and accounts for **30% of your final HL grade**. Every Paper 3 presents an unseen **source packet** (four to six numbered sources, Sources 1–5 in the IB specimen: a graph or table, further quantitative findings and qualitative findings) built around a stated claim within one HL extension — **Culture, Motivation or Technology**.",
         "",
         "### 1. The 15-Minute Active Source-Packet Audit (Before Writing a Word!)",
         "Spend the first **10–15 minutes** annotating all sources across four rapid passes:",
@@ -505,12 +505,12 @@ export const guide: TopicGuide = {
         "  3. **Critical weighing of that evidence** (bias, measurement, causality, statistical vs practical significance, credibility and transferability),",
         "  4. **Your own knowledge** of the HL extension (Culture, Motivation or Technology) and a reasoned conclusion on the claim.",
       ].join("\n"),
-      diagram: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 268" role="img" aria-label="Four-question HL Paper 3 source packet workflow showing 15 minute source audit feeding Q1 findings, Q2 methodological evaluation, Q3 ethics and perspective, and Q4 justified follow-up design within 1 hour 45 minutes">
+      diagram: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 268" role="img" aria-label="Four-question HL Paper 3 workflow showing a 15 minute source audit feeding Q1 one issue limiting interpretation of the graph (3 marks), Q2 data analysis and conclusion (6 marks), Q3 credibility, bias or transferability (6 marks), and Q4 synthesis of the claim (15 marks) within 1 hour 45 minutes">
   <rect x="0" y="0" width="600" height="268" rx="12" fill="#ffffff"/>
   <!-- Top banner: Source Packet -->
   <rect x="18" y="14" width="564" height="52" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
   <text x="300" y="34" font-size="12" font-weight="800" text-anchor="middle" fill="#4c1d95">FA2027 HL Paper 3 Source Packet (1h 45m · 30 Marks · 30% HL)</text>
-  <text x="300" y="53" font-size="9.5" font-weight="600" text-anchor="middle" fill="#5b21b6">15-Min Audit: Source A (Quant Stats/Graphs) + Source B (Qual Transcripts) + Source C (Method) · Culture / Motivation / Tech</text>
+  <text x="300" y="53" font-size="9.5" font-weight="600" text-anchor="middle" fill="#5b21b6">15-Min Audit: Sources 1–5 (graph/table, quantitative data, qualitative findings) · Culture / Motivation / Tech</text>
 
   <!-- Connector lines -->
   <line x1="90" y1="66" x2="90" y2="86" stroke="#7c3aed" stroke-width="1.6"/>
@@ -520,73 +520,73 @@ export const guide: TopicGuide = {
 
   <!-- Q1 -->
   <rect x="18" y="88" width="134" height="162" rx="8" fill="#f0fdf4" stroke="#4ade80" stroke-width="1.5"/>
-  <text x="85" y="108" font-size="11" font-weight="800" text-anchor="middle" fill="#15803d">Q1 · Findings</text>
-  <text x="85" y="124" font-size="8.5" font-weight="700" text-anchor="middle" fill="#166534">Describe / Identify</text>
+  <text x="85" y="108" font-size="11" font-weight="800" text-anchor="middle" fill="#15803d">Q1 · Graph Issue</text>
+  <text x="85" y="124" font-size="8.5" font-weight="700" text-anchor="middle" fill="#166534">Explain · 3 marks</text>
   <line x1="30" y1="132" x2="140" y2="132" stroke="#bbf7d0"/>
-  <text x="28" y="150" font-size="8.8" fill="#1c1630">• Quote exact M, SD,</text>
-  <text x="34" y="163" font-size="8.8" fill="#1c1630">median, p, d, r²</text>
-  <text x="28" y="182" font-size="8.8" fill="#1c1630">• Cite P-IDs &amp; themes</text>
-  <text x="28" y="201" font-size="8.8" fill="#1c1630">• Spot convergence or</text>
-  <text x="34" y="214" font-size="8.8" fill="#1c1630">divergence across</text>
-  <text x="34" y="227" font-size="8.8" fill="#1c1630">mixed sources</text>
+  <text x="28" y="150" font-size="8.8" fill="#1c1630">• Name ONE issue in</text>
+  <text x="34" y="163" font-size="8.8" fill="#1c1630">Source 1 (graph/table)</text>
+  <text x="28" y="182" font-size="8.8" fill="#1c1630">• Axis, error bars, outlier</text>
+  <text x="28" y="201" font-size="8.8" fill="#1c1630">• Explain WHY it limits</text>
+  <text x="34" y="214" font-size="8.8" fill="#1c1630">what can be</text>
+  <text x="34" y="227" font-size="8.8" fill="#1c1630">concluded</text>
 
   <!-- Q2 -->
   <rect x="162" y="88" width="134" height="162" rx="8" fill="#eff6ff" stroke="#60a5fa" stroke-width="1.5"/>
-  <text x="229" y="108" font-size="11" font-weight="800" text-anchor="middle" fill="#1d4ed8">Q2 · Methods</text>
-  <text x="229" y="124" font-size="8.5" font-weight="700" text-anchor="middle" fill="#1e40af">Bias · Measurement</text>
+  <text x="229" y="108" font-size="11" font-weight="800" text-anchor="middle" fill="#1d4ed8">Q2 · Data Analysis</text>
+  <text x="229" y="124" font-size="8.5" font-weight="700" text-anchor="middle" fill="#1e40af">Analyse · 6 marks</text>
   <line x1="174" y1="132" x2="284" y2="132" stroke="#bfdbfe"/>
-  <text x="172" y="150" font-size="8.8" fill="#1c1630">• Causality &amp; confounds</text>
-  <text x="172" y="169" font-size="8.8" fill="#1c1630">• Skew, error bars,</text>
-  <text x="178" y="182" font-size="8.8" fill="#1c1630">p vs Cohen's d</text>
-  <text x="172" y="201" font-size="8.8" fill="#1c1630">• Credibility, audit trail</text>
-  <text x="178" y="214" font-size="8.8" fill="#1c1630">&amp; reflexivity</text>
-  <text x="172" y="233" font-size="8.8" fill="#1c1630">• Direction of bias</text>
+  <text x="172" y="150" font-size="8.8" fill="#1c1630">• Quote exact M, SD, p, d</text>
+  <text x="172" y="169" font-size="8.8" fill="#1c1630">• Say what the figures</text>
+  <text x="178" y="182" font-size="8.8" fill="#1c1630">show (p vs Cohen's d)</text>
+  <text x="172" y="201" font-size="8.8" fill="#1c1630">• State a conclusion</text>
+  <text x="178" y="214" font-size="8.8" fill="#1c1630">linked to the claim</text>
+  <text x="172" y="233" font-size="8.8" fill="#1c1630">• Stay with that source</text>
 
   <!-- Q3 -->
   <rect x="306" y="88" width="134" height="162" rx="8" fill="#fefce8" stroke="#facc15" stroke-width="1.5"/>
-  <text x="373" y="108" font-size="11" font-weight="800" text-anchor="middle" fill="#a16207">Q3 · Ethics/Lens</text>
-  <text x="373" y="124" font-size="8.5" font-weight="700" text-anchor="middle" fill="#854d0e">Responsibility · Lens</text>
+  <text x="373" y="108" font-size="11" font-weight="800" text-anchor="middle" fill="#a16207">Q3 · Qual Research</text>
+  <text x="373" y="124" font-size="8.5" font-weight="700" text-anchor="middle" fill="#854d0e">Discuss · 6 marks</text>
   <line x1="318" y1="132" x2="428" y2="132" stroke="#fef08a"/>
-  <text x="316" y="150" font-size="8.8" fill="#1c1630">• Minor consent, assent</text>
-  <text x="322" y="163" font-size="8.8" fill="#1c1630">&amp; digital privacy</text>
-  <text x="316" y="182" font-size="8.8" fill="#1c1630">• Emic vs etic cultural</text>
-  <text x="322" y="195" font-size="8.8" fill="#1c1630">measurement fit</text>
-  <text x="316" y="214" font-size="8.8" fill="#1c1630">• Bio/Cog/Soc lens</text>
-  <text x="316" y="233" font-size="8.8" fill="#1c1630">• Societal AI impact</text>
+  <text x="316" y="150" font-size="8.8" fill="#1c1630">• Credibility: member</text>
+  <text x="322" y="163" font-size="8.8" fill="#1c1630">checks, triangulation</text>
+  <text x="316" y="182" font-size="8.8" fill="#1c1630">• Avoiding bias:</text>
+  <text x="322" y="195" font-size="8.8" fill="#1c1630">reflexivity</text>
+  <text x="316" y="214" font-size="8.8" fill="#1c1630">• Transferability:</text>
+  <text x="322" y="227" font-size="8.8" fill="#1c1630">thick description</text>
 
   <!-- Q4 -->
   <rect x="450" y="88" width="132" height="162" rx="8" fill="#fff7ed" stroke="#fb923c" stroke-width="1.5"/>
-  <text x="516" y="108" font-size="11" font-weight="800" text-anchor="middle" fill="#c2410c">Q4 · Follow-Up</text>
-  <text x="516" y="124" font-size="8.5" font-weight="700" text-anchor="middle" fill="#9a3412">Design &amp; Justify</text>
+  <text x="516" y="108" font-size="11" font-weight="800" text-anchor="middle" fill="#c2410c">Q4 · Synthesis</text>
+  <text x="516" y="124" font-size="8.5" font-weight="700" text-anchor="middle" fill="#9a3412">Discuss claim · 15 marks</text>
   <line x1="462" y1="132" x2="570" y2="132" stroke="#fed7aa"/>
-  <text x="460" y="150" font-size="8.8" fill="#1c1630">• Fix a specific flaw</text>
-  <text x="466" y="163" font-size="8.8" fill="#1c1630">from Sources A–C</text>
-  <text x="460" y="182" font-size="8.8" fill="#1c1630">• Operationalize IV/DV</text>
-  <text x="466" y="195" font-size="8.8" fill="#1c1630">or coding protocol</text>
-  <text x="460" y="214" font-size="8.8" fill="#1c1630">• Sampling + ethics</text>
-  <text x="460" y="233" font-size="8.8" fill="#1c1630">• Honest trade-off</text>
+  <text x="460" y="150" font-size="8.8" fill="#1c1630">• Take a position on</text>
+  <text x="466" y="163" font-size="8.8" fill="#1c1630">the stated claim</text>
+  <text x="460" y="182" font-size="8.8" fill="#1c1630">• Use 3+ of Sources</text>
+  <text x="466" y="195" font-size="8.8" fill="#1c1630">2–5 + own knowledge</text>
+  <text x="460" y="214" font-size="8.8" fill="#1c1630">• Weigh the evidence</text>
+  <text x="460" y="233" font-size="8.8" fill="#1c1630">• Reasoned conclusion</text>
 </svg>`,
       diagramCaption:
-        "From 15-minute mixed-method source annotation to high-band responses across the four FA2027 HL Paper 3 question demands.",
+        "From 15-minute source annotation to high-band responses across the four FA2027 HL Paper 3 questions (3 + 6 + 6 + 15 = 30 marks).",
       workedExamples: [
         {
           title: "Mini Source-Packet Walkthrough: Gamified Vocabulary Apps Across Two Cultures",
           problem:
-            "**Source A (Quant, `N = 120` per country, 2-week quasi-experiment):** Students in Singapore (competitive leaderboard app) logged higher daily minutes (`M = 28.5, SD = 11.4`) than students in Finland (non-competitive personal-goal app, `M = 22.1, SD = 4.8`), `p = 0.003, d = 0.73`. However, 4-week retention quiz scores showed no significant difference (`p = 0.41, d = 0.11`).\n**Source B (Qual, 6 Singapore interviewees):** P2 stated: *“I re-did Level 1 flashcards ten times just to stay Top 3 — I barely read the new words.”*\nDemonstrate how to synthesize Q1–Q4 at top-band HL standard.",
+            "**Source A (Quant, `N = 120` per country, 2-week quasi-experiment):** Students in Singapore (competitive leaderboard app) logged higher daily minutes (`M = 28.5, SD = 11.4`) than students in Finland (non-competitive personal-goal app, `M = 22.1, SD = 4.8`), `p < 0.001, d = 0.73`. However, 4-week retention quiz scores showed no significant difference (`p = 0.41, d = 0.11`).\n**Source B (Qual, 6 Singapore interviewees):** P2 stated: *“I re-did Level 1 flashcards ten times just to stay Top 3 — I barely read the new words.”*\n**Claim under test:** *Competitive gamification improves learning.*\nDemonstrate how to answer Q1–Q4 at top-band HL standard.",
           steps: [
-            "**Q1 (Triangulated Findings):** Source A shows a statistically significant, medium-to-large increase in daily app minutes in Singapore (`M = 28.5 vs 22.1, p = 0.003, d = 0.73`), yet a much larger spread (`SD = 11.4 vs 4.8`) and no significant 4-week retention advantage (`p = 0.41, d = 0.11`). Source B explains this divergence: P2's gaming of Level 1 badges suggests extrinsic leaderboard chasing rather than deep learning.",
-            "**Q2 (Measurement & Causality):** Operationalizing learning effort solely as 'daily minutes' lacks **construct validity** (Measurement), as P2 inflated minutes without encoding new vocabulary. Because country and app type are completely confounded (quasi-experiment), **Causality** cannot separate cultural norms from leaderboard design.",
-            "**Q3 (Perspective & Responsibility):** An **emic** cultural lens warns against assuming competitive rankings motivate identically across East Asian and Nordic classrooms; ethically (**Responsibility**), public rankings may trigger performance anxiety in lower-scoring minors (`SD = 11.4` hints at polarized engagement).",
-            "**Q4 (Justified Follow-Up):** Run a **2 × 2 randomized controlled experiment** within *both* Singapore and Finland (randomly assigning students in each country to Leaderboard vs Personal-Goal app), operationalize retention via blind-graded delayed recall + transfer tests at Week 6 (**Change**), and add independent semi-structured interviews with member checking to triangulate intrinsic motivation (SDT). Acknowledge the trade-off of higher attrition across a 6-week longitudinal window.",
+            "**Q1 (3 marks · one issue limiting interpretation):** Drawn as a bar chart of mean daily minutes, Source A hides the much wider Singapore spread (`SD = 11.4 vs 4.8`) unless error bars are shown, so a few very heavy users could be inflating the Singapore mean — which limits any conclusion about the *typical* student.",
+            "**Q2 (6 marks · analyse the findings and state a conclusion):** Source A shows a statistically significant, medium-to-large difference in daily app minutes (`M = 28.5 vs 22.1, p < 0.001, d = 0.73`), yet no significant 4-week retention advantage (`p = 0.41, d = 0.11`). Conclusion: the leaderboard app went with more time on the app but not with better learning, so the claim is not supported for retention — and because country and app type are completely confounded (quasi-experiment), **Causality** cannot be assigned to the leaderboard design.",
+            "**Q3 (6 marks · credibility, bias or transferability of the qualitative source):** Source B rests on six Singapore interviewees, so **transferability** to Finnish (or other) classrooms is limited without thick description of the setting. Credibility would improve with **member checking** of the 'badge-chasing' theme, **triangulation** against the app logs, and a **reflexive** statement about who ran the interviews, to avoid researcher bias in selecting quotes such as P2's.",
+            "**Q4 (15 marks · discuss the claim):** Take a position — the claim is only weakly supported. *For:* higher engagement minutes (`d = 0.73`). *Against:* no retention gain (`d = 0.11`), and P2's quote shows minutes were inflated without encoding new words (a **Measurement** problem: minutes are not learning). *Weigh it:* the country × app confound and the six-person interview sample limit certainty. *Own knowledge:* Self-Determination Theory and the overjustification effect predict that extrinsic rankings can crowd out intrinsic interest. Finish with a reasoned conclusion on the claim. In the real paper, draw on at least three of Sources 2–5.",
           ],
           answer:
-            "Triangulate Source A (d = 0.73 minutes vs d = 0.11 retention) with Source B (P2 extrinsic gaming), expose the country × app confound, and propose a within-culture randomized 2 × 2 longitudinal follow-up.",
+            "Flag the hidden spread (Q1), analyse d = 0.73 minutes vs d = 0.11 retention and conclude (Q2), assess the credibility and transferability of the six interviews (Q3), then weigh all the evidence plus SDT to judge the claim (Q4).",
           yourTurn: {
             question:
-              "In a Paper 3 source packet with `N = 6,400` adolescent app users, a between-group wellbeing difference reports `p = 0.004` and Cohen's `d = 0.09`. Classify the practical effect size as **negligible**, **medium**, or **large**.",
+              "In a Paper 3 source packet with `N = 6,400` adolescent app users, a between-group wellbeing difference reports `p < 0.001` and Cohen's `d = 0.09`. Classify the practical effect size as **negligible**, **medium**, or **large**.",
             answer: { type: "text", accept: ["negligible"], display: "Negligible" },
             solution:
-              "**Negligible** — `|d| = 0.09` is well below Cohen's `0.20` threshold for even a small effect; `p = 0.004` is driven by the massive sample (`N = 6,400`), not real-world impact.",
+              "**Negligible** — `|d| = 0.09` is well below Cohen's `0.20` threshold for even a small effect; `p < 0.001` is driven by the massive sample (`N = 6,400`), not real-world impact.",
           },
         },
       ],
@@ -594,14 +594,14 @@ export const guide: TopicGuide = {
         "Budget **15 minutes** for active source-packet annotation before writing, leaving **~3 minutes per mark** across the 30-mark paper.",
         "Every evaluative paragraph must follow the **Source → Concept → Impact** chain: quote exact numbers/transcript lines → name the FA2027 Core Concept → explain how it alters the conclusion.",
         "Always check for **mixed-method divergence**: qualitative quotes often reveal *why* a quantitative metric had poor construct validity or huge SD!",
-        "In Q4 follow-up designs, never just write 'use a bigger sample' — specify **design, operationalization, cultural/ethical safeguards, and one realistic trade-off**.",
+        "In Q4, never just restate the sources — take a **position on the claim**, use **at least three of Sources 2–5**, weigh the evidence critically, and add **your own knowledge** of the HL extension.",
       ],
       whyItWorks:
         "IB Paper 3 markbands separate mid-band responses ('general methodological points') from top-band responses ('sustained, critical engagement with the specific sources'). Anchoring every claim to numbers, quotes, and Core Concepts guarantees your writing is impossible to dismiss as generic.",
       strategies: [
-        "When two variables are confounded across cultures (e.g., Country A gets Tech X, Country B gets Tech Y), your killer Q4 fix is **randomizing both Tech conditions inside each culture**.",
-        "Use a **3-column scratchpad** during the 15-minute read: `Quant Numbers` | `Qual Quotes & Reflexivity` | `Core Concepts + Q4 Fixes`.",
-        "Never skip the **trade-off sentence** in Q4: noting how higher experimental control reduces ecological validity (or longitudinal follow-up raises attrition) demonstrates Level 3 IB evaluation.",
+        "When two variables are confounded across cultures (e.g., Country A gets Tech X, Country B gets Tech Y), say so in Q2 and Q4: the design **cannot separate culture from technology**, so the claim cannot be given a causal reading.",
+        "Use a **3-column scratchpad** during the 15-minute read: `Quant Numbers` | `Qual Quotes & Reflexivity` | `Core Concepts + Claim: For / Against`.",
+        "Never skip the **weighing sentence** in Q4: say which source is the stronger evidence and why (design control, sample, effect size, credibility) before you conclude on the claim.",
       ],
       thinkDeeper:
         "Suppose a quantitative survey finds that 80% of students report 'high enjoyment' of an AI tutor (`M = 4.3/5`), while qualitative interviews reveal deep anxiety about surveillance and data privacy. Which source should a school policymaker trust more — or does the contradiction itself uncover a dual psychological reality?",
@@ -689,8 +689,8 @@ export const guide: TopicGuide = {
         level: "HL",
       },
       {
-        front: "What are the **4 core elements** of a top-band Paper 3 Q4 follow-up study?",
-        back: "(1) Directly repairs a specific flaw from the sources, (2) specifies sampling & operationalized design/coding, (3) embeds validity/trustworthiness + ethical safeguards, and (4) evaluates a realistic trade-off.",
+        front: "What are the **4 core elements** of a top-band Paper 3 Q4 synthesis answer?",
+        back: "(1) A clear position on the stated claim, (2) evidence from at least three of Sources 2–5, (3) critical weighing of that evidence (bias, measurement, causality, credibility), and (4) your own knowledge of the HL extension plus a reasoned conclusion.",
         level: "HL",
       },
     ],
@@ -703,7 +703,7 @@ export const guide: TopicGuide = {
       "Audit qualitative sources using **Credibility, Transferability, Dependability, and Confirmability** — NOT by complaining that a qualitative sample is 'too small to generalize'.",
       "Check **who interviewed whom** (power asymmetry, cultural insider/outsider status) to evaluate **personal & epistemological reflexivity**.",
       "Every Paper 3 paragraph must quote **specific figures, test results, or participant quotes** from the unseen sources and tie them explicitly to the **6 FA2027 Core Concepts**.",
-      "Spot **confounded cross-cultural designs** (e.g., Country A uses App X while Country B uses App Y): fix them in Q4 by randomizing both conditions *within* each culture.",
+      "Spot **confounded cross-cultural designs** (e.g., Country A uses App X while Country B uses App Y): name the confound in Q2 and Q4 and explain that culture and technology cannot be separated, so no causal conclusion on the claim is justified.",
       "Spot **visual distortion traps** immediately: truncated y-axes, missing error bars, and bivariate outliers inflating `r`.",
     ],
     misconceptions: [
@@ -749,7 +749,7 @@ export const guide: TopicGuide = {
       "Forgetting to check **practical significance (`d` or `r²`)** when a huge-`N` technology dataset reports `p < 0.01`.",
       "Applying quantitative criticisms ('no control group', 'cannot generalize from 8 interviewees') blindly to a qualitative source instead of auditing **credibility, transferability, dependability, and reflexivity**.",
       "Committing **quantification bias** by turning small interview counts (e.g., 4 of 6 participants) into sweeping percentage claims about whole cultures.",
-      "Proposing a vague Q4 follow-up ('do an experiment with more diverse participants') without specifying operationalized IV/DV, controls, ethics, and a realistic trade-off.",
+      "Writing a Q4 answer that only summarises the sources — without taking a position on the claim, using at least three of Sources 2–5, or adding your own knowledge of the HL extension.",
       "Confusing **Type I** (false positive, `α`) and **Type II** (false negative, `β`) errors, or forgetting that tightening `α` from `0.05` to `0.01` increases Type II risk.",
       "Missing **cross-source triangulation**: treating Source A (table) and Source B (quotes) in isolated silos rather than showing how the qualitative voice explains or challenges the quantitative numbers.",
     ],
@@ -769,10 +769,10 @@ export const guide: TopicGuide = {
         level: "HL",
       },
       {
-        topic: "Paper 3 Q4 Follow-Up Blueprint",
-        device: "F-O-R-E-T → 'Fix, Operationalize, Rigour, Ethics, Trade-off'",
+        topic: "Paper 3 Q4 Synthesis Blueprint",
+        device: "C-L-A-I-M → 'Claim, Link sources, Analyse, Include own knowledge, Make a conclusion'",
         explanation:
-          "Name the **F**law being repaired, **O**perationalize variables/sampling/protocol, build in **R**igour (blinding/reflexivity), add **E**thical Responsibility, and end with one honest **T**rade-off.",
+          "State your position on the **C**laim, **L**ink at least three of Sources 2–5, **A**nalyse the evidence critically (bias, measurement, causality, credibility), **I**nclude your own knowledge of the HL extension, and **M**ake a reasoned conclusion.",
         level: "HL",
       },
     ],

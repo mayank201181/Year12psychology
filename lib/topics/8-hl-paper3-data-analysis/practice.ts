@@ -1125,7 +1125,7 @@ export const practice: TopicPractice = {
           difficulty: "challenge",
           commandTerm: "Evaluate",
           guideRef: "paper3-exam-strategy",
-          strategy: "Source-anchored Paper 3 Q2+Q3 evaluation across 3 Core Concepts",
+          strategy: "Source-anchored Paper 3 evaluation across 3 Core Concepts",
           marks: 6,
           question:
             "**Mini Paper 3 Packet:**\n- **Source A (Quant, quasi-experiment):** Tokyo high-schoolers (`n = 40`) used a group-chat AI tutor for 10 days (`M = 78.4, SD = 6.2`); London undergraduates (`n = 40`) used a solo AI tutor (`M = 71.2, SD = 15.8`), `p = 0.008, d = 0.60`.\n- **Source B (Qual, 4 Tokyo interviewees):** P4 noted: *“We checked the AI together every evening so nobody fell behind before mock exams.”*\n- **Source C (Method):** Self-selected volunteers; identical English-language comprehension test.\n\nEvaluate this research packet using **Causality**, **Measurement**, and **Perspective**. [6 marks]",
@@ -1534,7 +1534,7 @@ export const practice: TopicPractice = {
       difficulty: "challenge",
       commandTerm: "Design",
       guideRef: "paper3-exam-strategy",
-      strategy: "Full Q4 Capstone: Longitudinal RCT + Explanatory Qual + Ethics + Trade-off",
+      strategy: "Design Capstone: Longitudinal RCT + Explanatory Qual + Ethics + Trade-off",
       marks: 9,
       question:
         "**Capstone Follow-up Design Proposal (extension practice):** Design and justify an **explanatory sequential mixed-method follow-up study** testing whether **autonomy-supportive** vs **gamified-streak** AI study coaches sustain long-term intrinsic motivation (**Change**) across two contrasting cultural contexts (e.g., Singapore and Finland). Address: (1) sampling & power, (2) randomized experimental operationalization & controls, (3) statistical analysis plan (`d`, skew, multiple testing), (4) qualitative reflexivity & trustworthiness, (5) ethical **Responsibility**, and (6) realistic methodological **trade-offs**. [9 marks]",
@@ -1582,7 +1582,7 @@ export const practice: TopicPractice = {
         { band: "0", marks: [0, 0], descriptor: "Response does not reach a standard described below." },
         { band: "1–3", marks: [1, 3], descriptor: "Outlines a basic follow-up study with limited operationalization, weak cross-cultural control, or minimal statistical/qualitative rigour." },
         { band: "4–6", marks: [4, 6], descriptor: "Designs a clear mixed-method cross-cultural study with randomization and ethics, though lacks preregistered statistical controls, full reflexivity/trustworthiness, or trade-offs." },
-        { band: "7–9", marks: [7, 9], descriptor: "Delivers an exemplary, exam-ready Paper 3 Q4 proposal integrating a priori power, 2 × 2 longitudinal randomization, back-translated blind Measurement, Bonferroni/d stats, full Lincoln & Guba trustworthiness + reflexivity, minor Responsibility, and explicit trade-offs." },
+        { band: "7–9", marks: [7, 9], descriptor: "Delivers an exemplary follow-up proposal integrating a priori power, 2 × 2 longitudinal randomization, back-translated blind Measurement, Bonferroni/d stats, full Lincoln & Guba trustworthiness + reflexivity, minor Responsibility, and explicit trade-offs." },
       ],
       hints: [
         "Walk systematically through all 6 prompt pillars — treat it like a mini-blueprint with exact numbers (`N`, weeks, random allocation per site).",

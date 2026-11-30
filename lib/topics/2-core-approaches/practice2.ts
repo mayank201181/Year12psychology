@@ -263,7 +263,7 @@ export const morePapers: Paper[] = [
         question:
           "Compare **structural MRI** and **functional MRI (fMRI)** in psychological research, referring to the Core Concept of **Measurement** and **one empirical study**. *(4 marks)*",
         modelAnswer:
-          "Both structural MRI and fMRI are non-invasive neuroimaging tools using strong magnetic fields rather than ionizing radiation to provide high spatial resolution of cortical and subcortical brain regions. However, they differ fundamentally in what they measure: structural MRI captures static high-resolution anatomy such as regional grey-matter volume, whereas fMRI tracks dynamic blood-oxygen-level-dependent (BOLD) haemodynamic changes to infer neural activation while a participant performs a live cognitive or emotional task. For instance, Draganski et al. (2004) used longitudinal structural MRI to document grey-matter expansion in visual-motion area V5/hMT after juggling practice, while Antonova et al. (2011) used fMRI to show reduced hippocampal BOLD activity during VR spatial encoding under scopolamine. From a Measurement perspective, fMRI introduces an indirect 1–2 second blood-flow lag and remains correlational unless paired with an experimental manipulation.",
+          "Both structural MRI and fMRI are non-invasive neuroimaging tools using strong magnetic fields rather than ionizing radiation to provide high spatial resolution of cortical and subcortical brain regions. However, they differ fundamentally in what they measure: structural MRI captures static high-resolution anatomy such as regional grey-matter volume, whereas fMRI tracks dynamic blood-oxygen-level-dependent (BOLD) haemodynamic changes to infer neural activation while a participant performs a live cognitive or emotional task. For instance, Draganski et al. (2004) used longitudinal structural MRI to document grey-matter expansion in visual-motion area V5/hMT after juggling practice, while Antonova et al. (2011) used fMRI to show reduced hippocampal BOLD activity during VR spatial encoding under scopolamine. From a Measurement perspective, fMRI introduces an indirect blood-flow signal that lags neural activity by ~4–6 seconds and remains correlational unless paired with an experimental manipulation.",
         markScheme: [
           {
             point: "Identifies a valid similarity (both are non-invasive magnetic-field neuroimaging tools offering strong spatial resolution).",
@@ -278,15 +278,15 @@ export const morePapers: Paper[] = [
             keywords: ["draganski", "maguire", "antonova", "v5", "hippocampal", "zhu"],
           },
           {
-            point: "Applies Measurement explicitly (indirect BOLD signal, ~1–2 s temporal lag, statistical thresholding, or correlational nature without IV manipulation).",
-            keywords: ["lag", "1–2", "indirect", "correlational", "temporal"],
+            point: "Applies Measurement explicitly (indirect BOLD signal lagging neural activity by ~4–6 s, statistical thresholding, or correlational nature without IV manipulation).",
+            keywords: ["lag", "4–6", "seconds", "indirect", "correlational", "temporal"],
           },
         ],
         commonError:
           "Only listing differences without stating a similarity (violating the IB command term 'Compare'), or claiming MRI exposes participants to harmful X-ray radiation.",
         hints: [
           "For 'Compare', include *both* a shared methodological strength and a sharp contrast in what each scan measures.",
-          "Include an explicit **Measurement** detail for fMRI (BOLD indirect blood flow and ~1–2 s temporal lag) alongside a named study.",
+          "Include an explicit **Measurement** detail for fMRI (BOLD indirect blood flow, lagging neural activity by ~4–6 s) alongside a named study.",
         ],
       },
       {
@@ -748,11 +748,11 @@ export const morePapers: Paper[] = [
         question:
           "Evaluate the **ecological validity** of **Loftus & Palmer's (1974)** misinformation research by contrasting it with **Yuille & Cutshall (1986)**, and explain **one legal Responsibility implication**. *(5 marks)*",
         modelAnswer:
-          "In Loftus and Palmer (1974), university participants watched brief car-crash videos and heard leading verbs: 'smashed' produced a mean estimate of 40.5 mph versus 31.8 mph for 'contacted', and one week later 32% of the 'smashed' group falsely recalled broken glass compared with 14% for 'hit' and 12% for controls. While this laboratory design established strong causal control over post-event misinformation Bias, it suffered low ecological validity: watching short video clips carried no genuine emotional arousal, personal threat, or real legal consequences. Challenging that lab generalization, Yuille and Cutshall (1986) interviewed real eyewitnesses to a fatal armed robbery outside a gun shop four months later and found witnesses remained highly accurate on central details and resisted two misleading questions inserted by researchers — showing high-salience real events can buffer memory against suggestibility. Nevertheless, because peripheral details and stressed witnesses remain vulnerable, the Core Concept of Responsibility has motivated police forces to replace leading interrogations with open-ended Cognitive Interviews and double-blind photo line-ups to prevent wrongful convictions.",
+          "In Loftus and Palmer (1974), university participants watched brief car-crash videos and heard leading verbs: 'smashed' produced a mean estimate of 40.8 mph versus 31.8 mph for 'contacted', and one week later 32% of the 'smashed' group falsely recalled broken glass compared with 14% for 'hit' and 12% for controls. While this laboratory design established strong causal control over post-event misinformation Bias, it suffered low ecological validity: watching short video clips carried no genuine emotional arousal, personal threat, or real legal consequences. Challenging that lab generalization, Yuille and Cutshall (1986) interviewed real eyewitnesses to a fatal armed robbery outside a gun shop four months later and found witnesses remained highly accurate on central details and resisted two misleading questions inserted by researchers — showing high-salience real events can buffer memory against suggestibility. Nevertheless, because peripheral details and stressed witnesses remain vulnerable, the Core Concept of Responsibility has motivated police forces to replace leading interrogations with open-ended Cognitive Interviews and double-blind photo line-ups to prevent wrongful convictions.",
         markScheme: [
           {
-            point: "Accurately summarizes Loftus & Palmer's (1974) findings (40.5 vs 31.8 mph; 32% vs 14%/12% broken glass) and strong internal control.",
-            keywords: ["40.5", "31.8", "32%", "broken glass", "causal"],
+            point: "Accurately summarizes Loftus & Palmer's (1974) findings (40.8 vs 31.8 mph; 32% vs 14%/12% broken glass) and strong internal control.",
+            keywords: ["40.8", "31.8", "32%", "broken glass", "causal"],
           },
           {
             point: "Identifies concrete ecological validity limitations of Loftus & Palmer's lab video clips (lack of real emotional arousal, stress, or consequences).",

@@ -403,7 +403,7 @@ export const practice: TopicPractice = {
           traps: [
             {
               spec: { type: "text", accept: ["social cognitive theory", "social learning theory"] },
-              feedback: "Social Cognitive Theory (Bandura & Bussey) focuses on modelling and reinforcement; Martin & Halverson (1981) proposed Gender Schema Theory.",
+              feedback: "Social Cognitive Theory (Bussey & Bandura) focuses on modelling and reinforcement; Martin & Halverson (1981) proposed Gender Schema Theory.",
             },
           ],
           hints: [
@@ -1307,7 +1307,7 @@ export const practice: TopicPractice = {
             {
               band: "5–6",
               marks: [5, 6],
-              descriptor: "Integrates Martin & Halverson (with empirical memory study) and Bandura & Bussey explicitly, examining bidirectional interaction and cultural Change/Perspective.",
+              descriptor: "Integrates Martin & Halverson (with empirical memory study) and Bussey & Bandura explicitly, examining bidirectional interaction and cultural Change/Perspective.",
             },
           ],
         },

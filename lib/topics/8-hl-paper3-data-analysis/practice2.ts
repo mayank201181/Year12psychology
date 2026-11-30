@@ -772,7 +772,7 @@ export const morePapers: Paper[] = [
         difficulty: "challenge",
         commandTerm: "Design",
         guideRef: "paper3-exam-strategy",
-        strategy: "Full Paper 3 Q4 blueprint repairing self-selection, 6-day novelty, missing qualitative voice, ethics, and trade-off",
+        strategy: "Full follow-up blueprint repairing self-selection, 6-day novelty, missing qualitative voice, ethics, and trade-off",
         marks: 6,
         question:
           "**Follow-up Design Task (extension practice):** An unseen packet found a `6`-day spike in study minutes (`d = 0.78`) when Year 12 volunteers self-selected into a public XP-leaderboard app compared with non-volunteers using a plain checklist, with no qualitative follow-up. Design and justify a **follow-up mixed-method experiment** repairing these flaws, specifying: (1) sampling and random allocation, (2) operationalized IV/DV and active control, (3) longitudinal post-removal **Change** check, (4) reflexive qualitative triangulation, (5) ethical **Responsibility**, and (6) one realistic methodological **trade-off**.",
@@ -812,7 +812,7 @@ export const morePapers: Paper[] = [
           { band: "0", marks: [0, 0], descriptor: "Response does not reach a standard described below." },
           { band: "1–2", marks: [1, 2], descriptor: "Proposes a vague follow-up ('use more students for longer') lacking concrete operationalization, controls, qualitative rigour, or ethics." },
           { band: "3–4", marks: [3, 4], descriptor: "Designs a coherent randomized longitudinal follow-up with ethics, though misses active control blinding, post-removal overjustification check, qualitative trustworthiness, or a trade-off." },
-          { band: "5–6", marks: [5, 6], descriptor: "Delivers an exemplary Q4 mixed-method blueprint addressing powered stratified randomization, single-blind active control, post-removal Change, reflexive qualitative triangulation, minor Responsibility, and a realistic trade-off." },
+          { band: "5–6", marks: [5, 6], descriptor: "Delivers an exemplary mixed-method blueprint addressing powered stratified randomization, single-blind active control, post-removal Change, reflexive qualitative triangulation, minor Responsibility, and a realistic trade-off." },
         ],
         commonError:
           "Writing 'use a bigger sample and interview some people' without operationalizing an active control condition, a post-removal wave for overjustification, or an honest trade-off.",

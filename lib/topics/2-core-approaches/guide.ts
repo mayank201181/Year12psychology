@@ -31,7 +31,7 @@ export const guide: TopicGuide = {
 - **Hippocampus** (medial temporal lobe): consolidates new explicit/declarative memories and builds spatial maps; bilateral damage produces severe anterograde amnesia (Case of **H.M.**, Scoville & Milner, 1957).
 - **Amygdala** (limbic system): evaluates emotional salience, threat detection, and fear conditioning, modulating how strongly emotional memories are consolidated via hippocampal links.
 - **Prefrontal Cortex (PFC)**: governs executive functions — working-memory updating, impulse inhibition, decision-making, and emotional regulation (illustrated historically by Phineas Gage and modern fMRI studies).
-- **Neuroimaging & Measurement**: **Structural MRI** captures high-resolution static anatomy (grey-matter volume, e.g. Maguire et al., 2000; Draganski et al., 2004), whereas **fMRI** tracks blood-oxygen-level-dependent (BOLD) haemodynamic changes to infer active regions during tasks (strong spatial resolution, ~1–2 s temporal lag, correlational rather than strictly causal).
+- **Neuroimaging & Measurement**: **Structural MRI** captures high-resolution static anatomy (grey-matter volume, e.g. Maguire et al., 2000; Draganski et al., 2004), whereas **fMRI** tracks blood-oxygen-level-dependent (BOLD) haemodynamic changes to infer active regions during tasks (strong spatial resolution, temporal resolution of seconds because the BOLD response lags neural activity by ~4–6 s, correlational rather than strictly causal).
 
 ### 2. Neuroplasticity & Synaptic Pruning (**Change**)
 **Neuroplasticity** is the brain's lifelong ability to reorganize synaptic connections in response to experience, learning, or injury:
@@ -372,7 +372,7 @@ A **schema** is an organized mental framework of prior knowledge, expectations, 
         "Connect Loftus & Palmer (1974) to **ecological validity** (watching video clips lacks the emotional arousal of real accidents — contrast with Yuille & Cutshall, 1986 real-world gun-shop witnesses).",
       ],
       thinkDeeper:
-        "In Brewer & Treyens's (1981) office study, participants recalled a totally schema-*inconsistent* skull almost as well as a schema-consistent desk. Why does Schema Theory predict *both* forgetting of mildly inconsistent items (picnic basket) and strong memory for bizarrely inconsistent items (skull) — and does this make Schema Theory harder to falsify?",
+        "In Brewer & Treyens's (1981) office study, participants recalled a totally schema-*inconsistent* skull surprisingly often, though still far less often than a schema-consistent desk. Why does Schema Theory predict *both* forgetting of mildly inconsistent items (picnic basket) and strong memory for bizarrely inconsistent items (skull) — and does this make Schema Theory harder to falsify?",
     },
 
     // =========================================================================

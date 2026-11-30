@@ -1925,7 +1925,7 @@ export const mcqPapers: Paper[] = [
         level: "HL",
         commandTerm: "Examine",
         guideRef: "six-core-concepts",
-        strategy: "Henrich et al. (2010) WEIRD audit implications",
+        strategy: "Henrich et al. (2010) WEIRD review implications",
         question:
           "Henrich, Heine, and Norenzayan (2010) reported that roughly 96% of participants in leading psychology journals came from Western industrialised nations representing about 12% of the world's population. What methodological implication follows most accurately?",
         options: [
@@ -1940,7 +1940,7 @@ export const mcqPapers: Paper[] = [
           "Link demographic over-representation to **Bias** and universalist assumptions to **Perspective**.",
         ],
         explanation:
-          "Henrich et al.'s (2010) **WEIRD** audit shows that generalising Western undergraduate norms to all humanity compounds **sampling Bias** with an **imposed-etic Perspective**. Two classic traps are assuming a larger Western sample cures cultural bias, or swinging to the extreme claim that Western labs lack **internal validity** (tight lab control can still yield strong internal validity within that group).",
+          "Henrich et al.'s (2010) **WEIRD** review shows that generalising Western undergraduate norms to all humanity compounds **sampling Bias** with an **imposed-etic Perspective**. Two classic traps are assuming a larger Western sample cures cultural bias, or swinging to the extreme claim that Western labs lack **internal validity** (tight lab control can still yield strong internal validity within that group).",
       },
       {
         id: "1-concepts-methodology-m4-q20",

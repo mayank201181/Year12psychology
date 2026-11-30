@@ -450,7 +450,7 @@ Emmy Werner & Ruth Smith (1982, 1992, 2001) tracked **698 infants** born in 1955
       ],
       keyPoints: [
         "Erikson's adolescent task (*Identity vs Role Confusion*) was operationalized by **Marcia (1966)** into four statuses across Exploration × Commitment: **Achievement, Moratorium, Foreclosure, Diffusion**.",
-        "Gender development integrates **biological predispositions**, **Gender Schema Theory** (Martin & Halverson: schemas distort counter-stereotypical memory), and **Social Cognitive Theory** (Bandura & Bussey: modelling and reinforcement).",
+        "Gender development integrates **biological predispositions**, **Gender Schema Theory** (Martin & Halverson: schemas distort counter-stereotypical memory), and **Social Cognitive Theory** (Bussey & Bandura: modelling and reinforcement).",
         "**Theory of Mind** (false-belief understanding via Baron-Cohen's Sally-Anne task) typically emerges explicitly around age 4, though verbal task demands and neurodiversity perspectives complicate interpretation.",
         "**Werner's 40-year Kauai study** proves adversity is not destiny: **protective factors** across biological, cognitive, and sociocultural levels foster lifelong **resilience** and **Change**.",
       ],
