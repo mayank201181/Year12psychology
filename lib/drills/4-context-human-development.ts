@@ -76,7 +76,7 @@ const piagetVygotskyClassifier: Drill = {
         const [oldCat, fact, newCat] = rng.pick(pairs);
         const age = rng.int(3, 6);
         return {
-          prompt: `${name} (age ${age}) initially grouped everything swimming or flying into "${oldCat}". After an adult explains that ${fact}, ${name} creates a distinct category for "${newCat}". Name this Piagetian schema-revision process.`,
+          prompt: `${name} (age ${age}) initially grouped all similar-looking things together as "${oldCat}". After an adult explains that ${fact}, ${name} creates a distinct category for "${newCat}". Name this Piagetian schema-revision process.`,
           answer: { type: "text", accept: ["accommodation", "schema accommodation"], display: "accommodation" },
           traps: [
             {
@@ -321,7 +321,7 @@ const piagetVygotskyClassifier: Drill = {
       ];
       const months = rng.pick(["3.5", "4", "4.5"]);
       return {
-        prompt: `To bypass motor-reaching limits in Piaget's sensorimotor tests, Baillargeon & DeVos (1991) measured ${months}-month-olds' longer gaze at impossible events such as ${rng.pick(paradigms)}. Name this looking-time method (three words, hyphenated or spaced).`,
+        prompt: `To bypass motor-reaching limits in Piaget's sensorimotor tests, Baillargeon and colleagues (1985–1991) measured ${months}-month-olds' longer gaze at impossible events such as ${rng.pick(paradigms)}. Name this looking-time method (three words, hyphenated or spaced).`,
         answer: { type: "text", accept: ["violation-of-expectation", "violation of expectation", "voe"], display: "violation-of-expectation" },
         hint: "Infants stare longer when an event violates what they expect hidden objects to do.",
         solution: [
@@ -704,11 +704,11 @@ const marciaIdentityResilience: Drill = {
       ]);
       const cAge = rng.int(5, 8);
       return {
-        prompt: `${child} (age ${cAge}) ${cue}. Name the three-word theory developed by **Bandura & Bussey (1999)** that explains gender development through observational modelling and social sanctioning.`,
+        prompt: `${child} (age ${cAge}) ${cue}. Name the three-word theory developed by **Bussey & Bandura (1999)** that explains gender development through observational modelling and social sanctioning.`,
         answer: { type: "text", accept: ["social cognitive theory", "social learning theory"], display: "social cognitive theory" },
         hint: "Bandura's contemporary sociocultural-cognitive model.",
         solution: [
-          "Modelling, vicarious reinforcement, and social sanctioning define Bandura & Bussey's **Social Cognitive Theory** of gender development.",
+          "Modelling, vicarious reinforcement, and social sanctioning define Bussey & Bandura's **Social Cognitive Theory** of gender development.",
         ],
       };
     }

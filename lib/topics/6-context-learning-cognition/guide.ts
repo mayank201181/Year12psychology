@@ -41,7 +41,7 @@ Key temporal dynamics illustrate behavioural **Change**:
 - **Spontaneous recovery:** After a rest pause following extinction, presenting the CS alone briefly revives a weakened CR.
 - **Stimulus generalization** occurs when stimuli similar to the CS (e.g., any fluffy white object) also elicit the CR; **stimulus discrimination** occurs when the organism learns to respond only to the specific CS.
 
-**Ethics & Biological Boundaries:** Watson & Rayner (1920) conditioned 9-month-old **"Little Albert"** to fear a white rat (NS) by clanging a steel bar (UCS) behind his head, observing generalization to a rabbit and fur coat. From an FA2027 **Responsibility** lens, the study violated protection from psychological harm, right to withdraw, and debriefing/deconditioning; from a **Measurement** lens, it was a single-case observation vulnerable to experimenter bias. Moreover, classical conditioning is not infinitely flexible: **Garcia & Koelling (1966)** showed that rats rapidly learned **conditioned taste aversion** (linking sweetened water to radiation-induced nausea hours later) but failed to link flashing lights/noise to nausea, supporting Seligman's **biological preparedness** (evolutionary constraints from a Biological **Perspective**).
+**Ethics & Biological Boundaries:** Watson & Rayner (1920) conditioned 11-month-old **"Little Albert"** to fear a white rat (NS) by clanging a steel bar (UCS) behind his head, observing generalization to a rabbit and fur coat. From an FA2027 **Responsibility** lens, the study violated protection from psychological harm, right to withdraw, and debriefing/deconditioning; from a **Measurement** lens, it was a single-case observation vulnerable to experimenter bias. Moreover, classical conditioning is not infinitely flexible: **Garcia & Koelling (1966)** showed that rats rapidly learned **conditioned taste aversion** (linking sweetened water to radiation-induced nausea hours later) but failed to link flashing lights/noise to nausea, supporting Seligman's **biological preparedness** (evolutionary constraints from a Biological **Perspective**).
 
 ### 2. Operant Conditioning (Skinner, 1938)
 Building on Thorndike's **Law of Effect** (behaviours followed by satisfying consequences strengthen), Skinner showed that *voluntary* behaviours are shaped by their consequences:
@@ -219,7 +219,7 @@ Biologically, **Rizzolatti et al. (1996)** discovered **mirror neurons** in maca
         problem:
           "Two IB Psychology classes study a dense 250-word passage for identical total time:\n- **Group SSSS** reads the passage four times consecutively and predicts they will recall **78%** one week later.\n- **Group STTT** reads it once, then writes three closed-book free-recall tests (no feedback) and predicts they will recall only **61%**.\n\n**Before looking ahead:** Which group scores higher 5 minutes later, which scores dramatically higher 1 week later, and *why* do students' confidence ratings point in the exact wrong direction?",
         idea:
-          "In **Roediger & Karpicke (2006)**, repeated reading slightly edged out testing after 5 minutes (81% vs 75%), creating a dangerous **metacognitive illusion of competence** from reading fluency. Yet after **1 week**, repeated reading collapsed to **40%** while retrieval practice retained **61%** — a **52.5% relative advantage** — because effortful retrieval actively drives synaptic consolidation (**LTP**) and strengthens retrieval cues.",
+          "In **Roediger & Karpicke (2006)**, repeated reading slightly edged out testing after 5 minutes (83% vs 71%), creating a dangerous **metacognitive illusion of competence** from reading fluency. Yet after **1 week**, repeated reading collapsed to **40%** while retrieval practice retained **61%** — a **52.5% relative advantage** — because effortful retrieval actively drives synaptic consolidation (**LTP**) and strengthens retrieval cues.",
       },
       body: `To explain how temporary study experiences become durable expertise, FA2027 Context 4 integrates cellular **Biological** plasticity with information-processing **Cognitive** constraints.
 
@@ -770,7 +770,7 @@ Executive function does not develop in a social vacuum — environmental context
       },
       {
         front: "What was the key crossover finding of Roediger & Karpicke's (2006) testing-effect study?",
-        back: "After 5 minutes, repeated reading slightly beat testing (~81% vs 75%); after **1 week**, retrieval practice vastly outperformed rereading (~61% vs 40%), exposing students' metacognitive illusion of fluency.",
+        back: "After 5 minutes, repeated reading slightly beat testing (~83% vs 71%); after **1 week**, retrieval practice vastly outperformed rereading (~61% vs 40%), exposing students' metacognitive illusion of fluency.",
         level: "SL",
       },
       {

@@ -124,9 +124,9 @@ const OPERANT_CASES: OperantCase[] = [
     why: "Using humour *increases* (reinforcement) because pleasant applause is *added* (positive).",
   },
   {
-    text: (n) => `${n} receives a steep speeding fine after driving 20 km/h over the limit, causing ${n} to drive far more slowly afterward.`,
+    text: (n) => `${n} receives a stern roadside reprimand from a traffic officer after driving 20 km/h over the limit, causing ${n} to drive far more slowly afterward.`,
     quadrant: "positive punishment",
-    why: "Speeding *decreases* (punishment) because an aversive fine is *added* (positive).",
+    why: "Speeding *decreases* (punishment) because an aversive reprimand is *added* (positive).",
   },
   {
     text: (n) => `${n} is assigned two extra laps of sprint drills after arriving late to basketball practice, sharply reducing late arrivals.`,
@@ -548,7 +548,7 @@ const eyewitnessDrill: Drill = {
     }
 
     if (tier === 2) {
-      const total = rng.pick([20, 25, 40, 50, 80, 100] as const);
+      const total = rng.pick([20, 25, 40, 50, 100] as const);
       const minK = Math.max(3, Math.floor(total * 0.12));
       const maxK = Math.floor(total * 0.48);
       const k = rng.int(minK, maxK);

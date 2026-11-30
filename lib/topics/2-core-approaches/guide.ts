@@ -222,7 +222,7 @@ Because sensory input far exceeds processing bandwidth, **selective attention** 
 
 - **Supporting evidence**:
   - **Serial Position Effect (Glanzer & Cunitz, 1966)**: participants recalling a 15-word list remember the earliest words (**primacy effect** — rehearsed into LTM) and the final words (**recency effect** — still active in STM). Inserting a 30-second counting distractor task eliminates the recency effect while leaving primacy intact, confirming separate STM and LTM stores.
-  - **Neuropsychological double dissociation**: **H.M. (Scoville & Milner, 1957)** had bilateral hippocampal removal, retaining normal STM digit span (~18 s) while losing the ability to consolidate new explicit LTM (anterograde amnesia); **Clive Wearing** similarly retained procedural piano skill despite devastated episodic LTM.
+  - **Neuropsychological double dissociation**: **H.M. (Scoville & Milner, 1957)** had bilateral hippocampal removal, retaining a normal STM digit span while losing the ability to consolidate new explicit LTM (anterograde amnesia); **Clive Wearing** similarly retained procedural piano skill despite devastated episodic LTM.
 - **Limitations**: Overly passive and linear — treats STM as a single unitary box and overemphasizes rote maintenance rehearsal over meaningful elaborative encoding (Craik & Lockhart's Levels of Processing).
 
 ### 2. The Working Memory Model (Baddeley & Hitch, 1974; Baddeley, 2000)
@@ -241,7 +241,7 @@ Replacing MSM's single passive STM, the **Working Memory Model (WMM)** portrays 
 A **schema** is an organized mental framework of prior knowledge, expectations, and cultural scripts stored in LTM that guides encoding, comprehension, and retrieval.
 - **Bartlett (1932) — *The War of the Ghosts***: British participants read and repeatedly reproduced a Native American folk tale. Over serial reproductions, recalls grew shorter (**levelling**), emphasized familiar details (**sharpening**), and replaced unfamiliar cultural concepts ('hunting seals', 'canoes') with British-schema equivalents ('going fishing', 'boats' — **assimilation / rationalization**). Memory is therefore **reconstructive**, not a video playback (**Bias**).
 - **Brewer & Treyens (1981) — Office Schema**: participants waited 35 seconds in a staged graduate student's office, then recalled its contents. Most recalled schema-consistent items (desk, chair) and **falsely recalled books** that were absent (30% falsely reported books!), while missing schema-inconsistent items (a picnic basket) — though highly unusual salient objects (a skull) were sometimes well remembered.
-- **Loftus & Palmer (1974) — Post-Event Misinformation**: participants watched car-crash films and estimated speed when asked *"About how fast were the cars going when they [hit / smashed / collided / bumped / contacted] into each other?"*. The verb **"smashed"** yielded a mean estimate of **40.5 mph** vs **31.8 mph** for **"contacted"** (34.0 mph for **"hit"**). One week later (Experiment 2), **32%** of the "smashed" group falsely recalled seeing broken glass vs **14%** of "hit" and **12%** of controls — proving leading post-event schemas actively rewrite memory traces (**Bias** & **Responsibility** in eyewitness testimony).`,
+- **Loftus & Palmer (1974) — Post-Event Misinformation**: participants watched car-crash films and estimated speed when asked *"About how fast were the cars going when they [hit / smashed / collided / bumped / contacted] into each other?"*. The verb **"smashed"** yielded a mean estimate of **40.8 mph** vs **31.8 mph** for **"contacted"** (34.0 mph for **"hit"**). One week later (Experiment 2), **32%** of the "smashed" group falsely recalled seeing broken glass vs **14%** of "hit" and **12%** of controls — proving leading post-event schemas actively rewrite memory traces (**Bias** & **Responsibility** in eyewitness testimony).`,
       diagram: `<svg viewBox="0 0 580 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Comparison diagram of Atkinson and Shiffrin Multi-Store Model on top versus Baddeley and Hitch Working Memory Model on bottom">
   <rect x="0" y="0" width="580" height="330" fill="#ffffff" rx="12"/>
 
@@ -751,7 +751,7 @@ Self-concept comprises both **personal identity** (unique traits) and **social i
       },
       {
         front: "Loftus & Palmer (1974) — Leading Question Effect",
-        back: "Changing a single verb ('smashed' vs 'contacted') raised estimated crash speed from 31.8 mph to 40.5 mph and caused 32% of 'smashed' participants to falsely recall broken glass (vs 14% for 'hit').",
+        back: "Changing a single verb ('smashed' vs 'contacted') raised estimated crash speed from 31.8 mph to 40.8 mph and caused 32% of 'smashed' participants to falsely recall broken glass (vs 14% for 'hit').",
         level: "SL",
       },
       {
@@ -1013,7 +1013,7 @@ Self-concept comprises both **personal identity** (unique traits) and **social i
       {
         name: "HL Link: Relative Percentage Change in Brain Volume / Speed Estimate",
         formula: "{{\"% Change\" = ((V_2 - V_1) / V_1) * 100}}",
-        note: "Used to compare neuroimaging grey-matter shifts (Draganski et al.) or Loftus & Palmer mean speed estimates ('smashed' vs 'contacted' = +27.4%).",
+        note: "Used to compare neuroimaging grey-matter shifts (Draganski et al.) or Loftus & Palmer mean speed estimates ('smashed' vs 'contacted' = +28.3%).",
         level: "HL",
       },
     ],

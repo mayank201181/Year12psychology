@@ -54,7 +54,7 @@ export const guide: TopicGuide = {
         "- **Bar Charts with Error Bars:** Always read the **caption/legend** to check whether error bars show **±1 SD** (spread of raw individual scores) or **95% Confidence Intervals (95% CI)** (precision of the estimated population mean). Huge, heavily overlapping `±1 SD` bars warn that individual variability swamps the average difference between conditions.",
         "- **Scatterplots (Correlations):** Describe four features systematically — **direction** (positive/negative), **strength** (tight vs diffuse cloud), **form** (linear vs curvilinear, e.g., Yerkes–Dodson inverted-U arousal–motivation curve), and **bivariate outliers** (one extreme point can artificially inflate Pearson {{r}}).",
         "- **Visual Distortion Traps (Bias & Measurement):**",
-        "  1. **Truncated y-axis:** Starting a bar chart at `60` instead of `0` makes a tiny `2`-point gap (`63` vs `65`) look three times taller!",
+        "  1. **Truncated y-axis:** Starting a bar chart at `60` instead of `0` makes a tiny `2`-point gap (`63` vs `65`) look about two-thirds taller (5 units vs 3 above the axis start) instead of 3% taller!",
         "  2. **Unequal axis intervals** or **cherry-picked time windows** hiding baseline trends.",
         "  3. **Missing error bars** concealing massive within-group noise.",
       ].join("\n"),
@@ -496,14 +496,14 @@ export const guide: TopicGuide = {
         "4. **HL Extension Pass:** Note how **Culture**, **Motivation** (e.g., SDT autonomy/competence/relatedness, overjustification), and **Technology** (cognitive offloading, algorithmic nudges, attentional switching) interact inside the scenario.",
         "",
         "### 2. Navigating the 4-Question Paper 3 Progression (~3 min per mark)",
-        "- **Question 1 — Interpreting & Identifying Findings from Sources:** Directly extract and describe trends, descriptive/inferential stats, or qualitative themes. *Rule:* quote exact means, SDs, {{p}}-values, effect sizes, or participant identifiers (`P2`, `Source A`).",
-        "- **Question 2 — Methodological Evaluation (Bias, Measurement, Causality):** Evaluate internal/construct/ecological validity, reliability, statistical vs practical significance, or qualitative trustworthiness. *Rule:* explain **how** each flaw specifically distorted *this* study's outcome (direction of bias or rival causal explanation).",
-        "- **Question 3 — Ethical Responsibility & Cultural/Theoretical Perspective:** Examine ethical dilemmas (informed consent with minors, digital trace-data privacy, deception/debriefing, psychological harm from social-comparison rankings) and cultural/theoretical lenses (emic vs etic validity, imposed-etic scales, Biological/Cognitive/Sociocultural perspectives).",
-        "- **Question 4 — Justified Follow-Up Design / Extension:** Propose a concrete, ethically sound follow-up study (using one or more of the 4 FA2027 methods — Experiment, Survey, Interview, Observation — or an explanatory mixed-method design) that **directly repairs a limitation diagnosed earlier**. Specify:",
-        "  1. **Target population & sampling** (justifying cultural/demographic fit),",
-        "  2. **Design & operationalized variables** (IV/DV, control condition, random allocation / counterbalancing, or semi-structured interview + coding protocol),",
-        "  3. **Rigour checks** (blinding, validated culturally adapted scales, power/effect size, or member checking/reflexivity/audit trail),",
-        "  4. **Ethics & realistic trade-off** (acknowledging one remaining limitation of your own design shows Level 3 examiner maturity!).",
+        "- **Question 1 — Interpretation of a Graph (3 marks):** Explain **one** issue that limits the interpretation of the information in Source 1 (a bar graph, box plot, histogram, line graph, frequency table or scatterplot). *Rule:* name the issue precisely (truncated axis, missing error bars, outlier, unclear scale, small or unequal groups) and explain **why** it limits what can be concluded.",
+        "- **Question 2 — Data Analysis (6 marks):** Analyse the findings of one given source and state a conclusion. *Rule:* quote exact figures (means, medians, SDs, {{p}}-values, effect sizes), say what they show, and finish with one explicit conclusion linked to the claim the paper is testing.",
+        "- **Question 3 — Research Considerations (6 marks):** A qualitative-research question on one of three considerations: how the researcher could improve the **credibility** of the findings, how the researcher could avoid **bias**, or to what extent the findings are **transferable** to other populations or contexts. *Rule:* tie each technique (member checking, triangulation, reflexivity, thick description) to the specific study in the source.",
+        "- **Question 4 — Synthesis (15 marks):** Discuss the claim stated in the paper, using your own knowledge and at least three of Sources 2–5. Half the marks on the paper sit here, so plan it. A top-band answer includes:",
+        "  1. **A clear position on the claim** (supported, partly supported or not supported),",
+        "  2. **Evidence from at least three of Sources 2–5** (quote figures or participant words, and show where the sources converge or contradict each other),",
+        "  3. **Critical weighing of that evidence** (bias, measurement, causality, statistical vs practical significance, credibility and transferability),",
+        "  4. **Your own knowledge** of the HL extension (Culture, Motivation or Technology) and a reasoned conclusion on the claim.",
       ].join("\n"),
       diagram: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 268" role="img" aria-label="Four-question HL Paper 3 source packet workflow showing 15 minute source audit feeding Q1 findings, Q2 methodological evaluation, Q3 ethics and perspective, and Q4 justified follow-up design within 1 hour 45 minutes">
   <rect x="0" y="0" width="600" height="268" rx="12" fill="#ffffff"/>
@@ -650,7 +650,7 @@ export const guide: TopicGuide = {
       },
       {
         front: "What does the **coefficient of determination (`r²`)** tell you when `r = −0.60`?",
-        back: "`r² = (−0.60)² = 0.36`, meaning **36% of variance** is shared between the two variables (and **64%** is unexplained by other factors). `r²` is always non-negative.",
+        back: "`r² = (−0.60)² = 0.36`, meaning **36% of variance** is shared between the two variables (and **64%** is left to other factors). `r²` is always non-negative.",
         level: "HL",
       },
       {
@@ -714,7 +714,7 @@ export const guide: TopicGuide = {
       },
       {
         wrong: "A statistically significant result (`p < 0.001`) proves the psychological effect is huge and practically important.",
-        right: "With large samples (e.g., `N = 10,000` app logs), even a tiny `0.3`-point difference (`d = 0.05`) achieves `p < 0.001`. Always check **Cohen's `d`** or **`r²`** for practical magnitude.",
+        right: "With large samples (e.g., `N = 100,000` app logs), even a tiny `0.3`-point difference (`d = 0.05`) achieves `p < 0.001`. Always check **Cohen's `d`** or **`r²`** for practical magnitude.",
         level: "HL",
       },
       {

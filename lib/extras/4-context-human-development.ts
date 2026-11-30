@@ -47,10 +47,10 @@ const SVG_RESILIENCE_LAYERS = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="
 export const extras: TopicExtras = {
   hook: "At age two, a toddler's prefrontal cortex holds roughly **twice as many synaptic connections** as an adult university professor's—yet losing half of those connections over the next twenty years is precisely what powers faster abstract reasoning! Meanwhile, across 40 years on the island of Kauai, Emmy Werner discovered that one-third of newborns facing severe poverty and family chaos grew into thriving, compassionate adults. Context 2: Human Development reveals how biology, active schemas, and cultural mentors constantly rewrite what we thought was 'fixed' from birth.",
   didYouKnow: [
-    "Prefrontal cortex synaptic pruning and myelination do not finish at age 18—structural MRI studies (Petanjek et al., 2011) show fine-tuning continues well into the mid-20s.",
+    "Prefrontal cortex synaptic pruning and myelination do not finish at age 18—post-mortem dendritic-spine counts (Petanjek et al., 2011) show pruning continues well into the third decade of life.",
     "In **van IJzendoorn & Kroonenberg's (1988)** meta-analysis of 1,990 infants across 8 nations, variation *within* the same country was roughly **1.5× larger** than variation *between* countries—meaning two neighbourhoods in the same city can differ more in Strange Situation scores than two countries!",
     "**Renee Baillargeon (1991)** discovered that 3.5-month-olds stare noticeably longer when a tall carrot magically fails to appear in a cutout window—showing babies track hidden objects months before they have the motor coordination to lift a blanket.",
-    "In **Chein et al.'s (2011)** simulated driving experiment, merely knowing two friends were watching in the next room doubled adolescent risk-taking and lit up the ventral striatum—without altering adult drivers at all.",
+    "In **Chein et al.'s (2011)** simulated driving experiment, merely knowing two friends were watching in the next room significantly increased adolescent risk-taking and lit up the ventral striatum—without altering adult drivers at all.",
     "Before creating the Baltimore Strange Situation, **Mary Ainsworth** spent months doing naturalistic home observations in rural Uganda (1954–1955), watching how Ganda mothers responded to infants in everyday village life.",
     "In **Emmy Werner's 40-year Kauai study**, even high-risk teenagers who struggled at age 18 often achieved major recovery by age 32–40 through supportive partners, further education, or military/community mentorship—proof of lifelong **Change**.",
   ],
@@ -65,7 +65,7 @@ export const extras: TopicExtras = {
       ],
       steps: [
         "With classmates acting as observers (or with younger siblings *only* after parental consent + child assent!), demonstrate the classic liquid conservation pour and note the exact wording used ('Are they the same, or does one have more?').",
-        "Compare Piaget's standard wording (repeating the question twice after pouring—which Samuel & Bryant, 1984 showed nudges children to think their first answer was wrong!) against a single-question version.",
+        "Compare Piaget's standard wording (asking the same question both before and after pouring—which Samuel & Bryant, 1984 showed nudges children to think their first answer was wrong!) against a single-question version.",
         "Sketch a tabletop map of Hughes's (1975) intersecting walls and test how quickly classmates can identify the 'blind spot' hidden from two observers, reflecting on why 'human sense' improves **Measurement** validity.",
       ],
       maths:

@@ -85,8 +85,8 @@ const SVG_SCATTER_OUTLIER = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 
   <line x1="100" y1="170" x2="450" y2="54" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5 4"/>
   <text x="424" y="76" text-anchor="end" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#dc2626">Extreme point (46, 42)</text>
   <rect x="250" y="144" width="218" height="44" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
-  <text x="260" y="162" font-family="system-ui, sans-serif" font-size="10.5" fill="#1e293b">With extreme point: r = +0.94</text>
-  <text x="260" y="179" font-family="system-ui, sans-serif" font-size="10.5" fill="#1e293b">Without extreme point: r = +0.31</text>
+  <text x="260" y="162" font-family="system-ui, sans-serif" font-size="10.5" fill="#1e293b">With extreme point: r = +0.98</text>
+  <text x="260" y="179" font-family="system-ui, sans-serif" font-size="10.5" fill="#1e293b">Without extreme point: r = +0.56</text>
 </svg>`;
 
 export const paper: ExamPaper = {
@@ -174,7 +174,7 @@ export const paper: ExamPaper = {
       topicId: "2-core-approaches",
       guideRef: "biological-approach",
       commandTerm: "Explain",
-      question: "In Antonova et al.'s (2011) fMRI experiment, healthy males injected with **scopolamine** showed significantly lower hippocampal activation and worse spatial navigation in a virtual arena than placebo controls. What neurobiological mechanism does this demonstrate?",
+      question: "In Antonova et al.'s (2011) fMRI experiment, healthy males injected with **scopolamine** showed significantly lower hippocampal activation during a virtual-arena spatial memory task than when the same men were given a placebo. What neurobiological mechanism does this demonstrate?",
       options: [
         "Scopolamine acted as a dopamine agonist that accelerated synaptic pruning in the motor cortex.",
         "Scopolamine acted as an acetylcholine receptor antagonist that disrupted hippocampal memory encoding.",
@@ -186,7 +186,7 @@ export const paper: ExamPaper = {
         "Recall which neurotransmitter is central to memory encoding in the hippocampus and whether scopolamine mimics or blocks it.",
         "An antagonist binds to postsynaptic receptors and blocks the natural neurotransmitter from firing.",
       ],
-      explanation: "Scopolamine is a temporary **acetylcholine (ACh) receptor antagonist**: by blocking ACh binding in the hippocampus, it reduced BOLD activation and impaired spatial-memory encoding relative to placebo, providing controlled experimental evidence for ACh's role in memory.",
+      explanation: "Scopolamine is a temporary **acetylcholine (ACh) receptor antagonist**: by blocking ACh binding in the hippocampus, it reduced hippocampal BOLD activation during spatial-memory encoding relative to placebo, providing controlled experimental evidence for ACh's role in memory.",
     },
     {
       id: "exam-mcq-q05",
@@ -559,7 +559,7 @@ export const paper: ExamPaper = {
       topicId: "7-hl-extensions",
       guideRef: "hl-synthesizing-extensions",
       commandTerm: "Analyse",
-      question: "Orben and Przybylski's (2019) large-scale specification-curve analysis of over 350,000 adolescents found that digital technology use accounted for roughly **0.4%** of variance in well-being—smaller than wearing glasses or eating potatoes. What nuanced conclusion should HL Psychology students draw?",
+      question: "Orben and Przybylski's (2019) large-scale specification-curve analysis of over 350,000 adolescents found that digital technology use accounted for roughly **0.4%** of variance in well-being—about the same as eating potatoes and smaller than wearing glasses. What nuanced conclusion should HL Psychology students draw?",
       options: [
         "Digital technology has zero psychological impact on any individual adolescent under any circumstance.",
         "Average population associations are tiny, so research must examine specific uses, vulnerabilities, and contexts.",
@@ -610,8 +610,8 @@ export const paper: ExamPaper = {
       question: "A pilot dataset of 7 students' daily social-media check-ins is `12, 14, 15, 16, 18, 19, 46` (plotted above against anxiety score). Which statistical interpretation is most accurate?",
       options: [
         "The mean (16) is lower than the median (20), showing that the extreme score pulled the median upward.",
-        "Pearson's r (+0.94) is robust against outliers, so the linear trend reflects the typical cluster accurately.",
-        "The extreme point inflates both the mean (20 vs median 16) and Pearson's r (+0.94 vs +0.31 without it).",
+        "Pearson's r (+0.98) is robust against outliers, so the linear trend reflects the typical cluster accurately.",
+        "The extreme point inflates both the mean (20 vs median 16) and Pearson's r (+0.98 vs +0.56 without it).",
         "Removing the extreme point increases the range and raises the correlation strength across the remaining six scores.",
       ],
       answerIndex: 2,
@@ -619,7 +619,7 @@ export const paper: ExamPaper = {
         "Check the sum of the 7 check-in values: 12 + 14 + 15 + 16 + 18 + 19 + 46 = 140; divide by 7 for the mean, and find the 4th ordered value for the median.",
         "Compare the two r-values printed in the scatterplot box with and without the extreme point (46, 42).",
       ],
-      explanation: "The sum is {{140}}, giving a **mean** of {{140/7 = 20}}, whereas the middle value (**median**) is {{16}}. Both the arithmetic mean and Pearson's {{r}} are highly sensitive to extreme outliers: one point (46, 42) inflated {{r}} from {{+0.31}} to {{+0.94}}, so the median and a rank-order correlation (Spearman's ρ) are far more appropriate.",
+      explanation: "The sum is {{140}}, giving a **mean** of {{140/7 = 20}}, whereas the middle value (**median**) is {{16}}. Both the arithmetic mean and Pearson's {{r}} are highly sensitive to extreme outliers: one point (46, 42) inflated {{r}} from {{+0.56}} to {{+0.98}}, so the median and a rank-order correlation (Spearman's ρ) are far more appropriate.",
     },
     {
       id: "exam-mcq-q24",

@@ -204,7 +204,7 @@ export const drills: Drill[] = [
             },
             hint: "Midline frontal region processing self-referential trait judgements (4-letter abbreviation starting with 'm').",
             solution: [
-              "Zhu et al. (2007) and Chiao et al. (2009) linked self- and mother-referential cultural overlap to the **medial prefrontal cortex (mPFC)**.",
+              "Zhu et al. (2007) linked the overlap of self- and mother-referential processing in Chinese participants to the **medial prefrontal cortex (mPFC)**.",
             ],
           };
         }

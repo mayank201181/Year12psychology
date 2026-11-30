@@ -244,7 +244,7 @@ export const paper: ExamPaper = {
       topicId: "1-concepts-methodology",
       guideRef: "experiments-surveys",
       commandTerm: "Calculate",
-      question: "**Section A · Class Practical 4 (Survey / Questionnaire)** — A sixth-form college has 600 students distributed across four year groups: 150 in Year 10, 180 in Year 11, 150 in Year 12, and 120 in Year 13. A Psychology class constructs a **proportional stratified sample** of 100 students for a sleep-hygiene questionnaire. Calculate how many **Year 11** students should be sampled.",
+      question: "**Section A · Class Practical 4 (Survey / Questionnaire)** — A secondary school has 600 students distributed across four year groups: 150 in Year 10, 180 in Year 11, 150 in Year 12, and 120 in Year 13. A Psychology class constructs a **proportional stratified sample** of 100 students for a sleep-hygiene questionnaire. Calculate how many **Year 11** students should be sampled.",
       answer: {
         type: "number",
         value: 30,
@@ -262,7 +262,7 @@ export const paper: ExamPaper = {
         "Multiply that proportion by the target sample size of 100 students.",
       ],
       solution: [
-        "Year 11 represents {{180 / 600 = 0.30}} (30%) of the college population.",
+        "Year 11 represents {{180 / 600 = 0.30}} (30%) of the school population.",
         "For a proportional stratified sample of 100 students: {{0.30 * 100 = 30}} Year 11 students.",
         "Proportional stratified sampling reduces sampling **Bias** by ensuring each year-group stratum matches its true population share.",
       ],

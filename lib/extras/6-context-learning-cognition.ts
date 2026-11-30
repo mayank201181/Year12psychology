@@ -38,7 +38,7 @@ export const extras: TopicExtras = {
         "A partner to act as participant (do NOT tell them the shortcut rule beforehand!)",
       ],
       steps: [
-        "Give your partner 4 induction jars (A, B, C) and ask them to measure Target T: (1) A=21, B=127, C=3 → Target 100; (2) A=14, B=163, C=25 → Target 99; (3) A=18, B=43, C=10 → Target 5; (4) A=9, B=42, C=6 → Target 21. Every one yields to `B − A − 2C`.",
+        "Give your partner 4 induction problems (jars A, B, C) and ask them to measure Target T: (1) A=21, B=127, C=3 → Target 100; (2) A=14, B=163, C=25 → Target 99; (3) A=18, B=43, C=10 → Target 5; (4) A=9, B=42, C=6 → Target 21. Every one yields to `B − A − 2C`.",
         "Now immediately present Critical Test Jar 5: **A=23, B=49, C=3 → Target 20**.",
         "Watch whether they mechanically write `49 − 23 − 6 = 20` instead of noticing the one-step shortcut `23 − 3 = 20`!",
         "Debrief using **Luchins (1942)** and Miyake's **cognitive flexibility**: how did mastering the complex rule blind them to a simpler solution?",
@@ -92,18 +92,18 @@ export const extras: TopicExtras = {
   <text x="150" y="232" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1630">After 5 Minutes</text>
   <text x="360" y="232" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1630">After 1 Week</text>
 
-  <!-- Repeated Study (SSSS): 81% -> 40% (y=88.5 -> y=150) -->
-  <line x1="150" y1="88.5" x2="360" y2="150" stroke="#ea580c" stroke-width="3" stroke-dasharray="6 4"/>
-  <circle cx="150" cy="88.5" r="5.5" fill="#ea580c"/>
+  <!-- Repeated Study (SSSS): 83% -> 40% (y=85.5 -> y=150) -->
+  <line x1="150" y1="85.5" x2="360" y2="150" stroke="#ea580c" stroke-width="3" stroke-dasharray="6 4"/>
+  <circle cx="150" cy="85.5" r="5.5" fill="#ea580c"/>
   <circle cx="360" cy="150" r="5.5" fill="#ea580c"/>
-  <text x="150" y="77" text-anchor="middle" font-size="10.5" font-weight="800" fill="#c2410c">81% (SSSS)</text>
+  <text x="150" y="77" text-anchor="middle" font-size="10.5" font-weight="800" fill="#c2410c">83% (SSSS)</text>
   <text x="360" y="168" text-anchor="middle" font-size="10.5" font-weight="800" fill="#c2410c">40% (Steep Drop)</text>
 
-  <!-- Retrieval Practice (STTT): 75% -> 61% (y=97.5 -> y=118.5) -->
-  <line x1="150" y1="97.5" x2="360" y2="118.5" stroke="#16a34a" stroke-width="3.2"/>
-  <circle cx="150" cy="97.5" r="5.5" fill="#16a34a"/>
+  <!-- Retrieval Practice (STTT): 71% -> 61% (y=103.5 -> y=118.5) -->
+  <line x1="150" y1="103.5" x2="360" y2="118.5" stroke="#16a34a" stroke-width="3.2"/>
+  <circle cx="150" cy="103.5" r="5.5" fill="#16a34a"/>
   <circle cx="360" cy="118.5" r="5.5" fill="#16a34a"/>
-  <text x="150" y="114" text-anchor="middle" font-size="10.5" font-weight="800" fill="#15803d">75% (STTT)</text>
+  <text x="150" y="120" text-anchor="middle" font-size="10.5" font-weight="800" fill="#15803d">71% (STTT)</text>
   <text x="360" y="107" text-anchor="middle" font-size="10.5" font-weight="800" fill="#15803d">61% (+52.5% rel.)</text>
 
   <!-- Callout Box -->
@@ -162,6 +162,6 @@ export const extras: TopicExtras = {
   history: {
     title: "Elizabeth Loftus and the Battle Over Human Memory",
     story:
-      "In the early 1970s, most judges and jurors still treated eyewitness memory like a sealed video cassette waiting to be replayed in court. Cognitive psychologist **Elizabeth Loftus** — originally trained in mathematical learning theory — began filming mundane traffic accidents at the University of Washington to ask a deceptively simple question: could a single verb spoken *after* a crash rewrite what witnesses thought they saw?\n\nWhen Loftus & Palmer published their 1974 *smashed* vs *contacted* findings — especially Experiment 2's nonexistent broken glass — trial attorneys and police academies initially dismissed the findings as artificial student lab tricks. Over the next two decades, however, DNA exonerations began overturning hundreds of wrongful convictions anchored by confident but mistaken eyewitnesses, while the 1990s 'Memory Wars' erupted over suggestive therapeutic techniques that risked implanting false childhood trauma (leading directly to Loftus & Pickrell's 1995 'Lost in the Mall' demonstration).\n\nDespite fierce public controversy and even legal challenges, Loftus's work — joined by Fisher & Geiselman's **Cognitive Interview** and Gary Wells's **double-blind lineup** research — transformed forensic psychology worldwide. Today, jury instructions, police interviewing protocols, and eyewitness science stand as one of psychology's clearest triumphs of empirical **Measurement** driving real-world **Responsibility**.",
+      "In the early 1970s, most judges and jurors still treated eyewitness memory like a sealed video cassette waiting to be replayed in court. Cognitive psychologist **Elizabeth Loftus** — originally trained in mathematical learning theory — began showing students films of traffic accidents at the University of Washington to ask a deceptively simple question: could a single verb spoken *after* a crash rewrite what witnesses thought they saw?\n\nWhen Loftus & Palmer published their 1974 *smashed* vs *contacted* findings — especially Experiment 2's nonexistent broken glass — trial attorneys and police academies initially dismissed the findings as artificial student lab tricks. Over the next two decades, however, DNA exonerations began overturning hundreds of wrongful convictions anchored by confident but mistaken eyewitnesses, while the 1990s 'Memory Wars' erupted over suggestive therapeutic techniques that risked implanting false childhood trauma (leading directly to Loftus & Pickrell's 1995 'Lost in the Mall' demonstration).\n\nDespite fierce public controversy and even legal challenges, Loftus's work — joined by Fisher & Geiselman's **Cognitive Interview** and Gary Wells's **double-blind lineup** research — transformed forensic psychology worldwide. Today, jury instructions, police interviewing protocols, and eyewitness science stand as one of psychology's clearest triumphs of empirical **Measurement** driving real-world **Responsibility**.",
   },
 };

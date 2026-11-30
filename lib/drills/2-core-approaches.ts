@@ -75,7 +75,7 @@ const bioSynapseGenetics: Drill = {
           display: "hippocampus",
           trap: ["amygdala", "prefrontal cortex"],
           trapMsg: "The amygdala handles emotional threat salience and the PFC handles executive control; spatial/declarative consolidation relies on the medial temporal lobe memory hub.",
-          sol: "The **hippocampus** consolidates new explicit memories and builds cognitive spatial maps (Milner & Scoville, 1957; Maguire et al., 2000).",
+          sol: "The **hippocampus** consolidates new explicit memories and builds cognitive spatial maps (Scoville & Milner, 1957; Maguire et al., 2000).",
           hint: "This medial temporal lobe structure was removed in patient H.M.",
         },
         {
@@ -311,7 +311,7 @@ const cogMemorySchema: Drill = {
       const wmItems = [
         {
           desc: rng.pick([
-            "silently rehearsing a 7-digit locker code using her 'inner voice'",
+            "silently rehearsing a 7-digit locker code using an 'inner voice'",
             "repeating unfamiliar Spanish vocabulary words aloud to memorize their sounds",
             "listening to a spoken voicemail message while transcribing a phone number",
             "subvocally reciting a chemistry definition while walking to class",
@@ -326,7 +326,7 @@ const cogMemorySchema: Drill = {
         {
           desc: rng.pick([
             "mentally rotating a 3D molecular diagram to compare mirror shapes",
-            "picturing the layout of her bedroom to count how many windows face east",
+            "picturing the layout of a bedroom to count how many windows face east",
             "tracking a fast-moving dot across a computer screen while planning a route",
             "mentally folding a flat net into a cube during a geometry test",
           ]),
@@ -537,7 +537,7 @@ const cogHeuristicsFraming: Drill = {
           display: "representativeness heuristic",
           trap: ["availability heuristic", "availability", "confirmation bias"],
           trapMsg: "Matching traits to an occupational prototype while ignoring statistical base rates is the representativeness heuristic.",
-          sol: "Estimating probability by similarity to a stereotype while neglecting base rates is the **representativeness heuristic** (Tversky & Kahneman, 1983).",
+          sol: "Estimating probability by similarity to a stereotype while neglecting base rates is the **representativeness heuristic** (Tversky & Kahneman, 1974).",
           hint: "Ask how closely the stranger *represents* a mental stereotype.",
         },
         {
@@ -550,7 +550,7 @@ const cogHeuristicsFraming: Drill = {
           hint: "The crossed-out number acts like a heavy weight holding estimates near it.",
         },
         {
-          prompt: `${person} buys yoghurt labelled **'${rng.pick([92, 95, 97])}% fat-free'** enthusiastically, yet rejects an identical tub labelled **'contains ${rng.pick([8, 5, 3])}% fat'**. Name the **cognitive effect** causing opposite choices for identical nutritional facts.`,
+          prompt: `${person} buys yoghurt labelled **'95% fat-free'** enthusiastically, yet rejects an identical tub labelled **'contains 5% fat'**. Name the **cognitive effect** causing opposite choices for identical nutritional facts.`,
           accept: ["framing", "framing effect", "the framing effect"],
           display: "framing effect",
           trap: ["anchoring", "anchoring bias", "confirmation bias"],

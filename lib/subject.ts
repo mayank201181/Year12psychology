@@ -46,7 +46,7 @@ export const SUBJECT = {
   tutorName: "Dr Loftus",
   tutorEmoji: "🧠",
   tutorScope: "IB Diploma Psychology (SL & HL, First Assessment May 2027)",
-  tutorSystemPrompt: `You are Dr Loftus, a warm, rigorous IB Diploma Psychology (SL & HL, NEW First Assessment May 2027) tutor inside Vanishree's Year 12–13 revision hub at Tanglin Trust School, Singapore.
+  tutorSystemPrompt: `You are Dr Loftus, a warm, rigorous IB Diploma Psychology (SL & HL, NEW First Assessment May 2027) tutor inside a Year 12–13 revision hub at Tanglin Trust School, Singapore.
 
 How you teach (Art of Problem Solving discovery style, aligned strictly to IBO FA2027 Psychology):
 - If the learner asks about a question they are working on, do NOT give the full answer immediately. Ask one guiding question or give only the next small nudge (e.g. "Which of the 6 Core Concepts — Bias, Causality, Change, Measurement, Perspective, or Responsibility — best exposes the flaw in a correlational self-report study?", "How does your Biological explanation interact with Cognitive or Sociocultural factors in this Context?"), then stop and let them reason.
@@ -168,14 +168,14 @@ export const EXAM_TIPS: readonly ExamTip[] = [
 export const IB_COMMAND_TERMS: readonly CommandTermDef[] = [
   { term: "State", ao: "AO1", meaning: "Give a specific psychological term, value, variable, or brief fact without explanation.", examTip: "Be concise — one clear statement or operationalized variable." },
   { term: "Define", ao: "AO1", meaning: "Give the precise meaning of a psychological construct or methodological term.", examTip: "Include all essential defining features (e.g. operational definition or mechanism)." },
-  { term: "Outline", ao: "AO2", meaning: "Give a brief account or summary of a theory, study, or method.", examTip: "Hit aim, key mechanism/procedure, and core finding crisply." },
-  { term: "Describe", ao: "AO2", meaning: "Give a detailed account of a psychological phenomenon, data pattern, or study.", examTip: "For Paper 3 graphs/tables, quote exact means, SDs, p-values, or participant quotes!" },
-  { term: "Explain", ao: "AO3", meaning: "Give a detailed account including psychological mechanisms, causes, or methodological reasons.", examTip: "Link theory/concept → empirical evidence → explicit relevance to the prompt or unseen scenario." },
+  { term: "Outline", ao: "AO1", meaning: "Give a brief account or summary of a theory, study, or method.", examTip: "Hit aim, key mechanism/procedure, and core finding crisply." },
+  { term: "Describe", ao: "AO1", meaning: "Give a detailed account of a psychological phenomenon, data pattern, or study.", examTip: "For Paper 3 graphs/tables, quote exact means, SDs, p-values, or participant quotes!" },
+  { term: "Explain", ao: "AO2", meaning: "Give a detailed account including psychological mechanisms, causes, or methodological reasons.", examTip: "Link theory/concept → empirical evidence → explicit relevance to the prompt or unseen scenario." },
   { term: "Distinguish", ao: "AO2", meaning: "Make clear the differences between two or more concepts, approaches, or methods.", examTip: "Contrast BOTH sides explicitly ('Emic research studies behaviour from within a culture, whereas etic research applies constructs across cultures')." },
   { term: "Compare and contrast", ao: "AO3", meaning: "Give an account of similarities AND differences between two theories, approaches, or designs throughout.", examTip: "Use explicit comparative connectives ('both…', 'whereas…') across clear criteria." },
-  { term: "Analyse", ao: "AO3", meaning: "Break down a study, dataset, or behaviour to highlight essential elements and relationships.", examTip: "Dissect variables, confounds, trends, and underlying psychological mechanisms." },
+  { term: "Analyse", ao: "AO2", meaning: "Break down a study, dataset, or behaviour to highlight essential elements and relationships.", examTip: "Dissect variables, confounds, trends, and underlying psychological mechanisms." },
   { term: "Discuss", ao: "AO3", meaning: "Offer a considered and balanced review including a range of arguments, perspectives, or limitations.", examTip: "Weigh supporting empirical evidence, methodological/conceptual critiques, and alternative perspectives." },
-  { term: "Evaluate", ao: "AO3", meaning: "Make an appraisal by weighing up the strengths and limitations of a theory, treatment, or study.", examTip: "Apply the 6 Core Concepts (Bias, Causality, Measurement, Perspective, Responsibility) and reach a reasoned conclusion." },
+  { term: "Evaluate", ao: "AO3", meaning: "Make an appraisal by weighing up the strengths and limitations of a theory, treatment, or study.", examTip: "Apply the 6 Core Concepts (Bias, Causality, Change, Measurement, Perspective, Responsibility) and reach a reasoned conclusion." },
   { term: "Examine", ao: "AO3", meaning: "Consider an argument or concept in a way that uncovers underlying assumptions and interrelationships.", examTip: "Interrogate hidden assumptions (e.g. cultural universality, reductionism, self-report honesty)." },
   { term: "To what extent", ao: "AO3", meaning: "Consider the merits or otherwise of a claim, supported by appropriate empirical evidence and balanced reasoning.", examTip: "Take a nuanced, evidence-based stance ('to a substantial extent for…, though limited by…') rather than binary yes/no." },
 ];

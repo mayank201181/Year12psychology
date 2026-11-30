@@ -545,7 +545,7 @@ Using Source 2A's overall Pearson correlation ({{r = -0.20}}), calculate the **c
       markScheme: [
         { point: "Explains statistical significance (p < 0.001 indicates low chance probability under H₀, inflated by large N = 1,200)", keywords: ["1,200", "chance", "statistical power", "zero"] },
         { point: "Contrasts with practical significance / small effect size (r = −0.20 → r² = 4% shared variance; 96% unexplained; Orben & Przybylski)", keywords: ["4%", "96%", "unexplained", "orben", "practical"] },
-        { point: "Analyses subgroup divergence (Passive r = −0.30 / 9% vs Active r = +0.10 / 1% showing usage type matters)", keywords: ["-0.30", "+0.10", "heterogeneity", "passive", "active"] },
+        { point: "Analyses subgroup divergence (Passive r = −0.30 / 9% vs Active r = +0.10 / 1% showing usage type matters)", keywords: ["-0.30", "−0.30", "+0.10", "heterogeneity", "passive", "active"] },
         { point: "States why cross-sectional correlational design lacks experimental Causality (no IV manipulation / random allocation)", keywords: ["manipulated", "randomly assigned", "cross-sectional", "correlational"] },
         { point: "Explains reverse / bidirectional causality (demotivated or burnt-out teens retreating into scrolling)", keywords: ["reverse", "bidirectional", "burnt out", "retreat"] },
         { point: "Identifies plausible third-variable confounds (sleep debt, family stress, SES, attentional traits)", keywords: ["third variable", "sleep", "socioeconomic", "adhd", "family"] },
@@ -577,7 +577,7 @@ Using Source 2A's overall Pearson correlation ({{r = -0.20}}), calculate the **c
       markScheme: [
         { point: "Analyses biological mechanism: mesolimbic dopamine / reward-prediction error driven by variable-ratio algorithmic design", keywords: ["dopamine", "mesolimbic", "reward-prediction", "variable-ratio", "wanting"] },
         { point: "Analyses cognitive comparison mechanism: algorithmic upward social comparison triggered by 'study with me' prodigy content", keywords: ["upward social comparison", "social comparison", "prodigies", "curated"] },
-        { point: "Links directly to Motivation theory: SDT competence frustration / lowered self-efficacy explaining passive scrolling (r = −0.30)", keywords: ["competence", "self-efficacy", "self-determination", "-0.30"] },
+        { point: "Links directly to Motivation theory: SDT competence frustration / lowered self-efficacy explaining passive scrolling (r = −0.30)", keywords: ["competence", "self-efficacy", "self-determination", "-0.30", "−0.30"] },
         { point: "Contrasts active creative/educational agency (autonomy/mastery) explaining the positive subgroup (r = +0.10)", keywords: ["active", "autonomy", "mastery", "agency", "+0.10"] },
         { point: "Integrates Culture & sociocultural context (competitive exam/meritocracy norms in Singapore and UK peer expectations)", keywords: ["meritocracy", "exam", "singapore", "norms", "competitive"] },
         { point: "Synthesizes the three HL extensions explicitly as interacting rather than isolated factors", keywords: ["multi-level", "interact", "simultaneously", "displaces"] },

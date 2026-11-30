@@ -2,7 +2,7 @@ import type { TopicExtras } from "../types";
 
 export const extras: TopicExtras = {
   hook:
-    "Why can a London taxi driver's hippocampus physically expand over four years, why does a single verb ('smashed' vs 'contacted') make nearly a third of witnesses remember glass that never shattered, and why will teenagers give away real money just to beat a coin-flip rival team? **Topic 2** gives you the Biological, Cognitive, and Sociocultural machinery behind every human action.",
+    "Why can a London taxi driver's hippocampus physically expand over four years, why does a single verb ('smashed' vs 'hit') make nearly a third of witnesses remember glass that never shattered, and why will teenagers give away real money just to beat a coin-flip rival team? **Topic 2** gives you the Biological, Cognitive, and Sociocultural machinery behind every human action.",
   didYouKnow: [
     "In **Woollett & Maguire's (2011)** longitudinal follow-up, London taxi trainees who *failed* 'The Knowledge' showed zero posterior hippocampal growth — proving the brain change wasn't an innate gift, it was earned by 3–4 years of intense spatial practice.",
     "Your brain generates roughly **86 billion neurons** connected by over **100 trillion synapses** — yet during adolescence, **synaptic pruning** trims nearly 40–50% of excess prefrontal connections to make surviving circuits faster and sharper.",
@@ -33,7 +33,7 @@ export const extras: TopicExtras = {
       title: "The 60-Second Anchoring Classroom Mini-Lab",
       emoji: "⚓",
       materials: [
-        "Two folded slips of paper per classmate (Half labelled '15', half labelled '90')",
+        "Two folded slips of paper per classmate (Half labelled '90', half labelled '450')",
         "Calculator or spreadsheet to find group medians",
       ],
       steps: [
@@ -121,7 +121,7 @@ export const extras: TopicExtras = {
 
   <rect x="376" y="36" width="168" height="76" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
   <text x="460" y="55" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#14532d">CHANGE</text>
-  <text x="460" y="73" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#166534">Draganski (2004) pruning</text>
+  <text x="460" y="73" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#166534">Draganski (2004) juggling</text>
   <text x="460" y="87" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#166534">Bond &amp; Smith US decline</text>
   <text x="460" y="101" text-anchor="middle" font-family="sans-serif" font-size="8.8" fill="#166534">Berry acculturation shifts</text>
 

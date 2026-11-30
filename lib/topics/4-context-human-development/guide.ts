@@ -734,7 +734,7 @@ Because children and adolescents have developing cognitive autonomy and lower so
         title: "Graduated Driver Licensing (GDL) Laws",
         emoji: "🚗",
         detail:
-          "Informed directly by Steinberg and Chein et al.'s (2011) adolescent peer-presence findings, many countries restrict teenage novice drivers from carrying multiple teen passengers during their first year—cutting fatal crash rates substantially.",
+          "Consistent with Steinberg and Chein et al.'s (2011) adolescent peer-presence findings, many countries restrict teenage novice drivers from carrying multiple teen passengers during their first year—cutting fatal crash rates substantially.",
       },
       {
         title: "Early Childhood Scaffolding in Singapore Preschools",

@@ -5,10 +5,10 @@ export const extras: TopicExtras = {
 
   didYouKnow: [
     "In the official **DSM-5 field trials**, chance-corrected inter-rater reliability (**Cohen's κ**) for Major Depressive Disorder was just **0.28** — far below the 0.60 benchmark — because overlapping symptoms like insomnia and fatigue blur diagnostic borders.",
-    "When **Irving Kirsch et al. (2008)** used the US Freedom of Information Act to unlock unpublished FDA antidepressant trials, nearly half of all negative trials had never appeared in medical journals — exposing the scale of **publication bias**.",
+    "When **Irving Kirsch et al. (2008)** used the US Freedom of Information Act to unlock unpublished FDA antidepressant trial data, the drug–placebo gap fell below the clinical-significance threshold for all but the most severely depressed patients; the same year **Turner et al. (2008)** showed that 22 of 36 negative or questionable FDA-registered trials had never been published — exposing the scale of **publication bias**.",
     "In **Kiecolt-Glaser et al. (1995)**, women caring for relatives with Alzheimer's took **9.4 days longer** (**24% slower**) to heal a tiny 3.5 mm punch biopsy than matched controls — proving psychosocial stress leaves measurable molecular footprints in skin tissue.",
     "Massive modern genome-wide analyses (**Border et al., 2019**, *N* > 62,000) failed to replicate **Caspi et al.'s (2003)** famous single 5-HTTLPR gene × stress claim, transforming psychiatric genetics into **polygenic risk** science.",
-    "Zimbabwe's **Friendship Bench** (**Chibanda et al., 2016**) trained community elders to deliver structured problem-solving therapy outdoors using the Shona concept *kufungisisa* ('thinking too much') — cutting clinical distress caseness at 6 months from **50%** down to **14%**.",
+    "Zimbabwe's **Friendship Bench** (**Chibanda et al., 2016**) trained community elders to deliver structured problem-solving therapy outdoors using the Shona concept *kufungisisa* ('thinking too much') — leaving depression-symptom caseness at 6 months at **14%**, versus **50%** in the control group.",
     "In **Hollon et al.'s (2005)** 12-month follow-up, patients who finished **CBT** relapsed at less than half the rate of patients who stopped **SSRIs** (**31% vs 76%**), because cognitive-restructuring skills keep working long after sessions end.",
   ],
 

@@ -132,7 +132,7 @@ function genCoreConceptLens(rng: Rng, tier: 1 | 2 | 3): DrillItem {
         };
       case 1:
         return {
-          prompt: `A school compares ${behaviour} between ${n} students who voluntarily joined an after-school sports club and ${n} non-members, concluding the club directly caused higher wellbeing. State which single FA2027 Core Concept is primarily undermined.`,
+          prompt: `A school compares ${behaviour} between ${n} students who voluntarily joined an after-school sports club and ${n} non-members, concluding the club directly caused the difference. State which single FA2027 Core Concept is primarily undermined.`,
           answer: { type: "text", accept: ["Causality", "causality"], display: "Causality" },
           hint: "Participants self-selected into the club rather than being randomly allocated.",
           solution: [
@@ -159,7 +159,7 @@ function genCoreConceptLens(rng: Rng, tier: 1 | 2 | 3): DrillItem {
         };
       case 4:
         return {
-          prompt: `A researcher exports a Western-normed questionnaire on ${behaviour} unchanged to an East Asian village and assumes identical construct meanings across cultures. State which single FA2027 Core Concept highlights this imposed-etic limitation.`,
+          prompt: `A researcher exports a Western-normed questionnaire on ${behaviour} unchanged to an East Asian village and assumes identical construct meanings across cultures, never considering the villagers' own (emic) viewpoint. State which single FA2027 Core Concept highlights this imposed-etic limitation.`,
           answer: { type: "text", accept: ["Perspective", "perspective"], display: "Perspective" },
           hint: "Emic (insider) vs etic (assumed universal) cultural lenses belong to this Core Concept.",
           solution: [

@@ -735,7 +735,7 @@ export const guide: TopicGuide = {
         emoji: "⚖️",
         title: "Blind Orchestral Auditions & Reducing Implicit Bias",
         detail:
-          "Because implicit bias training alone rarely produces lasting behavioural change (Oswald et al., 2013), institutions redesign measurement structures — such as behind-the-screen orchestral auditions and anonymized CV screening — to block stereotyping at the decision point.",
+          "Because implicit bias training alone rarely produces lasting behavioural change (Lai et al., 2016; Forscher et al., 2019), institutions redesign measurement structures — such as behind-the-screen orchestral auditions and anonymized CV screening — to block stereotyping at the decision point.",
       },
     ],
     videos: [
