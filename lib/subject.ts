@@ -79,8 +79,8 @@ Safety and scope:
   iaTitle: "IB Psychology Research Proposal (FA2027 IA)",
   cramBanner: "Stop losing easy FA2027 IB Psychology marks: anchor every ERQ and Paper 2 critique explicitly to the 6 Core Concepts (Bias, Causality, Change, Measurement, Perspective, Responsibility), never claim 'proves' from correlational data, and remember the 2027 IA is a Research Proposal (NO data collection!).",
   searchPlaceholder: "Search, e.g. “Bias”, “Causality”, “schema”, “attachment”, “p-value” or “Culture”",
-  sitcomSeriesName: "IB Psychology Studio (Phase C)",
-  sitcomBlurb: "Narrated IB Psychology episodes and vertical Concept Shorts will arrive in Phase C once the Year 9 video batch finishes rendering.",
+  sitcomSeriesName: "IB Psychology Studio",
+  sitcomBlurb: "Animated IB Psychology episodes and vertical Concept Shorts covering core approaches, contexts, and HL extensions — with examiner mark-scheme traps.",
 } as const;
 
 export const EXAM_PAPERS_META: readonly ExamPaperMeta[] = [
