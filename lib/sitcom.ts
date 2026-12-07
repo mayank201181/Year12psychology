@@ -140,6 +140,66 @@ export const SITCOM_EPISODES: SitcomEpisode[] = [
     "chapters": [],
     "pauses": [],
     "youtubeId": "sNBTBzfK6S0"
+  },
+  {
+    "num": 9,
+    "topicId": "ep1-ia-research-proposal",
+    "topicShort": "Year 13 · Internal Assessment (Research Proposal)",
+    "title": "Do Not Collect Data",
+    "logline": "Dad prints thirty consent forms to recruit neighbours for an obsolete replication study — so Sigma and the Examiner break down the FA2027 Psychology IA Research Proposal: zero data collection, strict 2,200-word cap, four equal six-mark criteria, a self-made Data Collection Tool, and an alternative-method Discussion.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/60Lk2FKEg20/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 467,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "60Lk2FKEg20",
+    "yearLabel": "Year 13"
+  },
+  {
+    "num": 10,
+    "topicId": "ep2-paper1-technique",
+    "topicShort": "Year 13 · Paper 1 Concepts & Approaches",
+    "title": "Integrate Or Bust",
+    "logline": "Dad urges Vani to memorize Aim-Method-Results-Conclusion dumps and ignore the Core Concept words — so Sigma and the Examiner unpack FA2027 Paper 1's six Core Concepts, 2.5-minute-per-mark pacing, command-term precision, and integrated Biological-Cognitive-Sociocultural answers.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/xBi6GNHD9Gw/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 460,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "xBi6GNHD9Gw",
+    "yearLabel": "Year 13"
+  },
+  {
+    "num": 11,
+    "topicId": "ep3-paper2-paper3-technique",
+    "topicShort": "Year 13 · Paper 2 Contexts & HL Paper 3 Data",
+    "title": "Unseen Study, Real Data",
+    "logline": "Dad calls HL Paper 3 a minor bonus paper and claims p below 0.05 proves a massive causal effect — so Sigma and the Examiner train Vani to quote unseen Paper 2 study stimuli across the four Contexts and dissect Paper 3 quantitative stats alongside qualitative trustworthiness.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/7tbaDKdEfBs/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 491,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "7tbaDKdEfBs",
+    "yearLabel": "Year 13"
+  },
+  {
+    "num": 12,
+    "topicId": "ep4-exam-day-plan",
+    "topicShort": "Year 13 · Final Revision & Exam Day Plan",
+    "title": "Mind Over May",
+    "logline": "Dad tapes sixty single-use study cards across the wall and urges an all-night cram — so Sigma and the Examiner build Vani's 6-week DP2 revision plan around 12–15 multi-purpose anchor studies, timed P2/P3 unseen drills, and strict clock triage across 4 hours 45 minutes of HL exams.",
+    "src": "",
+    "poster": "https://i.ytimg.com/vi/k7n9qnDcaD4/hqdefault.jpg",
+    "vtt": "",
+    "durationSec": 448,
+    "chapters": [],
+    "pauses": [],
+    "youtubeId": "k7n9qnDcaD4",
+    "yearLabel": "Year 13"
   }
 ];
 
