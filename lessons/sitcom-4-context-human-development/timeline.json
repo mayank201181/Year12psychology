@@ -1,0 +1,486 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Pruning Paradox",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 82.319,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 13.997,
+     "cap": "IB Psych Seminar P1, Singapore. Compulsory Context 2 of FA2027 IB Psychology opens with **Topic 4: Human Development** (SL & HL).",
+     "who": "narr"
+    },
+    {
+     "id": "maya1",
+     "start": 14.277,
+     "end": 32.389,
+     "cap": "**Maya:** Dr Bose, panic! Two-year-olds have more prefrontal synapses than neurologists, so we're losing brainpower! A 2026 tablet study says spatial IQ drops 26 points by age 70 — and lab tests prove Japanese and West German parenting causes insecure babies!",
+     "who": "maya12"
+    },
+    {
+     "id": "bose1",
+     "start": 32.669,
+     "end": 40.499,
+     "cap": "**Dr Bose:** Three developmental myths in fifteen seconds, Maya — FA2027 integrates Biological, Cognitive, and Sociocultural lenses!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "synapse1",
+     "start": 40.779,
+     "end": 48.331,
+     "cap": "**Synapse:** First, **synaptic pruning** isn't brain damage — trimming unused links while insulating active circuits makes thinking faster!",
+     "who": "synapse"
+    },
+    {
+     "id": "schema1",
+     "start": 48.611,
+     "end": 59.555,
+     "cap": "**Schema:** Second, **Type B Secure** was the majority in BOTH **Japan (68%)** and **West Germany (57%)** — blaming parents is an **imposed-etic Bias**!",
+     "who": "schema"
+    },
+    {
+     "id": "method1",
+     "start": 59.835,
+     "end": 69.584,
+     "cap": "**Method:** Third, comparing 18-year-olds (**84**) against 70-year-olds (**58**) once on a tablet is a **cross-sectional** snapshot confounded by **cohort effects**!",
+     "who": "method"
+    },
+    {
+     "id": "maya2",
+     "start": 69.864,
+     "end": 76.541,
+     "cap": "**Maya:** Deleting that post! Let's rebuild **Change, Perspective, Measurement, and Responsibility** across the lifespan.",
+     "who": "maya12"
+    },
+    {
+     "id": "title",
+     "start": 76.821,
+     "end": 80.619,
+     "cap": "**NULL HYPOTHESIS** — Episode 4: The Pruning Paradox.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "brain",
+   "title": "4.1 Brain Maturation & Adolescent Risk",
+   "short": "4.1 Brain & Teens",
+   "card": true,
+   "start": 82.319,
+   "end": 166.011,
+   "lines": [
+    {
+     "id": "bloom",
+     "start": 84.119,
+     "end": 101.676,
+     "cap": "**Synapse:** True brain maturation is **sculpting**! From gestation to ages **2–3**, **synaptogenesis** (**synaptic blooming**) builds far more connections than adults keep. Sensory cortex peaks at **1–2 years**, while the **prefrontal cortex (PFC)** — planning and impulse control — refines into the **mid-20s** (**Huttenlocher, 1990; Petanjek et al., 2011**).",
+     "who": "synapse"
+    },
+    {
+     "id": "myelin",
+     "start": 101.956,
+     "end": 112.644,
+     "cap": "**Dr Bose:** Under \"use it or lose it\", experience-dependent **synaptic pruning** trims unused links while **myelination** (fatty insulation) speeds active circuits — physical neuroplastic **Change**!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "dual",
+     "start": 112.924,
+     "end": 126.129,
+     "cap": "**Synapse:** Under the **Adolescent Dual-Systems Model** (**Casey et al., 2008; Steinberg, 2008**), **limbic reward regions** (ventral striatum and amygdala) surge at puberty years before **PFC** control finishes maturing.",
+     "who": "synapse"
+    },
+    {
+     "id": "chein",
+     "start": 126.409,
+     "end": 145.204,
+     "cap": "**Method:** A 16-year-old matches a 30-year-old on a quiet hazard test — yet in **Chein et al.'s (2011)** fMRI driving simulator, **14–18-year-olds** ran **twice as many** yellow lights with friends watching, spiking **ventral striatum** activity absent in adults, backing **Graduated Driver Licensing (GDL)** laws!",
+     "who": "method"
+    },
+    {
+     "id": "bike",
+     "start": 145.484,
+     "end": 165.111,
+     "cap": "**Maya:** Worked example! A 15-year-old understands braking physics yet cycles recklessly racing friends. Never call teen brains \"broken\": limbic–PFC mismatch (**Biological**) meets peer reward (**Sociocultural**) during transient **Change**, steered by norms, not determinism!",
+     "who": "maya12"
+    }
+   ]
+  },
+  {
+   "id": "cognition",
+   "title": "4.2 Piaget vs Vygotsky: Building Thought",
+   "short": "4.2 Piaget vs Vygotsky",
+   "card": true,
+   "start": 166.011,
+   "end": 279.081,
+   "lines": [
+    {
+     "id": "schemas",
+     "start": 167.811,
+     "end": 185.795,
+     "cap": "**Schema:** **Piaget (1936, 1952)** saw children as solo scientists building **schemas**. Calling a whale \"Big fish!\" (or zebra \"horse\") is **assimilation**; learning whales breathe air and feed milk triggers **disequilibrium**, driving **accommodation** into a \"marine mammals\" schema to restore **equilibrium**!",
+     "who": "schema"
+    },
+    {
+     "id": "stages",
+     "start": 186.075,
+     "end": 208.325,
+     "cap": "**Maya:** Four universal stages — **Silly Penguins Can Fly**: **Sensorimotor (0–2)**, **object permanence**; **Preoperational (2–7)**, **egocentrism**, **centration**, fails **conservation**; **Concrete Operational (7–11)**, conservation and tangible logic; **Formal Operational (12+)**, **hypothetical-deductive** abstract logic!",
+     "who": "maya12"
+    },
+    {
+     "id": "critique",
+     "start": 208.605,
+     "end": 229.768,
+     "cap": "**Method:** Critique Piaget's **Measurement**! Verbal and motor demands hid competence. **Baillargeon & DeVos (1991)** used a tall-carrot looking-time task showing object permanence at **3.5 months**; **Hughes (1975)** used a \"policeman doll\" game where **90%** of **3.5–5-year-olds** passed (**Donaldson, 1978**), and Formal Operations rely on schooling!",
+     "who": "method"
+    },
+    {
+     "id": "vygotsky",
+     "start": 230.048,
+     "end": 250.827,
+     "cap": "**Dr Bose:** **Vygotsky (1978)** flipped the **Perspective**: cognition begins socially **between people** before internalisation! The **Zone of Proximal Development (ZPD)** is the gap between independent mastery and guidance from a **More Knowledgeable Other (MKO)**, using fading **scaffolding** (**Wood, Bruner & Ross, 1976**) — like Singapore's **NEL** preschools!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "langcult",
+     "start": 251.107,
+     "end": 267.747,
+     "cap": "**Schema:** Unlike Piaget's \"egocentric speech\", Vygotsky saw language shift from **social speech** to **private speech** to **inner speech**, while **Rogoff (1990)** showed cultural **guided participation** in Guatemalan weaving and Pacific navigation.",
+     "who": "schema"
+    },
+    {
+     "id": "hlai",
+     "start": 268.027,
+     "end": 278.181,
+     "cap": "**Dr Bose:** **HL Technology & Culture:** Generative AI can serve as responsive **ZPD scaffolding** — OR trigger cognitive offloading that bypasses effortful **accommodation**!",
+     "who": "dr_bose"
+    }
+   ]
+  },
+  {
+   "id": "attachment",
+   "title": "4.3 Attachment, Culture & Early Deprivation",
+   "short": "4.3 Attachment",
+   "card": true,
+   "start": 279.081,
+   "end": 402.157,
+   "lines": [
+    {
+     "id": "bowlby",
+     "start": 280.881,
+     "end": 299.228,
+     "cap": "**Synapse:** Drawing on **Lorenz** and **Harlow's** contact-comfort studies, **Bowlby (1958, 1969, 1988)** called attachment an evolved survival bond using **social releasers** (smiling, crying). Early **monotropy** broadens to **multiple caregivers**, favouring a plastic **sensitive period** over a rigid irreversible **critical period**.",
+     "who": "synapse"
+    },
+    {
+     "id": "iwm",
+     "start": 299.508,
+     "end": 312.052,
+     "cap": "**Schema:** Early caregiver responsiveness builds an **Internal Working Model (IWM)** — a cognitive schema asking \"Am I worthy of care?\" and \"Are others reliable?\" — guiding adult romance (**Hazan & Shaver, 1987**).",
+     "who": "schema"
+    },
+    {
+     "id": "strange",
+     "start": 312.332,
+     "end": 333.857,
+     "cap": "**Method:** **Ainsworth et al.'s (1970, 1978) Strange Situation** is an **8-episode**, ~**20-minute** lab observation of **12–18-month-olds** using a **secure base**: **Type B Secure (~65–70% US)**, **Type A Avoidant (~20%)**, **Type C Resistant (~10–15%)**, plus **Type D Disorganized-Disoriented** (**Main & Solomon, 1986, 1990**).",
+     "who": "method"
+    },
+    {
+     "id": "meta",
+     "start": 334.137,
+     "end": 359.119,
+     "cap": "**Schema:** **van IJzendoorn & Kroonenberg (1988)** analysed **32 studies across 8 countries (N = 1,990)**: **Type B Secure** was modal everywhere (~50% China to **75%** Britain & Sweden); **West Germany** hit **35% Avoidant** (**Grossmann et al., 1985**) and **Japan** **27% Resistant**, **5% Avoidant** (**Takahashi, 1986**); and **intra-cultural variation was ~1.5× inter-cultural variation**!",
+     "who": "schema"
+    },
+    {
+     "id": "hlemic",
+     "start": 359.399,
+     "end": 380.668,
+     "cap": "**Dr Bose:** Quick math! Of **120** infants: **78** Secure (**65%**), **27** Avoidant (**22.5%**), **15** Resistant (**12.5%**) = **100%**. **HL Culture (Emic vs Etic):** exporting a Western separation test is an **imposed etic** (**Bias**) misreading communal **Efe** care — and **1.5× intra-cultural** spread forbids national stereotyping!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "rutter",
+     "start": 380.948,
+     "end": 401.257,
+     "cap": "**Synapse:** **Rutter et al.'s (1998, 2007, 2010) ERA longitudinal study** tracked **165 Romanian orphans** adopted into UK homes versus **52 UK adoptees**. Adopted **before 6 months**, catch-up was near complete; past **6 months** (especially **24 months**), **disinhibited attachment**, cognitive delays, and quasi-autistic patterns rose — a **natural experiment** supporting **sensitive-period Change** and foster-care reform!",
+     "who": "synapse"
+    }
+   ]
+  },
+  {
+   "id": "identity",
+   "title": "4.4 Identity, Gender, ToM & Resilience",
+   "short": "4.4 Identity & ToM",
+   "card": true,
+   "start": 402.157,
+   "end": 523.033,
+   "lines": [
+    {
+     "id": "marcia",
+     "start": 403.957,
+     "end": 429.045,
+     "cap": "**Schema:** **Erikson (1950, 1968)** mapped **8** psychosocial stages, peaking in **Identity vs Role Confusion**. **Marcia (1966)** crossed **Exploration** × **Commitment** (**AM–FD**): **Achievement** (+E/+C), **Moratorium** (+E/−C — Devon, 18, exploring careers undecided), **Foreclosure** (−E/+C — Priya, 17, joining her parents' accountancy firm unexplored), and **Diffusion** (−E/−C)!",
+     "who": "schema"
+    },
+    {
+     "id": "idcult",
+     "start": 429.325,
+     "end": 447.587,
+     "cap": "**Dr Bose:** Statuses aren't a fixed ladder — adults loop back (**MAMA cycles**), and viewing **Foreclosure** negatively reflects Western **Bias** (family continuity supports well-being in interdependent cultures). **HL Tech:** algorithmic feeds can widen **Moratorium** or trap **Diffusion** in comparison loops!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "gender",
+     "start": 447.867,
+     "end": 472.635,
+     "cap": "**Maya:** Gender unites all three lenses! **Biological:** prenatal androgens set broad predispositions. **Cognitive — Gender Schema Theory (Martin & Halverson, 1981):** from ages **2–3**, gender schemas steer attention and **reconstruct memories** (female doctor recalled as nurse — Bartlett link!). **Sociocultural — Social Cognitive Theory (Bussey & Bandura, 1999):** modelling, reinforcement, and self-regulation!",
+     "who": "maya12"
+    },
+    {
+     "id": "tom",
+     "start": 472.915,
+     "end": 498.067,
+     "cap": "**Schema:** **Theory of Mind (ToM)** grasps others' **false beliefs**. In **Baron-Cohen, Leslie & Frith's (1985) Sally-Anne task** (marble basket→box), ~**85%** of neurotypical 4-year-olds and ~**86%** with Down syndrome passed versus ~**20%** of autistic children. Yet **Onishi & Baillargeon (2005)** showed eye-gaze tracking at **15 months**, and **Milton (2012)** framed the bidirectional **double empathy problem**!",
+     "who": "schema"
+    },
+    {
+     "id": "werner",
+     "start": 498.347,
+     "end": 522.133,
+     "cap": "**Dr Bose:** Early adversity isn't destiny! **Werner & Smith (1982, 1992, 2001)** tracked **698** infants born in **1955** on **Kauai, Hawaii**, for **40 years**. Of **201** (~**30%**) high-risk children, **one-third (~72)** thrived — plus troubled teens recovered later — via **Biological** (easy temperament), **Cognitive** (internal locus of control), and **Sociocultural** (at least **one caring adult** mentor) protective factors!",
+     "who": "dr_bose"
+    }
+   ]
+  },
+  {
+   "id": "methods",
+   "title": "4.5 Developmental Designs & Child Ethics",
+   "short": "4.5 Designs & Ethics",
+   "card": true,
+   "start": 523.033,
+   "end": 627.269,
+   "lines": [
+    {
+     "id": "cohort",
+     "start": 524.833,
+     "end": 543.265,
+     "cap": "**Method:** Maya's 2026 tablet puzzle gave 18-year-olds **84** and 70-year-olds **58** — a **26-point** gap! Yet **Observed Age Gap = True Age Change + Cohort Effect**: cohorts born ~2008 versus ~1956 differ in touchscreens, schooling, nutrition, and the Flynn effect!",
+     "who": "method"
+    },
+    {
+     "id": "designs",
+     "start": 543.545,
+     "end": 565.497,
+     "cap": "**Schema:** Remember **Cross-Cohort / Long-LAP**! **Cross-sectional** tests ages once (fast, zero attrition, **cohort** confound). **Longitudinal** tracks the **same cohort** (true **Change** like Werner and Rutter, yet **L**ength/cost, **A**ttrition, **P**ractice effects). **Cross-sequential** (**Schaie's Seattle Longitudinal Study**) tracks **multiple cohorts** longitudinally to separate Age from Cohort!",
+     "who": "schema"
+    },
+    {
+     "id": "attrition",
+     "start": 565.777,
+     "end": 590.439,
+     "cap": "**Maya:** Attrition math! **N₀ = 250** children aged 6 drop to **Nₜ = 185** at 18 → **65** lost. Divide by baseline **N₀**: **Attrition = (65 ÷ 250) × 100 = 26%**, **Retention = 74%**! **HL Paper 3:** losing **38%** of stressed youth inflates means even at **p < 0.01**, breaking internal validity!",
+     "who": "maya12"
+    },
+    {
+     "id": "paws",
+     "start": 590.719,
+     "end": 609.897,
+     "cap": "**Method:** Protect minors with **P–A–W–S** (**Responsibility**): **P**arental consent + child **A**ssent (**child dissent ALWAYS overrides parental consent!**); ongoing **W**ithdrawal (watch non-verbal crying/freezing cues); **S**afeguarding & harm limits (**20–30 s** infant stopping rules, reassuring debriefing, mandatory abuse reporting)!",
+     "who": "method"
+    },
+    {
+     "id": "puzzle",
+     "start": 610.177,
+     "end": 626.369,
+     "cap": "**Dr Bose:** Worked critique! Filming 6-year-olds on an **unsolvable** puzzle, one says \"I want to go back to class\" and the researcher replies \"Just two more minutes!\" Two breaches: overriding **child assent / right to withdraw** AND inducing **psychological harm** — halt immediately and use a solvable task!",
+     "who": "dr_bose"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 627.269,
+   "end": 709.753,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 629.069,
+     "end": 633.144,
+     "cap": "**Dr Bose:** Four Topic 4 memory hooks and six examiner traps — lock these in!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "hooks",
+     "start": 633.424,
+     "end": 642.789,
+     "cap": "**Maya:** **Silly Penguins Can Fly** (Piaget)! **AM–FD** (Marcia)! **Cross-Cohort / Long-LAP** (designs)! And **P–A–W–S** (child ethics)!",
+     "who": "maya12"
+    },
+    {
+     "id": "t1",
+     "start": 643.069,
+     "end": 653.885,
+     "cap": "**Synapse:** Trap 1: calling **synaptic pruning** brain damage or teen brains \"broken\"! Pruning sharpens circuits; risk spikes with **peers** (**Chein et al., 2011**) during transient **Change**!",
+     "who": "synapse"
+    },
+    {
+     "id": "t2",
+     "start": 654.165,
+     "end": 665.92,
+     "cap": "**Schema:** Trap 2: listing Piaget's stages without **Measurement** critiques (**Baillargeon**, **3.5 months**; **Hughes**, **90%**) or contrasting **Vygotsky's ZPD**!",
+     "who": "schema"
+    },
+    {
+     "id": "t3",
+     "start": 666.2,
+     "end": 675.715,
+     "cap": "**Method:** Trap 3: saying **van IJzendoorn & Kroonenberg (1988)** proved Japanese or German care is insecure — or omitting **1.5× intra-cultural variation**!",
+     "who": "method"
+    },
+    {
+     "id": "t4",
+     "start": 675.995,
+     "end": 687.6,
+     "cap": "**Synapse:** Trap 4: writing \"Rutter proved institutional care causes autism\"! Rutter's ERA **natural experiment** shows a **6-month sensitive period** and **quasi-autistic** features, not determinism!",
+     "who": "synapse"
+    },
+    {
+     "id": "t5",
+     "start": 687.88,
+     "end": 696.648,
+     "cap": "**Method:** Trap 5: dividing attrition dropouts by final **Nₜ** instead of baseline **N₀**, or confusing **cohort effects** with **attrition / practice**!",
+     "who": "method"
+    },
+    {
+     "id": "t6",
+     "start": 696.928,
+     "end": 708.853,
+     "cap": "**Dr Bose:** Trap 6: letting parental consent override **child dissent**, treating resilience as purely inborn rather than **Bio–Cog–Soc**, or judging **Foreclosure** through Western **Bias**!",
+     "who": "dr_bose"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 709.753,
+   "end": 850.313,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 711.553,
+     "end": 716.631,
+     "cap": "**Maya:** Five rapid Topic 4 questions! Call out each answer before the timer closes.",
+     "who": "maya12"
+    },
+    {
+     "id": "q1",
+     "start": 716.911,
+     "end": 728.281,
+     "cap": "**Schema:** Question 1: Name Vygotsky's three-letter gap between independent and MKO mastery — and what % passed **Hughes's (1975)** policeman-doll task?",
+     "who": "schema"
+    },
+    {
+     "id": "a1",
+     "start": 732.561,
+     "end": 737.34,
+     "cap": "**Schema:** **ZPD** (**Zone of Proximal Development**) — and **90%** of 3.5–5-year-olds passed!",
+     "who": "schema"
+    },
+    {
+     "id": "q2",
+     "start": 737.62,
+     "end": 747.668,
+     "cap": "**Method:** Question 2: Of **80** Strange Situation infants, **24** are Type A (Avoidant). Find the % — and the **1988** **intra- vs inter-cultural** ratio!",
+     "who": "method"
+    },
+    {
+     "id": "a2",
+     "start": 751.948,
+     "end": 761.036,
+     "cap": "**Maya:** **(24 ÷ 80) × 100 = 30%** Avoidant — and intra-cultural variation was **~1.5×** inter-cultural!",
+     "who": "maya12"
+    },
+    {
+     "id": "q3",
+     "start": 761.316,
+     "end": 770.916,
+     "cap": "**Dr Bose:** Question 3: Devon, 18, explores careers undecided — which **Marcia** status? And what fraction of **Werner's 201** high-risk Kauai infants thrived?",
+     "who": "dr_bose"
+    },
+    {
+     "id": "a3",
+     "start": 775.196,
+     "end": 780.401,
+     "cap": "**Dr Bose:** **Moratorium** (High E, Low C) — and **one-third (~72)** thrived!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "q4",
+     "start": 780.681,
+     "end": 788.468,
+     "cap": "**Method:** Question 4: A study recruits **400** teens aged 13; **312** finish at 21. Find the **attrition rate (%)**!",
+     "who": "method"
+    },
+    {
+     "id": "a4",
+     "start": 792.748,
+     "end": 803.095,
+     "cap": "**Maya:** **400 − 312 = 88** lost; **(88 ÷ 400) × 100 = 22%** attrition (dividing by baseline **N₀ = 400**)!",
+     "who": "maya12"
+    },
+    {
+     "id": "q5",
+     "start": 803.375,
+     "end": 811.652,
+     "cap": "**Synapse:** Question 5: One parent signs consent, yet their 6-year-old says \"No\" — who wins? And which design separates **Age** from **Cohort**?",
+     "who": "synapse"
+    },
+    {
+     "id": "a5",
+     "start": 815.932,
+     "end": 823.911,
+     "cap": "**Synapse:** **Child dissent ALWAYS overrides** parental consent — and a **cross-sequential** design separates Age from Cohort!",
+     "who": "synapse"
+    },
+    {
+     "id": "outro",
+     "start": 824.191,
+     "end": 831.337,
+     "cap": "**Dr Bose:** Lifespan mastery unlocked. Open **Practise** for drills, flashcards, and AI-marked Paper 1 and Paper 2 questions!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "sting1",
+     "start": 831.617,
+     "end": 839.852,
+     "cap": "**Method:** Five out of five, Maya! Zero pruning myths, zero imposed-etic stereotypes, zero cohort confounds, and child dissent honoured!",
+     "who": "method"
+    },
+    {
+     "id": "sting2",
+     "start": 840.132,
+     "end": 849.113,
+     "cap": "**Maya:** Leaving **Moratorium** for **Identity Achievement** on Topic 4 — now let's test our Internal Working Models in **Topic 5: Human Relationships**!",
+     "who": "maya12"
+    }
+   ]
+  }
+ ],
+ "total": 850.313
+}

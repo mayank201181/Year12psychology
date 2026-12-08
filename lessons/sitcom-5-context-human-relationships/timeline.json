@@ -1,0 +1,493 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Five-to-One Rule",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 77.497,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.581,
+     "cap": "IB Psych Seminar P1, Singapore. Compulsory Context 3: **Topic 5 — Human Relationships** (SL & HL).",
+     "who": "narr"
+    },
+    {
+     "id": "maya1",
+     "start": 9.861,
+     "end": 20.848,
+     "cap": "**Maya:** Easy Paper 2 Option, Dr Bose! Oxytocin dictates love, happiness alone keeps couples, Piliavin proved crowds never help, and shared lunches cure rivalry!",
+     "who": "maya12"
+    },
+    {
+     "id": "bose1",
+     "start": 21.128,
+     "end": 33.928,
+     "cap": "**Dr Bose:** Four myths, Maya! FA2027 makes Human Relationships **Compulsory Context 3** for all SL and HL students — uniting Biological, Cognitive, and Sociocultural lenses via the **6 Core Concepts**!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "synapse1",
+     "start": 34.208,
+     "end": 42.315,
+     "cap": "**Synapse:** First, fMRI and hormone scans are **correlational** — biology creates predispositions, not rigid instincts!",
+     "who": "synapse"
+    },
+    {
+     "id": "schema1",
+     "start": 42.595,
+     "end": 56.355,
+     "cap": "**Schema:** Second, **commitment** beats satisfaction alone — and **Piliavin (1969)** saw **95%** help cane victims with **NO diffusion**, echoed by **Philpot's (2020) 90.9%** CCTV rate!",
+     "who": "schema"
+    },
+    {
+     "id": "method1",
+     "start": 56.635,
+     "end": 64.741,
+     "cap": "**Method:** Third, **Sherif's (1961) Robbers Cave** showed shared lunches spark food fights — only **superordinate goals** and **Allport's 4 conditions** cut hostility!",
+     "who": "method"
+    },
+    {
+     "id": "maya2",
+     "start": 65.021,
+     "end": 71.741,
+     "cap": "**Maya:** Scrapping that outline! Let's rebuild **Bias, Causality, Change, Measurement, Perspective, and Responsibility**.",
+     "who": "maya12"
+    },
+    {
+     "id": "title",
+     "start": 72.021,
+     "end": 75.797,
+     "cap": "**NULL HYPOTHESIS** — Episode 5: The Five-to-One Rule.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "attraction",
+   "title": "5.1 Attraction: Bio, Cog & Culture",
+   "short": "5.1 Attraction",
+   "card": true,
+   "start": 77.497,
+   "end": 190.077,
+   "lines": [
+    {
+     "id": "bio1",
+     "start": 79.297,
+     "end": 96.855,
+     "cap": "**Synapse:** First, attraction models **Perspective**! **MHC** (Major Histocompatibility Complex) genes code immune proteins. In **Wedekind et al.'s (1995)** sweaty T-shirt study (**49 female, 44 male** Swiss students), women off contraception preferred **MHC-dissimilar** scents — while pill users reversed to **MHC-similar**!",
+     "who": "synapse"
+    },
+    {
+     "id": "bio2",
+     "start": 97.135,
+     "end": 115.695,
+     "cap": "**Synapse:** **Fisher et al. (2005)** used fMRI to map **lust** (testosterone/oestrogen), **attraction** (dopamine in VTA and caudate nucleus), and **attachment** (**oxytocin**, **vasopressin**). fMRI is **correlational** — whereas **Scheele et al. (2012)** experimentally showed intranasal **oxytocin** made partnered men, not single men, stand further from an attractive stranger!",
+     "who": "synapse"
+    },
+    {
+     "id": "buss",
+     "start": 115.975,
+     "end": 130.929,
+     "cap": "**Dr Bose:** Across **10,047 participants in 37 cultures**, **Buss (1989)** found universal ratings for kindness, intelligence, and love plus average sex gaps. **HL Culture:** **Eagly & Wood (1999)** showed those sex gaps shrank sharply in gender-equal nations — social structures moderate evolution!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "cog",
+     "start": 131.209,
+     "end": 149.855,
+     "cap": "**Schema:** Cognitively, **similarity–attraction** (**Byrne, 1971; Montoya et al., 2008**) gives validation and **cognitive consistency**, with **perceived** similarity predicting liking strongest. Under the **Matching Hypothesis** (**Walster, 1966; Murstein, 1972; Feingold, 1988**), rejection risk pairs partners of similar desirability!",
+     "who": "schema"
+    },
+    {
+     "id": "soc",
+     "start": 150.135,
+     "end": 174.412,
+     "cap": "**Maya:** Socioculturally, **Festinger, Schachter & Back (1950)** studied MIT's Westgate West: **41.2%** befriended next-door neighbours vs **10.3%** four doors away — **4×** more likely via **functional proximity** and **Zajonc's (1968) mere exposure**! In **Gupta & Singh (1982)** (**50 Jaipur couples**), love dipped after Year 1 while arranged marriages rose past Year 5!",
+     "who": "maya12"
+    },
+    {
+     "id": "eval",
+     "start": 174.692,
+     "end": 189.177,
+     "cap": "**Method:** Audit! **Gupta & Singh** was **cross-sectional** (1, 5, 10+ years), risking **cohort**, **survivorship**, and US **etic** Rubin-scale bias. **Wedekind** and **Fisher** used small **WEIRD** samples. **HL Tech:** dating apps erase proximity while amplifying appearance heuristics and alternatives!",
+     "who": "method"
+    }
+   ]
+  },
+  {
+   "id": "maintenance",
+   "title": "5.2 Maintenance, Conflict & Breakdown",
+   "short": "5.2 Maintenance",
+   "card": true,
+   "start": 190.077,
+   "end": 302.039,
+   "lines": [
+    {
+     "id": "cogmaint",
+     "start": 191.877,
+     "end": 209.712,
+     "cap": "**Schema:** **Bradbury & Fincham (1990)** showed happy couples make **relationship-enhancing attributions** (kindness internal/stable; slips temporary), while distressed couples invert this. **Murray, Holmes & Griffin (1996)** found **positive illusions** predicted stability a year later, boosting constructive **accommodation** (**Rusbult et al., 1991**)!",
+     "who": "schema"
+    },
+    {
+     "id": "gottman",
+     "start": 209.992,
+     "end": 226.44,
+     "cap": "**Dr Bose:** In **Gottman & Levenson's (1992, 2000)** Love Lab, coding **15-minute** conflicts (SPAFF plus heart rate) predicted divorce with **80–90%+ accuracy** via a **5 : 1** ratio vs **0.8 : 1** unstable! Math: **18 : 6 = 3 : 1** (risk!), and **4 negatives** need **20 positives**!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "horsemen",
+     "start": 226.72,
+     "end": 248.331,
+     "cap": "**Maya:** **Four Horsemen** — **CCDS**: **Criticism** attacks character; **Contempt** uses mockery or eye-rolling (**strongest divorce predictor!**); **Defensiveness** deflects blame; **Stonewalling** shuts down under **flooding**. Critique: lab reactivity and US **WEIRD** samples — yet antidotes teach gentle start-ups, appreciation, responsibility, and 20-minute breaks!",
+     "who": "maya12"
+    },
+    {
+     "id": "rusbult",
+     "start": 248.611,
+     "end": 271.416,
+     "cap": "**Method:** **Rusbult's Investment Model (1980, 1983)** sets **C = S − A + I** (Satisfaction minus Alternatives plus Investment). **Le & Agnew (2003)** (**52 studies, 11,582 participants**) explained **~61%** of variance! **Mei** stays despite low S for a bakery, friends (high I), and costly rent (low A) — key for **Responsibility**. **HL SDT:** autonomous care beats guilt!",
+     "who": "method"
+    },
+    {
+     "id": "duck",
+     "start": 271.696,
+     "end": 286.779,
+     "cap": "**Schema:** **Duck's Phase Model (1982, 2007)** maps **Change** via **I-D-S-G**: **1. Intrapsychic** brooding, **2. Dyadic** confrontation, **3. Social** public breakup, and **4. Grave-Dressing** face-saving story — plus a 5th **Resurrection** phase!",
+     "who": "schema"
+    },
+    {
+     "id": "duckcrit",
+     "start": 287.059,
+     "end": 301.139,
+     "cap": "**Dr Bose:** **Perspective critique:** Duck assumes an **individualistic** script — in **collectivistic** communities, family mediators step in **before** separation, and couples can loop back to repair. **HL Tech:** social media broadcasts Social and Grave-Dressing phases!",
+     "who": "dr_bose"
+    }
+   ]
+  },
+  {
+   "id": "prosocial",
+   "title": "5.3 Prosociality, Kin & Empathy",
+   "short": "5.3 Prosocial & Kin",
+   "card": true,
+   "start": 302.039,
+   "end": 381.613,
+   "lines": [
+    {
+     "id": "defs",
+     "start": 303.839,
+     "end": 315.551,
+     "cap": "**Dr Bose:** Separate two terms: **prosocial behaviour** is any voluntary act benefiting another (including rewarded helping). **Altruism** is narrower — helping at personal cost with **no expectation of reward**!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "hamilton",
+     "start": 315.831,
+     "end": 334.775,
+     "cap": "**Synapse:** **Kin selection** follows **Hamilton's Rule (1964)**: **rB > C**. Exact **r**: twin **1.0**, full sibling/parent **0.5**, half-sibling/grandparent/aunt **0.25**, first cousin **0.125**. Check: cost **C = 1.2** for **3 cousins** (**B = 3**) gives **1.125 < 1.2** — NO! **4 cousins** reach **1.5**, and 1 sibling (**0.5 × 6 = 3 > 2**) passes!",
+     "who": "synapse"
+    },
+    {
+     "id": "madsen",
+     "start": 335.055,
+     "end": 351.247,
+     "cap": "**Synapse:** **Madsen et al. (2007)** tested **UK and Zulu** painful wall-sits: persistence rose with **r** in both cultures, yet women also persisted for close friends (biological–social interaction)! For non-kin, **Trivers's (1971) reciprocal altruism** needs repeated interaction and cheater detection.",
+     "who": "synapse"
+    },
+    {
+     "id": "batson",
+     "start": 351.527,
+     "end": 367.143,
+     "cap": "**Schema:** In **Batson et al.'s (1981) Elaine** shock study, low-empathy people left on easy escape — yet **high-empathy** participants still took Elaine's shocks despite easy escape, backing **Empathy–Altruism** over **Cialdini's (1987)** egoistic relief!",
+     "who": "schema"
+    },
+    {
+     "id": "levine",
+     "start": 367.423,
+     "end": 380.713,
+     "cap": "**Maya:** Across **23 major cities** (dropped pen, hurt leg, blind pedestrian), **Levine et al. (2001)** found helping spanned **93%** (**Rio de Janeiro**) to **40%** (**Kuala Lumpur**), driven by **simpatía** and slower economic pace!",
+     "who": "maya12"
+    }
+   ]
+  },
+  {
+   "id": "bystander",
+   "title": "5.4 Bystanderism & Real-World Rescue",
+   "short": "5.4 Bystanderism",
+   "card": true,
+   "start": 381.613,
+   "end": 476.548,
+   "lines": [
+    {
+     "id": "steps",
+     "start": 383.413,
+     "end": 397.067,
+     "cap": "**Schema:** **Latané & Darley's (1970) 5-Step Model** — **N-I-R-K-A**: **1. Notice**, **2. Interpret** as emergency, **3. Assume Responsibility**, **4. Know how**, and **5. Act** (blocked by **evaluation apprehension** or cost)!",
+     "who": "schema"
+    },
+    {
+     "id": "plural",
+     "start": 397.347,
+     "end": 415.544,
+     "cap": "**Schema:** At **Step 2**, **pluralistic ignorance** hits **ambiguous** events: copying calm strangers makes you assume safety. In **Latané & Darley's (1968) Smoke-Filled Room**, **75%** alone reported smoke, dropping to **38%** with two strangers and **10%** with two passive confederates!",
+     "who": "schema"
+    },
+    {
+     "id": "diffuse",
+     "start": 415.824,
+     "end": 434.213,
+     "cap": "**Method:** At **Step 3**, **diffusion of responsibility** splits duty across **N** witnesses (**R = 1 / N**)! In **Darley & Latané's (1968) Intercom Seizure**, helping plunged from **85%** alone to **62%** (3-person) and **31%** (6-person) — a **54-point** or **63.5% relative drop**!",
+     "who": "method"
+    },
+    {
+     "id": "piliavin",
+     "start": 434.493,
+     "end": 452.797,
+     "cap": "**Dr Bose:** Contrast **Piliavin, Rodin & Piliavin (1969)** (**103 NYC subway trials**): **95%** helped a **cane** victim vs **50%** **drunk** — with **NO diffusion**! Their **Arousal–Cost–Reward Model** weighs arousal against helping costs. **Ethics:** high ecological validity, YET no consent, distress, and no debriefing!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "philpot",
+     "start": 453.077,
+     "end": 475.648,
+     "cap": "**Maya:** **Philpot et al. (2020)** studied **219 real CCTV conflicts** (**UK, Netherlands, South Africa**): bystanders intervened in **90.9%** — rising with crowd size! Active training points directly: \"You in the blue jacket — call 995!\" **HL Tech:** cyberbullying revives **digital bystanderism** via anonymity and huge **N**!",
+     "who": "maya12"
+    }
+   ]
+  },
+  {
+   "id": "prejudice",
+   "title": "5.5 Prejudice, Conflict & Reduction",
+   "short": "5.5 Prejudice",
+   "card": true,
+   "start": 476.548,
+   "end": 592.221,
+   "lines": [
+    {
+     "id": "illusory",
+     "start": 478.348,
+     "end": 498.231,
+     "cap": "**Schema:** Distinguish **stereotype** (belief), **prejudice** (attitude), and **discrimination** (behaviour)! In **Hamilton & Gifford (1976)** (**39 statements**), Group A (**8/26**) and minority Group B (**4/13**) both had **30.8%** negative acts — rare-minority + rare-bad pairs stuck in memory: **illusory correlation** (**Bias**)!",
+     "who": "schema"
+    },
+    {
+     "id": "sitrct",
+     "start": 498.511,
+     "end": 518.244,
+     "cap": "**Dr Bose:** **Tajfel & Turner's (1979) Social Identity Theory** links minimal groups to **positive distinctiveness** and **out-group homogeneity**. **Sherif's (1954, 1961) Robbers Cave** (**22** 11-year-old boys, **Eagles vs Rattlers**) added Stage 2 **zero-sum competition** (trophy, knives), sparking raids — though bias began **before** rivalry (SIT!), with all-white sample **Bias** and no consent (**Responsibility**)!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "iatthreat",
+     "start": 518.524,
+     "end": 540.028,
+     "cap": "**Method:** **Greenwald's (1998) IAT** uses millisecond **D-scores** — YET **HL Paper 3** (**Oswald et al., 2013**) found modest reliability (**r ≈ 0.4–0.5**) and weak prediction (favouring **blind orchestral auditions**, **Lai/Forscher**). **Steele & Aronson (1995)** showed **stereotype threat** on a diagnostic GRE drained **working memory**, though **Flore & Wicherts (2015)** flag publication **Bias**!",
+     "who": "method"
+    },
+    {
+     "id": "superord",
+     "start": 540.308,
+     "end": 555.391,
+     "cap": "**Maya:** In Sherif's **Stage 3**, Stage 3a **mere pleasant contact** (meals and movies) **FAILED** and sparked food fights! Hostility fell only in Stage 3b via **superordinate goals**: unclogging the water tank, pooling for a film, and pulling a stalled truck!",
+     "who": "maya12"
+    },
+    {
+     "id": "allport",
+     "start": 555.671,
+     "end": 574.487,
+     "cap": "**Dr Bose:** **Allport's (1954) Contact Hypothesis** needs **E-C-I-S**: **1. Equal status**, **2. Common goals**, **3. Intergroup cooperation**, and **4. Institutional support**! **HL Effect Size:** **Pettigrew & Tropp (2006)** (**515 studies, >250,000 participants**) confirmed **r = −0.21** by lowering anxiety and boosting empathy!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "jigsaw",
+     "start": 574.767,
+     "end": 591.321,
+     "cap": "**Method:** Apply Allport via **Aronson's (1978) Jigsaw Classroom**! In desegregated **Austin, Texas** schools, diverse **5–6 student** teams each own one essential exam piece — replacing failed lunches, cutting stereotyping, and lifting minority scores without lowering majority performance!",
+     "who": "method"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 592.221,
+   "end": 668.967,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 594.021,
+     "end": 598.267,
+     "cap": "**Dr Bose:** Four Topic 5 memory hooks and six examiner traps — lock these in!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "hooks",
+     "start": 598.547,
+     "end": 607.379,
+     "cap": "**Maya:** **CCDS** (Gottman)! **I-D-S-G** (Duck)! **N-I-R-K-A** (Latané & Darley)! And **E-C-I-S** (Allport)!",
+     "who": "maya12"
+    },
+    {
+     "id": "t1",
+     "start": 607.659,
+     "end": 616.469,
+     "cap": "**Synapse:** Trap 1: calling Context 3 a Paper 2 Option, or saying correlational scans or cross-sectional **Gupta & Singh** prove causation!",
+     "who": "synapse"
+    },
+    {
+     "id": "t2",
+     "start": 616.749,
+     "end": 626.861,
+     "cap": "**Schema:** Trap 2: confusing **Criticism** with **Contempt** (#1 divorce predictor), or forgetting **Rusbult's C = S − A + I** explains staying despite low satisfaction!",
+     "who": "schema"
+    },
+    {
+     "id": "t3",
+     "start": 627.141,
+     "end": 636.656,
+     "cap": "**Synapse:** Trap 3: wrong **r** in **Hamilton's Rule** — full sibling **0.5**, half-sibling/grandparent **0.25**, first cousin **0.125**!",
+     "who": "synapse"
+    },
+    {
+     "id": "t4",
+     "start": 636.936,
+     "end": 647.837,
+     "cap": "**Method:** Trap 4: merging **pluralistic ignorance** (Step 2) with **diffusion** (Step 3), or saying **Piliavin (1969)** found diffusion (**95%** cane, NO diffusion; **Philpot = 90.9%**)!",
+     "who": "method"
+    },
+    {
+     "id": "t5",
+     "start": 648.117,
+     "end": 658.656,
+     "cap": "**Schema:** Trap 5: blurring **stereotype**, **prejudice**, and **discrimination**, or claiming high **IAT** proves conscious discrimination (**Oswald, 2013**, HL)!",
+     "who": "schema"
+    },
+    {
+     "id": "t6",
+     "start": 658.936,
+     "end": 668.067,
+     "cap": "**Dr Bose:** Trap 6: describing Allport as just \"putting groups together\" — always name **superordinate goals** plus **Equal status, Common goals, Cooperation, and Institutional support**!",
+     "who": "dr_bose"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 668.967,
+   "end": 810.039,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 670.767,
+     "end": 675.631,
+     "cap": "**Maya:** Five rapid Topic 5 questions! Say each answer before the timer closes.",
+     "who": "maya12"
+    },
+    {
+     "id": "q1",
+     "start": 675.911,
+     "end": 689.095,
+     "cap": "**Synapse:** Q1: **Festinger (1950)**: **41.2%** next-door vs **10.3%** four doors away — how many times more likely? And what reversed **Wedekind's** MHC choice?",
+     "who": "synapse"
+    },
+    {
+     "id": "a1",
+     "start": 693.375,
+     "end": 699.753,
+     "cap": "**Synapse:** **4 times** more likely — and **oral contraceptives** reversed preference to **MHC-similar** scents!",
+     "who": "synapse"
+    },
+    {
+     "id": "q2",
+     "start": 700.033,
+     "end": 708.652,
+     "cap": "**Dr Bose:** Q2: **18 positive** and **6 negative** acts plus eye-rolling mockery — simplify the ratio against Gottman's threshold, and name that Horseman!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "a2",
+     "start": 712.932,
+     "end": 719.375,
+     "cap": "**Maya:** **3 : 1** (below **5 : 1** threshold) — and eye-rolling mockery is **Contempt**, the strongest divorce predictor!",
+     "who": "maya12"
+    },
+    {
+     "id": "q3",
+     "start": 719.655,
+     "end": 729.831,
+     "cap": "**Synapse:** Q3: Cost **C = 1.2**; rescuing **3 first cousins** (**r = 0.125**, **B = 3** each). Does **Hamilton's Rule** favour the rescue?",
+     "who": "synapse"
+    },
+    {
+     "id": "a3",
+     "start": 734.111,
+     "end": 738.996,
+     "cap": "**Maya:** **No!** **3 × 0.125 × 3 = 1.125 < 1.2** (need **4** cousins for 1.5)!",
+     "who": "maya12"
+    },
+    {
+     "id": "q4",
+     "start": 739.276,
+     "end": 747.937,
+     "cap": "**Schema:** Q4: Distinguish **pluralistic ignorance** from **diffusion** — and what % helped cane victims in **Piliavin (1969)**?",
+     "who": "schema"
+    },
+    {
+     "id": "a4",
+     "start": 752.217,
+     "end": 761.796,
+     "cap": "**Schema:** **Pluralistic ignorance** (Step 2) misreads ambiguity; **diffusion** (Step 3) splits **1 / N** — and **95%** helped cane victims with **no diffusion**!",
+     "who": "schema"
+    },
+    {
+     "id": "q5",
+     "start": 762.076,
+     "end": 772.956,
+     "cap": "**Method:** Q5: **Hamilton & Gifford (1976)**: Group A (**8/26**) and Group B (**4/13**) shared what negative %? And name **Allport's 4 conditions**!",
+     "who": "method"
+    },
+    {
+     "id": "a5",
+     "start": 777.236,
+     "end": 785.897,
+     "cap": "**Method:** Both had **30.8%** negative acts (illusory correlation!) — and **Equal status, Common goals, Cooperation, and Institutional support**!",
+     "who": "method"
+    },
+    {
+     "id": "outro",
+     "start": 786.177,
+     "end": 793.196,
+     "cap": "**Dr Bose:** Context 3 mastery unlocked. Open **Practise** for drills, flashcards, and AI-marked Paper 1 and Paper 3 questions!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "sting1",
+     "start": 793.476,
+     "end": 801.263,
+     "cap": "**Method:** Five out of five, Maya! Zero correlation leaps, zero bystander myths, and a 5 : 1 ratio inside Seminar P1!",
+     "who": "method"
+    },
+    {
+     "id": "sting2",
+     "start": 801.543,
+     "end": 808.839,
+     "cap": "**Maya:** With all four Allport conditions locked in, let's carry our superordinate goal into **Topic 6: Learning and Cognition**!",
+     "who": "maya12"
+    }
+   ]
+  }
+ ],
+ "total": 810.039
+}

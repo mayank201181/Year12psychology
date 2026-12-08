@@ -1,0 +1,493 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The 132-Minute Outlier",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 71.311,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.667,
+     "cap": "IB Psych Seminar P1, Singapore. HL only: **Topic 8: HL Paper 3 — Research Data Analysis & Source Evaluation**.",
+     "who": "narr"
+    },
+    {
+     "id": "maya1",
+     "start": 9.947,
+     "end": 22.384,
+     "cap": "**Maya:** Dr Bose, mock Paper 3 done! Teens average **40 minutes** on study apps, **p = 0.008** proves the wellbeing app **99.2% true**, and eight interviewees is worthless!",
+     "who": "maya12"
+    },
+    {
+     "id": "bose1",
+     "start": 22.664,
+     "end": 28.872,
+     "cap": "**Dr Bose:** Three classic **HL Paper 3** traps in ten seconds! Ditch generic boilerplate and think like a psychological scientist.",
+     "who": "dr_bose"
+    },
+    {
+     "id": "method1",
+     "start": 29.152,
+     "end": 38.987,
+     "cap": "**Method:** **FA2027 HL Paper 3** runs **1h 45m**, **30 marks** (**30%** of HL): an unseen mixed-method packet on **Culture, Motivation, or Technology**!",
+     "who": "method"
+    },
+    {
+     "id": "schema1",
+     "start": 39.267,
+     "end": 50.957,
+     "cap": "**Schema:** Eight of nine students scored **20 to 35 minutes** — one **132-minute outlier** hijacked the mean! And **p = 0.008** at **N = 4,000** hid **d = 0.08**!",
+     "who": "schema"
+    },
+    {
+     "id": "synapse1",
+     "start": 51.237,
+     "end": 59.387,
+     "cap": "**Synapse:** Qualitative sources aren't judged by sample size — audit **coding, reflexivity**, and **trustworthiness**, anchored to all **6 Core Concepts**!",
+     "who": "synapse"
+    },
+    {
+     "id": "maya2",
+     "start": 59.667,
+     "end": 65.107,
+     "cap": "**Maya:** Wait… I left my study app running overnight yesterday. I'm the **132-minute outlier**, aren't I?",
+     "who": "maya12"
+    },
+    {
+     "id": "title",
+     "start": 65.387,
+     "end": 69.611,
+     "cap": "**NULL HYPOTHESIS** — Episode 8: The 132-Minute Outlier.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "descriptives",
+   "title": "8.1 Quant Data: Skew, Spread & Graphs",
+   "short": "8.1 Skew & Graphs",
+   "card": true,
+   "start": 71.311,
+   "end": 170.963,
+   "lines": [
+    {
+     "id": "central",
+     "start": 73.111,
+     "end": 87.724,
+     "cap": "**Method:** Match central tendency to data! **Mean** fits symmetric **interval/ratio** scores; **Median** (middle ordered score) fits **ordinal** Likert items or skew; **Mode** fits **nominal** categories. **Mean > Median** = **positive skew** (high outliers); **Mean < Median** = **negative skew** (low outliers or a **ceiling effect**).",
+     "who": "method"
+    },
+    {
+     "id": "outliermath",
+     "start": 88.004,
+     "end": 108.676,
+     "cap": "**Maya:** Study-app minutes: **20, 24, 25, 28, 30, 32, 34, 35, 132**. **360 ÷ 9** gives **Mean = 40** and **Range = 132 − 20 = 112**! Yet the 5th value is **Median = 30**, **Q₁ = 24.5**, **Q₃ = 34.5**, so **IQR (Q₃ − Q₁)** — middle 50% spread — is **10 min**. Pair **Median + IQR**!",
+     "who": "maya12"
+    },
+    {
+     "id": "dispersion",
+     "start": 108.956,
+     "end": 122.417,
+     "cap": "**Schema:** Pair **Mean + Standard Deviation (SD)** — average distance from the mean — for normal data. **Small SD** signals tight consistency (watch **ceiling/floor effects** compressing SD!); **large SD** signals wide scatter or noisy **Measurement**.",
+     "who": "schema"
+    },
+    {
+     "id": "pctmath",
+     "start": 122.697,
+     "end": 135.839,
+     "cap": "**Maya:** Removing public leaderboards lifted motivation from **M = 25.0 (SD = 8.4)** to **M = 31.0 (SD = 4.2)**: **(31 − 25) ÷ 25 × 100 = +24%**, while **SD halved** — higher motivation and tighter consistency!",
+     "who": "maya12"
+    },
+    {
+     "id": "errorbars",
+     "start": 136.119,
+     "end": 153.079,
+     "cap": "**Dr Bose:** Check error-bar legends! **±1 SD** shows raw individual spread; **95% CI** shows precision of the estimated population mean and shrinks as **n** grows. When App A (**M = 62, SD = 20**) and App B (**M = 56, SD = 22**) overlap heavily, spread dwarfs a 6-point gap!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "scatter",
+     "start": 153.359,
+     "end": 170.063,
+     "cap": "**Method:** On **scatterplots**, report **direction, strength, form** (linear vs Yerkes–Dodson inverted-U), and **bivariate outliers** inflating **r**. Catch visual traps (**Bias & Measurement**): a **truncated y-axis** starting at **60** makes **63 vs 65** look two-thirds taller instead of **3%** taller — plus unequal intervals and missing error bars!",
+     "who": "method"
+    }
+   ]
+  },
+  {
+   "id": "inferential",
+   "title": "8.2 p-Values, Errors & Effect Size",
+   "short": "8.2 p-Values & d",
+   "card": true,
+   "start": 170.963,
+   "end": 297.004,
+   "lines": [
+    {
+     "id": "abshow",
+     "start": 172.763,
+     "end": 192.645,
+     "cap": "**Method:** Compare two studies! **Study A (N = 4,000):** wellbeing app adds **0.4 points** (**p = 0.008, d = 0.08**). **Study B (N = 36):** mentoring adds **12.0 points** (**p = 0.071, d = 0.62**). Study A hits significance purely from huge **N** despite trivial impact; Study B misses **p < 0.05** from low power despite real impact!",
+     "who": "method"
+    },
+    {
+     "id": "pval",
+     "start": 192.925,
+     "end": 211.549,
+     "cap": "**Dr Bose:** **Null hypothesis (H₀)** predicts no true difference (**r = 0**); **alternative hypothesis (H₁)** is **one-tailed** (directional) or **two-tailed** (non-directional). **p** is the probability of data **at least this extreme assuming H₀ is true** — NEVER 95% proof! If **p < α** (**0.05**), **reject H₀**; if **p ≥ α**, **fail to reject H₀** — never write 'proves'!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "errors",
+     "start": 211.829,
+     "end": 231.243,
+     "cap": "**Schema:** **Type I error (false positive, α)** rejects a true H₀ — inflated by **p-hacking**; fix multiple tests via **Bonferroni** (**α_adj = 0.05 ÷ k**, so **10 tests** require **p < 0.005**!). **Type II error (false negative, β)** misses a real effect from small **N**, large SD, or strict α; **statistical power = 1 − β**.",
+     "who": "schema"
+    },
+    {
+     "id": "cohend",
+     "start": 231.523,
+     "end": 256.952,
+     "cap": "**Maya:** **Cohen's d = (M₁ − M₂) ÷ SD_pooled**: **0.2** small, **0.5** medium, **0.8** large, below **0.2** negligible! AI-coach trial (**n₁ = n₂ = 10, p = 0.021**): **M₁ = 78 (SD = 8)** vs **M₂ = 70 (SD = 6)**. **SD_pooled = √((64 + 36) ÷ 2) = √50 ≈ 7.07** → **d = 8 ÷ 7.07 ≈ 1.13** (**large**!). Significant at **α = 0.05**, NOT **0.01**!",
+     "who": "maya12"
+    },
+    {
+     "id": "corr",
+     "start": 257.232,
+     "end": 275.664,
+     "cap": "**Synapse:** Parametric **Pearson r** fits linear interval/ratio data; non-parametric **Spearman ρ** fits ranked ordinal or skewed data. **r² × 100%** (shared variance) is always non-negative! In **N = 250** teens, scrolling vs memory gave **r = −0.60, p < 0.001** → **r² = 36%** shared variance (**64%** unexplained). Still no **Causality**: watch **reverse causality** and **third variables** (sleep, stress)!",
+     "who": "synapse"
+    },
+    {
+     "id": "orben",
+     "start": 275.944,
+     "end": 296.104,
+     "cap": "**Dr Bose:** **Orben & Przybylski (2019; N > 350,000)** found tech gave **p < 0.001** yet only **r² ≈ 0.4%** variance (~eating potatoes)! After **2015 Open Science Collaboration** replications halved effect sizes, journals demanded preregistration and Bonferroni. Run the **3-Check Audit**: **p < α?** **d or r² meaningful?** **Causal design?**",
+     "who": "dr_bose"
+    }
+   ]
+  },
+  {
+   "id": "qualitative",
+   "title": "8.3 Qualitative Coding & Trustworthiness",
+   "short": "8.3 Qual & Coding",
+   "card": true,
+   "start": 297.004,
+   "end": 409.968,
+   "lines": [
+    {
+     "id": "midnight",
+     "start": 298.804,
+     "end": 316.127,
+     "cap": "**Schema:** Bicultural Y12 quote: \"I ask the AI chatbot my physics questions at midnight instead of raising my hand in class — I don't want to slow everyone down or look selfish.\" Coding it 'midnight tech addiction / social anxiety' imposed an outsider **etic** label, missing collectivist **group harmony** and **face-saving** (**Bias & Perspective**)!",
+     "who": "schema"
+    },
+    {
+     "id": "coding",
+     "start": 316.407,
+     "end": 335.393,
+     "cap": "**Method:** Split **thematic analysis** two ways! **Inductive coding** builds themes bottom-up from participant words (**emic** depth); **deductive coding** applies theory like **SDT** top-down (risking **confirmation bias**). **Semantic** captures literal words; **latent** uncovers hidden norms — turning \"I keep my streak alive even at 1 a.m. so my study group doesn't lose its rank\" into **gamified guilt and extrinsic obligation**!",
+     "who": "method"
+    },
+    {
+     "id": "pillars",
+     "start": 335.673,
+     "end": 351.588,
+     "cap": "**Dr Bose:** Audit qualitative rigour via **Lincoln & Guba's 4 Pillars (C–T–D–C)**: **Credibility** (internal validity → **member checking, triangulation**, negative cases), **Transferability** (external validity → **thick description**, NOT statistical generalization), **Dependability** (reliability → **audit trail**), and **Confirmability** (objectivity → **reflexivity**).",
+     "who": "dr_bose"
+    },
+    {
+     "id": "reflex",
+     "start": 351.868,
+     "end": 375.121,
+     "cap": "**Maya:** A teacher interviews 8 students on AI feedback; P3 says: \"It definitely helps me fix grammar fast — I wouldn't ever rely on it for real ideas, of course.\" **Semantic**: grammar aid; **latent**: integrity anxiety! **Personal reflexivity** flags teacher power driving **social desirability**; **epistemological reflexivity** compares focus groups vs anonymous diaries.",
+     "who": "maya12"
+    },
+    {
+     "id": "quantbias",
+     "start": 375.401,
+     "end": 394.025,
+     "cap": "**Method:** Bust **quantification bias**! Claim: '4 of 6 Seoul gamers reported burnout → 67% of global teens burn out — yet N = 6 is worthless.' Reject BOTH halves! Never turn small interview counts into global percentages, AND never dismiss small **N** — aim for **thematic saturation** and **transferability via thick description**!",
+     "who": "method"
+    },
+    {
+     "id": "triang",
+     "start": 394.305,
+     "end": 409.068,
+     "cap": "**Synapse:** Best mixed-method move: **methodological triangulation**! Pair quotes with quantitative anomalies — does an interview explain a huge SD, or expose privacy fears behind an 80% AI-tutor enjoyment score, like **PISA** cross-cultural **Measurement** invariance gaps?",
+     "who": "synapse"
+    }
+   ]
+  },
+  {
+   "id": "blueprint",
+   "title": "8.4 The 4-Question Paper 3 Blueprint",
+   "short": "8.4 Paper 3 Spec",
+   "card": true,
+   "start": 409.968,
+   "end": 498.161,
+   "lines": [
+    {
+     "id": "spec",
+     "start": 411.768,
+     "end": 425.187,
+     "cap": "**Dr Bose:** **FA2027 HL Paper 3** runs **1h 45m**, **30 marks**, **30% of HL**! You receive **four to six unseen sources** (**Sources 1–5** in the IB specimen: graph/table, quantitative and qualitative data) testing one claim in **Culture, Motivation, or Technology**.",
+     "who": "dr_bose"
+    },
+    {
+     "id": "audit",
+     "start": 425.467,
+     "end": 440.229,
+     "cap": "**Method:** Spend **10 to 15 minutes** annotating (~**3 minutes per mark** left)! Fill a **3-column scratchpad** across four passes: Quant (**S–D–P–E–C** + y-axis), Qual quotes & reflexivity, **6 Core Concepts** (**Bias, Causality, Change, Measurement, Perspective, Responsibility**), and HL Extensions!",
+     "who": "method"
+    },
+    {
+     "id": "q1q2",
+     "start": 440.509,
+     "end": 457.256,
+     "cap": "**Schema:** **Q1 (3 marks · Explain):** Name **one** specific issue limiting interpretation of **Source 1** (truncated axis, missing error bars, outlier, unclear scale, unequal groups) and explain **why**. **Q2 (6 marks · Analyse):** Quote exact figures (**M, SD, p, d**) from one given source and state **one explicit conclusion** linked to the claim!",
+     "who": "schema"
+    },
+    {
+     "id": "q3q4",
+     "start": 457.536,
+     "end": 475.541,
+     "cap": "**Dr Bose:** **Q3 (6 marks · Discuss):** Qualitative consideration — **credibility**, avoiding **bias**, or **transferability** — anchored to that study! **Q4 (15 marks · Synthesis — half the paper!):** Follow **C–L–A–I–M**: position on **C**laim, **L**ink **≥3 of Sources 2–5**, **A**nalyse/weigh evidence, **I**nclude own HL knowledge, **M**ake a reasoned conclusion!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "candab",
+     "start": 475.821,
+     "end": 497.261,
+     "cap": "**Maya:** **Candidate A** writes boilerplate: 'low ecological validity, small sample.' **Candidate B** nails **Source → Concept → Impact**: 'Source A shows **M = 74.2 vs 71.0, p = 0.041**, yet small **d = 0.21** and wide **SD = 15.1**; Source B (P4: \"I tapped random answers to keep my flame badge\") exposes a **Measurement** flaw!'",
+     "who": "maya12"
+    }
+   ]
+  },
+  {
+   "id": "walkthrough",
+   "title": "8.5 Live Source-Packet Walkthrough",
+   "short": "8.5 Live Packet",
+   "card": true,
+   "start": 498.161,
+   "end": 593.666,
+   "lines": [
+    {
+     "id": "packet",
+     "start": 499.961,
+     "end": 531.507,
+     "cap": "**Dr Bose:** Live packet! **Claim:** 'Competitive gamification improves learning.' **Source A** (2-week quasi-experiment, **N = 120**/country): Singapore leaderboard **M = 28.5 (SD = 11.4)** min vs Finland personal-goal **M = 22.1 (SD = 4.8)** (**p < 0.001, d = 0.73**); 4-week retention **p = 0.41, d = 0.11**. **Source B** (6 Singapore interviewees): P2 said, \"I re-did Level 1 flashcards ten times just to stay Top 3 — I barely read the new words.\"",
+     "who": "dr_bose"
+    },
+    {
+     "id": "liveq1",
+     "start": 531.787,
+     "end": 543.947,
+     "cap": "**Method:** **Q1 (3 marks):** Without error bars, a bar chart of **Source A** hides Singapore's wider spread (**SD = 11.4 vs 4.8**)! Heavy users could inflate the mean, limiting conclusions about the **typical** student.",
+     "who": "method"
+    },
+    {
+     "id": "liveq2",
+     "start": 544.227,
+     "end": 560.441,
+     "cap": "**Maya:** **Q2 (6 marks):** Source A shows significant minutes (**p < 0.001, d = 0.73**), yet no significant retention gain (**p = 0.41, d = 0.11**). Conclusion: claim **not supported** for learning — and **country and app type are confounded**, blocking **Causality**!",
+     "who": "maya12"
+    },
+    {
+     "id": "liveq3",
+     "start": 560.721,
+     "end": 574.033,
+     "cap": "**Schema:** **Q3 (6 marks):** Six Singapore interviewees limit **transferability** to Finland without **thick description**. Boost **credibility** with **member checking**, app-log **triangulation**, and interviewer **reflexivity** against quote-selection **Bias**!",
+     "who": "schema"
+    },
+    {
+     "id": "liveq4",
+     "start": 574.313,
+     "end": 592.766,
+     "cap": "**Dr Bose:** **Q4 (15 marks · C–L–A–I–M):** Claim **weakly supported**! Weigh minutes (**d = 0.73**) vs null retention (**d = 0.11**) and P2's **Measurement** flaw (clicking ≠ encoding). Flag the country × app confound, add **Self-Determination Theory** and **overjustification**, cite **≥3 of Sources 2–5** — and adding **N = 500** never fixes bias!",
+     "who": "dr_bose"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 593.666,
+   "end": 683.723,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 595.466,
+     "end": 599.498,
+     "cap": "**Dr Bose:** Three HL Paper 3 memory hooks and six examiner traps — lock these in.",
+     "who": "dr_bose"
+    },
+    {
+     "id": "hooks",
+     "start": 599.778,
+     "end": 619.49,
+     "cap": "**Maya:** **S–D–P–E–C** (**Skew, Dispersion, P-value, Effect size, Causality**)! **C–T–D–C** ('Can Teens Defend Claims?' — **Credibility, Transferability, Dependability, Confirmability**)! **C–L–A–I–M** (**Claim, Link 3+ sources, Analyse, Include knowledge, Make conclusion**)!",
+     "who": "maya12"
+    },
+    {
+     "id": "t1",
+     "start": 619.77,
+     "end": 627.215,
+     "cap": "**Method:** Trap 1: generic boilerplate ('small sample, low ecological validity')! Quote **exact M, SD, p, d, and participant IDs** tied to Core Concepts!",
+     "who": "method"
+    },
+    {
+     "id": "t2",
+     "start": 627.495,
+     "end": 638.781,
+     "cap": "**Dr Bose:** Trap 2: saying 'p < 0.05 proves H₁ 95%' or 'p = 0.09 proves zero effect'! Say **reject H₀** or **fail to reject H₀** — NEVER 'proves'!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "t3",
+     "start": 639.061,
+     "end": 651.861,
+     "cap": "**Schema:** Trap 3: mistaking **p < 0.001** at huge **N** for big impact, or calling **r²** negative! Check **Cohen's d** or non-negative **r² × 100%** plus third variables!",
+     "who": "schema"
+    },
+    {
+     "id": "t4",
+     "start": 652.141,
+     "end": 663.063,
+     "cap": "**Synapse:** Trap 4: dismissing interviews for 'small N' OR committing **quantification bias**! Audit **C–T–D–C** — never turn 4 of 6 interviewees into '67% globally'!",
+     "who": "synapse"
+    },
+    {
+     "id": "t5",
+     "start": 663.343,
+     "end": 671.173,
+     "cap": "**Method:** Trap 5: mixing **Type I (α)** and **Type II (β)** errors, skipping **Bonferroni**, or thinking **N = 500** fixes a biased design!",
+     "who": "method"
+    },
+    {
+     "id": "t6",
+     "start": 671.453,
+     "end": 682.823,
+     "cap": "**Maya:** Trap 6: summarizing sources in silos in **Q4**! Take a position, **triangulate** across **≥3 of Sources 2–5**, weigh evidence, and add own HL knowledge!",
+     "who": "maya12"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 683.723,
+   "end": 807.089,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 685.523,
+     "end": 690.131,
+     "cap": "**Maya:** Five rapid HL Paper 3 questions! Say each answer before the timer ring closes.",
+     "who": "maya12"
+    },
+    {
+     "id": "q1",
+     "start": 690.411,
+     "end": 699.115,
+     "cap": "**Method:** Question 1: Seven smartphone-free students recall **12, 14, 15, 16, 17, 18, 48** words. Find the **median** and the **skew** direction!",
+     "who": "method"
+    },
+    {
+     "id": "a1",
+     "start": 703.395,
+     "end": 708.878,
+     "cap": "**Method:** Middle 4th value = **16 words**! Outlier **48** pulls the mean to **20** (**Mean > Median**), so it's **positive skew**!",
+     "who": "method"
+    },
+    {
+     "id": "q2",
+     "start": 709.158,
+     "end": 717.35,
+     "cap": "**Maya:** Question 2: Muting notifications lowers reaction time from **400 ms** to **340 ms**. Find the **percentage decrease**!",
+     "who": "maya12"
+    },
+    {
+     "id": "a2",
+     "start": 721.63,
+     "end": 725.982,
+     "cap": "**Maya:** **400 − 340 = 60 ms** → **(60 ÷ 400) × 100 = 15% decrease**!",
+     "who": "maya12"
+    },
+    {
+     "id": "q3",
+     "start": 726.262,
+     "end": 734.667,
+     "cap": "**Schema:** Question 3: Equal groups score **M₁ = 56 (SD = 10)** and **M₂ = 50 (SD = 10)**. Find **Cohen's d** and classify it!",
+     "who": "schema"
+    },
+    {
+     "id": "a3",
+     "start": 738.947,
+     "end": 744.729,
+     "cap": "**Schema:** **SD_pooled = 10**, so **d = (56 − 50) ÷ 10 = 0.6** — a **medium** effect size!",
+     "who": "schema"
+    },
+    {
+     "id": "q4",
+     "start": 745.009,
+     "end": 753.947,
+     "cap": "**Synapse:** Question 4: A survey finds **r = −0.50**. What **percentage of variance** is shared — and can it prove **Causality**?",
+     "who": "synapse"
+    },
+    {
+     "id": "a4",
+     "start": 758.227,
+     "end": 766.59,
+     "cap": "**Synapse:** **r² = (−0.50)² = +25%** shared variance (**75%** other factors) — and correlation **never** proves causation!",
+     "who": "synapse"
+    },
+    {
+     "id": "q5",
+     "start": 766.87,
+     "end": 774.955,
+     "cap": "**Dr Bose:** Question 5: Sending themes back to 12 teens strengthens which **trustworthiness pillar** — and how many of **Sources 2–5** must you use in **Q4**?",
+     "who": "dr_bose"
+    },
+    {
+     "id": "a5",
+     "start": 779.235,
+     "end": 784.825,
+     "cap": "**Dr Bose:** **Credibility** (via **member checking**), and **at least three** of **Sources 2–5** in the 15-mark **Q4**!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "outro",
+     "start": 785.105,
+     "end": 791.846,
+     "cap": "**Dr Bose:** Sharp psychological science! Open **Practise** for drills, flashcards, and AI-marked IB HL Paper 3 source-packet questions!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "sting1",
+     "start": 792.126,
+     "end": 797.822,
+     "cap": "**Method:** Five out of five, Maya — statistical power restored! Wait: did you close your study app before midnight?",
+     "who": "method"
+    },
+    {
+     "id": "sting2",
+     "start": 798.102,
+     "end": 805.889,
+     "cap": "**Maya:** Closed at **30 minutes** sharp — **Median** intact, zero **132-minute outliers**! Bring on **HL Paper 3**!",
+     "who": "maya12"
+    }
+   ]
+  }
+ ],
+ "total": 807.089
+}

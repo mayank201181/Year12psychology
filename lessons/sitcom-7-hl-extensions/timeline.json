@@ -1,0 +1,521 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The 120-Day Streak",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 60.025,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.216,
+     "cap": "IB Psych Seminar P1, Singapore. HL only: **Topic 7: HL Extensions — Culture, Motivation & Technology**.",
+     "who": "narr"
+    },
+    {
+     "id": "maya1",
+     "start": 8.496,
+     "end": 20.912,
+     "cap": "**Maya:** Dr Bose, **120-day** app streak — pure dopamine pleasure! Plus **300,000** teens (**p < 0.001**) proved phones harm wellbeing, and Western labs fit everyone!",
+     "who": "maya12"
+    },
+    {
+     "id": "bose1",
+     "start": 21.192,
+     "end": 26.205,
+     "cap": "**Dr Bose:** Three HL Extension myths in ten seconds — Culture, Motivation, and Technology all tripped!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "synapse1",
+     "start": 26.485,
+     "end": 32.139,
+     "cap": "**Synapse:** Dopamine isn't pleasure! It signals **Reward Prediction Error** and **'wanting'**, NOT hedonic **'liking'**!",
+     "who": "synapse"
+    },
+    {
+     "id": "method1",
+     "start": 32.419,
+     "end": 40.355,
+     "cap": "**Method:** **r = −0.06** explains just **0.36%** of variance — and **96%** of top-journal samples are **WEIRD**!",
+     "who": "method"
+    },
+    {
+     "id": "schema1",
+     "start": 40.635,
+     "end": 48.741,
+     "cap": "**Schema:** Even your silent desk phone drains **working memory** (**Ward, 2017**)! Let's build our **3 × 3 × 6 HL Synthesis**!",
+     "who": "schema"
+    },
+    {
+     "id": "maya2",
+     "start": 49.021,
+     "end": 53.971,
+     "cap": "**Maya:** Fine — moving my phone to the hallway before the **11:30 PM** owl glares at me!",
+     "who": "maya12"
+    },
+    {
+     "id": "title",
+     "start": 54.251,
+     "end": 58.325,
+     "cap": "**NULL HYPOTHESIS** — Episode 7: The 120-Day Streak.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "title": "7.1 HL Culture: WEIRD, Emic & Etic",
+   "short": "7.1 Culture & WEIRD",
+   "card": true,
+   "start": 60.025,
+   "end": 193.6,
+   "lines": [
+    {
+     "id": "weird",
+     "start": 61.825,
+     "end": 83.329,
+     "cap": "**Method:** **HL Culture.** Using **Arnett (2008)**, **Henrich, Heine & Norenzayan (2010)** found **96%** of top-journal samples are **WEIRD** (**Western, Educated, Industrialized, Rich, Democratic**) yet only **12%** of humanity — **8.0×** skew (**68%** USA; **4,000×** US undergrad odds). On the **Müller-Lyer** illusion, US students saw strong distortion while **Kalahari San** foragers saw almost **zero**!",
+     "who": "method"
+    },
+    {
+     "id": "emicetic",
+     "start": 83.609,
+     "end": 103.236,
+     "cap": "**Schema:** **Berry (1969, 1989)** mapped **I–E–D** against **Bias**: **etic** seeks universals; **emic** studies one culture from inside via local idioms (**shenjing shuairuo**, **hikikomori**). Exporting WEIRD tools unchanged creates an **imposed etic** (like Ainsworth in Japan); synthesizing local emic studies builds a valid **derived etic**.",
+     "who": "schema"
+    },
+    {
+     "id": "weirdmath",
+     "start": 103.516,
+     "end": 123.249,
+     "cap": "**Maya:** Math check! Of **500** parenting participants, **420** are WEIRD: **(420 ÷ 500) × 100 = 84%**, so **84% ÷ 12% = 7.0×** skew! Exporting a US rubric mislabels Chinese **guan** (training warmth — **Chao, 1994**) as controlling, harming **construct validity**!",
+     "who": "maya12"
+    },
+    {
+     "id": "neuro",
+     "start": 123.529,
+     "end": 140.767,
+     "cap": "**Synapse:** Culture wires brains (**Change** via **neuroplasticity**)! In **Zhu et al. (2007)**, fMRI showed Westerners activated the **medial prefrontal cortex (mPFC)** only for **self**, while Chinese participants activated it for **both self and mother**! **Chiao et al. (2009)** likewise linked cultural values to mPFC activation.",
+     "who": "synapse"
+    },
+    {
+     "id": "hofstede",
+     "start": 141.047,
+     "end": 159.735,
+     "cap": "**Method:** Critique **Hofstede** (**Individualism–Collectivism, Power Distance, Uncertainty Avoidance**)! Applying a country's **20/100** score to one student commits the **ecological fallacy** — within-culture spread beats between-culture spread! Reject **static essentialism**, and flag **reference-group effects** (**Heine et al., 2002**) on Likert scales (**Measurement**).",
+     "who": "method"
+    },
+    {
+     "id": "frame",
+     "start": 160.015,
+     "end": 184.057,
+     "cap": "**Schema:** **Enculturation** builds heritage schemas while **globalization** shapes bicultural identities (**Arnett, 2002**). **Hong et al. (2000)** primed biculturals with **American icons** (Capitol, Superman) or **Chinese icons** (Great Wall, dragon) before a fish clip: American primes drove **dispositional** ('leading') attributions, Chinese primes drove **situational** ('chased') ones — experimental **Causality** for **bicultural frame-switching**!",
+     "who": "schema"
+    },
+    {
+     "id": "cultkey",
+     "start": 184.337,
+     "end": 192.7,
+     "cap": "**Dr Bose:** Pair biological **Zhu (2007)** with experimental **Hong (2000)** to prove culture is a dynamic neural-cognitive system, never a static label!",
+     "who": "dr_bose"
+    }
+   ]
+  },
+  {
+   "id": "dopamine",
+   "title": "7.2 HL Motivation: Brain & SDT",
+   "short": "7.2 Dopamine & SDT",
+   "card": true,
+   "start": 193.6,
+   "end": 322.14,
+   "lines": [
+    {
+     "id": "rpe",
+     "start": 195.4,
+     "end": 213.043,
+     "cap": "**Synapse:** **HL Motivation.** Along the **mesolimbic dopamine pathway** (**VTA → NAc → PFC**), **Schultz et al. (1997)** showed primate dopamine encodes **Reward Prediction Error** (**Actual − Expected**): **+RPE** (unexpected reward/cue) bursts; **0 RPE** (expected) stays flat as firing shifts to the cue; **−RPE** (omitted) dips below baseline!",
+     "who": "synapse"
+    },
+    {
+     "id": "wantlike",
+     "start": 213.323,
+     "end": 229.579,
+     "cap": "**Synapse:** **Berridge & Robinson (1998)** split **'wanting'** from **'liking'**: dopamine drives **incentive salience ('wanting'** — craving and pursuit), while **opioid and endocannabinoid hedonic hotspots** mediate **'liking'** (pleasure). Dopamine-depleted animals enjoy sugar on their tongues yet never seek it — explaining joyless scrolling!",
+     "who": "synapse"
+    },
+    {
+     "id": "sdt",
+     "start": 229.859,
+     "end": 248.568,
+     "cap": "**Schema:** **Deci & Ryan's Self-Determination Theory (SDT)** spans **Amotivation → External → Introjected → Identified → Integrated → Intrinsic**. Intrinsic drive thrives on **CAR**: **Competence** (mastery), **Autonomy** (volitional endorsement — NOT working alone!), and **Relatedness** (belonging)!",
+     "who": "schema"
+    },
+    {
+     "id": "overjust",
+     "start": 248.848,
+     "end": 268.389,
+     "cap": "**Dr Bose:** **Lepper, Greene & Nisbett (1973)** gave drawing-loving kids an **Expected Award** ('Good Player' certificate), **Unexpected Award**, or **No Award**. Two weeks later, **Expected Award** kids drew roughly **half as much**! Under **Cognitive Evaluation Theory** (**Deci, 1971**), **overjustification** hits **expected, tangible, controlling** rewards — whereas **informational feedback** boosts Competence!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "readmath",
+     "start": 268.669,
+     "end": 283.133,
+     "cap": "**Maya:** Math check! Voluntary reading dropped from **40** to **26 min/week** after cash-per-book vouchers stopped: **40 − 26 = 14** → **(14 ÷ 40) × 100 = 35% decline** as controlling rewards thwarted Autonomy!",
+     "who": "maya12"
+    },
+    {
+     "id": "mindset",
+     "start": 283.413,
+     "end": 304.704,
+     "cap": "**Method:** **Dweck** contrasts **mastery goals** (**growth mindset**) with **performance goals** (**fixed mindset**). Yet **Sisk et al. (2018)** (**273** effects, **N > 365,000**) found tiny average gains (**r ≈ 0.10, d ≈ 0.08**), with stronger benefits for **at-risk and lower-SES** learners — overselling mindset hides structural poverty (**Responsibility**)!",
+     "who": "method"
+    },
+    {
+     "id": "iyengar",
+     "start": 304.984,
+     "end": 321.24,
+     "cap": "**Dr Bose:** **Iyengar & Lepper (1999)** tested **7-to-9-year-olds** on anagrams: Anglo-Americans peaked with **Personal Choice** (**IOAM** — **Yu & Yang, 1994**), while Asian-Americans peaked with **Mother or Peer Choice** (**SOAM**). Voluntarily endorsing trusted choices unites **Autonomy** and **Relatedness**!",
+     "who": "dr_bose"
+    }
+   ]
+  },
+  {
+   "id": "offload",
+   "title": "7.3 HL Tech: Offloading & Multitasking",
+   "short": "7.3 Digital Cognition",
+   "card": true,
+   "start": 322.14,
+   "end": 415.243,
+   "lines": [
+    {
+     "id": "google",
+     "start": 323.94,
+     "end": 344.74,
+     "cap": "**Schema:** **HL Technology.** **Cognitive offloading** shifts memory onto devices. In **Sparrow, Liu & Wegner's (2011)** **'Google Effect'**, people expecting trivia to be **saved** recalled fewer facts yet remembered **which folder** held them (**transactive memory**: where, not what). Note **Camerer et al. (2018)**: Study 1 did **not** cleanly replicate (**Measurement & Change**)!",
+     "who": "schema"
+    },
+    {
+     "id": "ward",
+     "start": 345.02,
+     "end": 363.132,
+     "cap": "**Method:** **Ward et al. (2017)** tested **'Brain Drain'** in **548** undergrads on **OSpan** and **Raven's Matrices** with silent phones randomly placed on the **desk**, in a **pocket/bag**, or in **another room**. Desk scored **lowest**, other room **highest** — inhibiting urges drains **central executive** capacity, with strong experimental **Causality**!",
+     "who": "method"
+    },
+    {
+     "id": "pouches",
+     "start": 363.412,
+     "end": 371.327,
+     "cap": "**Maya:** That's why schools in **Singapore, the UK, and Australia** use lesson phone pouches — freeing working memory for deep learning!",
+     "who": "maya12"
+    },
+    {
+     "id": "ophir",
+     "start": 371.607,
+     "end": 387.393,
+     "cap": "**Schema:** **Ophir, Nass & Wagner (2009)** busted 'digital native' multitasking: **Heavy Media Multitaskers (HMMs)** performed **worse** than **Light Media Multitaskers (LMMs)** at filtering irrelevant blue rectangles and switching letter/number rules, suffering larger **switching costs**!",
+     "who": "schema"
+    },
+    {
+     "id": "rtmath",
+     "start": 387.673,
+     "end": 400.879,
+     "cap": "**Maya:** Switching-cost math! Single-task time is **500 ms** and switching is **640 ms**: **640 − 500 = 140 ms** → **(140 ÷ 500) × 100 = 28%** switching cost!",
+     "who": "maya12"
+    },
+    {
+     "id": "ophircrit",
+     "start": 401.159,
+     "end": 414.343,
+     "cap": "**Method:** **Causality** check on **Ophir (2009)**: HMM vs LMM is a pre-existing **quasi-experimental / correlational** grouping — open to **reverse causality** (distractible people multitask more) and **third variables** (sleep loss, impulsivity)!",
+     "who": "method"
+    }
+   ]
+  },
+  {
+   "id": "socialai",
+   "title": "7.4 HL Tech: Social Media & AI Ethics",
+   "short": "7.4 Social Media & AI",
+   "card": true,
+   "start": 415.243,
+   "end": 508.111,
+   "lines": [
+    {
+     "id": "orben",
+     "start": 417.043,
+     "end": 437.053,
+     "cap": "**Method:** **Twenge et al. (2018)** backed the **displacement hypothesis** (screens crowding out sleep and contact). Yet **Orben & Przybylski's (2019)** **Specification Curve Analysis** (**N = 355,358** UK/US teens, cutting analytical **Bias**) found digital tech explained just **~0.4%** of well-being variance — roughly **eating potatoes**, dwarfed by bullying and sleep!",
+     "who": "method"
+    },
+    {
+     "id": "r2math",
+     "start": 437.333,
+     "end": 456.384,
+     "cap": "**Maya:** Effect-size math! At **N = 300,000**, **p < 0.001** is trivial. Square **r = −0.06**: **R² = (−0.06)² = 0.0036 = 0.36%** variance — **99.64%** lies elsewhere! Split **statistical** from **practical significance**!",
+     "who": "maya12"
+    },
+    {
+     "id": "verduyn",
+     "start": 456.664,
+     "end": 469.848,
+     "cap": "**Schema:** Total 'screen hours' is a **Measurement** flaw! **Verduyn et al. (2015)** showed **passive scrolling** lowers mood via **upward social comparison** and envy, while **active messaging** sustains close connectedness!",
+     "who": "schema"
+    },
+    {
+     "id": "suler",
+     "start": 470.128,
+     "end": 483.013,
+     "cap": "**Dr Bose:** **Suler's (2004) Online Disinhibition Effect** — from **anonymity, invisibility, and asynchronicity** — lowers restraints, fueling both **benign disinhibition** (empathic peer support) and **toxic disinhibition** (cyberbullying)!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "algo",
+     "start": 483.293,
+     "end": 494.045,
+     "cap": "**Synapse:** Recommender algorithms reward high-arousal **moral outrage**, creating **algorithmic echo chambers** that amplify **confirmation bias** and polarization!",
+     "who": "synapse"
+    },
+    {
+     "id": "aieth",
+     "start": 494.325,
+     "end": 507.211,
+     "cap": "**Dr Bose:** **AI Ethical Responsibility**: models and therapy chatbots trained on **WEIRD datasets** reproduce demographic **Bias** (higher error rates on darker skin tones, missing emic idioms), threaten **privacy**, and risk **cognitive deskilling**!",
+     "who": "dr_bose"
+    }
+   ]
+  },
+  {
+   "id": "synthesis",
+   "title": "7.5 HL Synthesis: 3×3×6 & M-E-C-S",
+   "short": "7.5 HL Synthesis",
+   "card": true,
+   "start": 508.111,
+   "end": 602.877,
+   "lines": [
+    {
+     "id": "matrix",
+     "start": 509.911,
+     "end": 526.273,
+     "cap": "**Dr Bose:** Top-band HL essays weave the **3 × 3 × 6 Architecture**: **3 HL Extensions** (Culture, Motivation, Technology) × **3 Approaches** (Biological, Cognitive, Sociocultural) × **6 Core Concepts** (**Bias, Causality, Change, Measurement, Perspective, Responsibility**)!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "owlapp",
+     "start": 526.553,
+     "end": 547.119,
+     "cap": "**Maya:** Dissect my **120-day** owl app! **Bio:** VTA–NAc **+RPE** mystery chests and 'wanting' > 'liking'. **Cog:** controlling streak risking **overjustification** plus **Ward** salience. **Culture:** **IOAM** leaderboards vs **SOAM** peer duty — via **Causality, Responsibility, and Change**!",
+     "who": "maya12"
+    },
+    {
+     "id": "twocases",
+     "start": 547.399,
+     "end": 562.844,
+     "cap": "**Synapse:** Two more syntheses! **AI Chatbots:** HPA stress tracking + offloading + **WEIRD bias** missing emic distress (**Bias, Measurement, Responsibility**). **Remote Learning:** sleep displacement + **Ophir** switching + **Power Distance** shaping help-seeking (**Perspective, Measurement, Causality**)!",
+     "who": "synapse"
+    },
+    {
+     "id": "temporal",
+     "start": 563.124,
+     "end": 579.764,
+     "cap": "**Method:** Banning **2027 collaborative tablets** via a **2011 desktop Facebook study** fails **Change** (temporal validity) and **Measurement** (passive scrolling ≠ active learning — **Verduyn, 2015**). Balanced **Responsibility** targets distracting phones (**Ward, 2017**)!",
+     "who": "method"
+    },
+    {
+     "id": "mecs",
+     "start": 580.044,
+     "end": 593.74,
+     "cap": "**Schema:** Build every HL paragraph with **M–E–C–S**: **M**echanism → **E**vidence (named study and design) → **C**oncept Critique (1–2 Core Concepts) → **S**ynthesis Link (bridge to a second Extension or Approach)!",
+     "who": "schema"
+    },
+    {
+     "id": "nobuzz",
+     "start": 594.02,
+     "end": 601.977,
+     "cap": "**Dr Bose:** Never name-drop \"this shows Bias\"! Name **which** bias — imposed-etic measurement or WEIRD AI data — and trace **how** it alters conclusions!",
+     "who": "dr_bose"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 602.877,
+   "end": 693.575,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 604.677,
+     "end": 608.752,
+     "cap": "**Dr Bose:** Four Higher Level memory hooks and six examiner traps — lock these in.",
+     "who": "dr_bose"
+    },
+    {
+     "id": "hooks",
+     "start": 609.032,
+     "end": 623.091,
+     "cap": "**Maya:** **W–E–I–R–D** (**96% vs 12%**, 8×)! **I–E–D** (**Imposed → Emic → Derived**)! **C–A–R** (**Competence, Autonomy, Relatedness**)! **M–E–C–S** (**Mechanism, Evidence, Concept, Synthesis**)!",
+     "who": "maya12"
+    },
+    {
+     "id": "t1",
+     "start": 623.371,
+     "end": 635.531,
+     "cap": "**Method:** Trap 1: saying 'WEIRD means strange' or committing the **ecological fallacy**! Unpack all five WEIRD letters, split **imposed vs derived etic**, and never stereotype individuals from national averages!",
+     "who": "method"
+    },
+    {
+     "id": "t2",
+     "start": 635.811,
+     "end": 645.261,
+     "cap": "**Synapse:** Trap 2: calling dopamine a 'pleasure hormone'! It's a **neurotransmitter** for **RPE** (+burst, 0 flat, −dip — **Schultz, 1997**) and **'wanting'** (**Berridge, 1998**), distinct from opioid **'liking'**!",
+     "who": "synapse"
+    },
+    {
+     "id": "t3",
+     "start": 645.541,
+     "end": 660.453,
+     "cap": "**Schema:** Trap 3: saying ALL rewards kill intrinsic drive, or equating **Autonomy** with working alone! Overjustification hits **expected, tangible, controlling** rewards (**Lepper, 1973**); Autonomy means **volitional endorsement** (**Iyengar, 1999**)!",
+     "who": "schema"
+    },
+    {
+     "id": "t4",
+     "start": 660.733,
+     "end": 669.757,
+     "cap": "**Method:** Trap 4: treating **Ophir (2009)** or **Twenge (2018)** as causal, or skipping replications! Flag correlational designs (**Causality**), and pair **Sparrow** with **Camerer (2018)** and **Dweck** with **Sisk (2018)**!",
+     "who": "method"
+    },
+    {
+     "id": "t5",
+     "start": 670.037,
+     "end": 683.136,
+     "cap": "**Dr Bose:** Trap 5: treating 'screen time' as one construct or confusing **p < 0.001** with huge impact! Convert **r** to **R²** (**Orben, 2019**: **~0.4%**) and split **passive vs active** (**Verduyn, 2015**)!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "t6",
+     "start": 683.416,
+     "end": 692.675,
+     "cap": "**Maya:** Trap 6: isolating Culture, Motivation, or Technology, or dropping concept buzzwords! Integrate all three approaches via **M–E–C–S**!",
+     "who": "maya12"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 693.575,
+   "end": 827.799,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 695.375,
+     "end": 700.025,
+     "cap": "**Maya:** Five rapid HL questions! Say each answer before the timer ring closes.",
+     "who": "maya12"
+    },
+    {
+     "id": "q1",
+     "start": 700.305,
+     "end": 706.023,
+     "cap": "**Method:** Question 1: A journal issue totals **600** participants, with **540** from WEIRD nations. What **percentage** are **non-WEIRD**?",
+     "who": "method"
+    },
+    {
+     "id": "a1",
+     "start": 710.303,
+     "end": 716.575,
+     "cap": "**Method:** **600 − 540 = 60** non-WEIRD → **(60 ÷ 600) × 100 = 10%** non-WEIRD!",
+     "who": "method"
+    },
+    {
+     "id": "q2",
+     "start": 716.855,
+     "end": 724.663,
+     "cap": "**Synapse:** Question 2: Under **Schultz (1997)**, how does dopamine fire when an **expected** reward is **omitted** — and does dopamine drive **'wanting'** or **'liking'**?",
+     "who": "synapse"
+    },
+    {
+     "id": "a2",
+     "start": 728.943,
+     "end": 737.369,
+     "cap": "**Synapse:** Firing **dips below baseline** (**−RPE**)! And dopamine drives **'wanting'**, NOT opioid **'liking'** (**Berridge & Robinson, 1998**)!",
+     "who": "synapse"
+    },
+    {
+     "id": "q3",
+     "start": 737.649,
+     "end": 747.996,
+     "cap": "**Schema:** Question 3: Free-choice puzzle time fell from **50** to **35 min** after expected cash stopped. Find the **percentage drop** and the **three overjustification conditions**!",
+     "who": "schema"
+    },
+    {
+     "id": "a3",
+     "start": 752.276,
+     "end": 760.895,
+     "cap": "**Maya:** **(15 ÷ 50) × 100 = 30% drop**! Overjustification hits **expected, tangible, controlling** rewards (**Lepper, 1973**)!",
+     "who": "maya12"
+    },
+    {
+     "id": "q4",
+     "start": 761.175,
+     "end": 770.135,
+     "cap": "**Method:** Question 4: Latency rises from **400 ms** single-task to **496 ms** switching. Find the **percentage cost** and why **Ophir (2009)** can't prove causation!",
+     "who": "method"
+    },
+    {
+     "id": "a4",
+     "start": 774.415,
+     "end": 782.223,
+     "cap": "**Method:** **96 ÷ 400 × 100 = 24% cost**! **Ophir** is **correlational / quasi-experimental** — open to **reverse causality** and **third variables**!",
+     "who": "method"
+    },
+    {
+     "id": "q5",
+     "start": 782.503,
+     "end": 792.38,
+     "cap": "**Dr Bose:** Question 5: An AI chatbot trained only on US college transcripts misreads East Asian somatic distress. Name the lead **Core Concept** — and unpack **M–E–C–S**!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "a5",
+     "start": 796.66,
+     "end": 803.188,
+     "cap": "**Dr Bose:** **Bias** (WEIRD training-data bias)! And **M–E–C–S** = **Mechanism, Evidence, Concept Critique, Synthesis**!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "outro",
+     "start": 803.468,
+     "end": 810.572,
+     "cap": "**Dr Bose:** Outstanding HL synthesis! Open **Practise** for drills, flashcards, and AI-marked IB HL Paper 1 and Paper 3 questions!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "sting1",
+     "start": 810.852,
+     "end": 816.975,
+     "cap": "**Synapse:** Five out of five, Maya — zero dopamine myths! Did you actually silence your **11:30 PM** streak owl?",
+     "who": "synapse"
+    },
+    {
+     "id": "sting2",
+     "start": 817.255,
+     "end": 826.599,
+     "cap": "**Maya:** Alerts off, phone in the hallway, choosing my own goals for pure Competence and Autonomy — see you in **Topic 8: HL Paper 3 & Data Analysis**!",
+     "who": "maya12"
+    }
+   ]
+  }
+ ],
+ "total": 827.799
+}

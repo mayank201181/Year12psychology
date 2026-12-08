@@ -1,0 +1,517 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Conditioned to Cram",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 81.785,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.261,
+     "cap": "IB Psych Seminar P1, Singapore. FA2027 Context 4 opens with **Topic 6: Learning and Cognition** (SL & HL).",
+     "who": "narr"
+    },
+    {
+     "id": "maya1",
+     "start": 9.541,
+     "end": 23.6,
+     "cap": "**Maya:** Dr Bose, mock hack! Silencing my loud study alarm is \"negative punishment\", rereading **four times** guarantees **78%** recall next week, and a **100%-confident** witness can't misremember broken glass!",
+     "who": "maya12"
+    },
+    {
+     "id": "bose1",
+     "start": 23.88,
+     "end": 32.904,
+     "cap": "**Dr Bose:** Three classic Context 4 traps in ten seconds, Maya — FA2027 unites Biological, Cognitive, and Sociocultural lenses with all **6 Core Concepts**.",
+     "who": "dr_bose"
+    },
+    {
+     "id": "method1",
+     "start": 33.184,
+     "end": 44.171,
+     "cap": "**Method:** First, removing an alarm to **increase** studying is **negative reinforcement**, NEVER punishment — and unpredictable **variable-ratio (VR)** loot boxes hook harder than fixed rewards!",
+     "who": "method"
+    },
+    {
+     "id": "schema1",
+     "start": 44.451,
+     "end": 56.952,
+     "cap": "**Schema:** Second, **Roediger & Karpicke (2006)** showed rereaders predicted **78%** yet dropped to **40%** after one week, while retrieval held **61%** — an **illusion of fluency**!",
+     "who": "schema"
+    },
+    {
+     "id": "synapse1",
+     "start": 57.232,
+     "end": 70.523,
+     "cap": "**Synapse:** Third, **Loftus & Palmer (1974)** proved confident witnesses falsely recall broken glass! Let's unpack conditioning, **LTP**, cognitive load, eyewitness memory, executive function, and contexts.",
+     "who": "synapse"
+    },
+    {
+     "id": "maya2",
+     "start": 70.803,
+     "end": 76.2,
+     "cap": "**Maya:** Muting the gacha alarm and grabbing blank flashcards — teach me how brains actually learn!",
+     "who": "maya12"
+    },
+    {
+     "id": "title",
+     "start": 76.48,
+     "end": 80.085,
+     "cap": "**NULL HYPOTHESIS** — Episode 6: Conditioned to Cram.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "classical",
+   "title": "6.1 Classical Conditioning & Bio Limits",
+   "short": "6.1 Classical",
+   "card": true,
+   "start": 81.785,
+   "end": 158.928,
+   "lines": [
+    {
+     "id": "pavlov",
+     "start": 83.585,
+     "end": 98.753,
+     "cap": "**Dr Bose:** **Classical conditioning** (**Pavlov, 1927**) pairs a **neutral stimulus (NS)** — an exam chime — before an **unconditioned stimulus (UCS)** sparking a natural **unconditioned response (UCR)**. Repeated pairings make it a **conditioned stimulus (CS)** triggering an involuntary **conditioned response (CR)**!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "dynamics",
+     "start": 99.033,
+     "end": 114.671,
+     "cap": "**Schema:** Playing the CS alone causes **extinction** — **new inhibitory learning**, NOT erasure, proven when the CR briefly revives after rest (**spontaneous recovery**). Similar cues trigger **stimulus generalization**; exact cues trigger **discrimination**.",
+     "who": "schema"
+    },
+    {
+     "id": "oncology",
+     "start": 114.951,
+     "end": 131.356,
+     "cap": "**Maya:** Clinical example! **20–30%** of chemo patients get anticipatory nausea: drug = **UCS**, nausea = **UCR**, clinic lemon disinfectant = **CS**, waiting-room nausea = **CR**, and home lemon soap = **generalization**!",
+     "who": "maya12"
+    },
+    {
+     "id": "albert",
+     "start": 131.636,
+     "end": 144.82,
+     "cap": "**Method:** **Watson & Rayner (1920)** conditioned 11-month-old **\"Little Albert\"** to fear a white rat via a steel-bar bang (UCS), generalizing to a rabbit and fur coat — breaching **Responsibility** (harm, withdrawal, deconditioning) and **Measurement** (single-case bias).",
+     "who": "method"
+    },
+    {
+     "id": "garcia",
+     "start": 145.1,
+     "end": 158.028,
+     "cap": "**Synapse:** Biology sets limits! **Garcia & Koelling (1966)** showed rats swiftly learned **conditioned taste aversion** (sweet water → radiation nausea hours later) yet NOT light/noise → nausea — Seligman's **biological preparedness**!",
+     "who": "synapse"
+    }
+   ]
+  },
+  {
+   "id": "operant",
+   "title": "6.2 Operant & Observational Learning",
+   "short": "6.2 Operant & Social",
+   "card": true,
+   "start": 158.928,
+   "end": 246.652,
+   "lines": [
+    {
+     "id": "quadrant",
+     "start": 160.728,
+     "end": 180.099,
+     "cap": "**Dr Bose:** **Operant conditioning** (**Skinner, 1938**; Thorndike's **Law of Effect**) shapes **voluntary** behaviour. Check **direction first** (↑ **reinforcement**, ↓ **punishment**), then **operation** (+ add, − remove): praise = **+reinf**; silencing an alarm = **−reinf**; speeding fine = **+punish**; losing phone = **−punish**!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "schedules",
+     "start": 180.379,
+     "end": 196.4,
+     "cap": "**Method:** Complex skills grow by **shaping** (successive approximations). Schedules: **FR-10** yields high rates with pauses; **Variable-Ratio (VR)** — loot boxes or **VR-6** badges — gives the **steepest rate** and **highest extinction resistance**; **FI** Friday quizzes make a **scalloped curve**; **VI** pop quizzes stay steady!",
+     "who": "method"
+    },
+    {
+     "id": "hlover",
+     "start": 196.68,
+     "end": 211.208,
+     "cap": "**Schema:** **HL Motivation:** **Deci & Ryan's Self-Determination Theory** and **Lepper et al. (1973)** warn of **overjustification**: expected rewards for fun tasks crowd out autonomy, cutting intrinsic motivation once rewards end!",
+     "who": "schema"
+    },
+    {
+     "id": "bandura",
+     "start": 211.488,
+     "end": 230.069,
+     "cap": "**Maya:** **Bandura, Ross & Ross (1961)** showed kids imitate aggressive **Bobo doll** models without direct reward, and **1963** showed **vicarious reinforcement**. Social Cognitive Theory uses **ARRM**: **Attention, Retention, Reproduction, Motivation** plus **self-efficacy**!",
+     "who": "maya12"
+    },
+    {
+     "id": "mirror",
+     "start": 230.349,
+     "end": 245.752,
+     "cap": "**Synapse:** **Rizzolatti et al. (1996)** found macaque premotor **F5 mirror neurons** firing when grasping and watching, echoed by human fMRI (**Iacoboni**). Yet fMRI voxels average millions of neurons — reducing human culture to macaque cells is biological reductionism!",
+     "who": "synapse"
+    }
+   ]
+  },
+  {
+   "id": "ltpload",
+   "title": "6.3 LTP, Cognitive Load & Retrieval",
+   "short": "6.3 LTP & Cog Load",
+   "card": true,
+   "start": 246.652,
+   "end": 346.944,
+   "lines": [
+    {
+     "id": "ltp",
+     "start": 248.452,
+     "end": 266.991,
+     "cap": "**Synapse:** **Hebb (1949)** proposed \"neurons that fire together wire together\". **Bliss & Lømo (1973)** observed hippocampal **LTP**: **glutamate** opens **AMPA** (**Na⁺** depolarization), expelling **Mg²⁺** from **NMDA**; **Ca²⁺** activates **CaMKII**, inserting extra **AMPA** receptors and growing spines!",
+     "who": "synapse"
+    },
+    {
+     "id": "sleep",
+     "start": 267.271,
+     "end": 280.689,
+     "cap": "**Dr Bose:** Fragile LTP traces consolidate during **slow-wave sleep (SWS)** via replay into neocortical schemas (**Diekelmann & Born, 2010**). Rodent slice studies need **3Rs Responsibility** and human imaging convergence.",
+     "who": "dr_bose"
+    },
+    {
+     "id": "clt",
+     "start": 280.969,
+     "end": 299.999,
+     "cap": "**Schema:** **Working memory** holds **4 ± 1 chunks** (**Cowan, 2001**). **Sweller's (1988) Cognitive Load Theory** budgets **I–E–G**: **Intrinsic** + **Extraneous** (clutter, alerts) + **Germane** (schema growth) ≤ **WM limit**. Use **Paivio's Dual Coding** (integrated visuals + narration) to cut **extraneous** load!",
+     "who": "schema"
+    },
+    {
+     "id": "testing",
+     "start": 300.279,
+     "end": 317.217,
+     "cap": "**Method:** In **Roediger & Karpicke (2006)**, rereading (**SSSS**) edged out testing (**STTT**) at **5 minutes** (**83%** vs **71%**), breeding an **illusion of fluency** — yet at **1 week**, **SSSS** plunged to **40%** while **STTT** held **61%** (**21 pp** / **52.5%** relative gain)!",
+     "who": "method"
+    },
+    {
+     "id": "mathgain",
+     "start": 317.497,
+     "end": 329.807,
+     "cap": "**Maya:** Quant check! If rereading gets **40%** and retrieval gets **62%**, **absolute gain = 22 pp**, while **relative gain = (22 ÷ 40) × 100 = 55%**!",
+     "who": "maya12"
+    },
+    {
+     "id": "spacing",
+     "start": 330.087,
+     "end": 346.044,
+     "cap": "**Schema:** **Spaced repetition** (**Cepeda et al., 2006**) beats cramming via fresh LTP and sleep cycles. And **Chase & Simon (1973)** showed chess masters crushed novices on **real** boards via LTM schemas, yet dropped near novices on **random** boards!",
+     "who": "schema"
+    }
+   ]
+  },
+  {
+   "id": "eyewitness",
+   "title": "6.4 Eyewitness Memory & Reform",
+   "short": "6.4 Eyewitness",
+   "card": true,
+   "start": 346.944,
+   "end": 444.439,
+   "lines": [
+    {
+     "id": "loftus1",
+     "start": 348.744,
+     "end": 372.445,
+     "cap": "**Schema:** **Bartlett (1932)** proved memory is **reconstructive**. In **Loftus & Palmer (1974)** Exp 1 (**45** students), verbs shifted speed from **31.8 mph** (\"contacted\") to **40.8 mph** (\"smashed\"). In Exp 2 (**150** students, 1 week later), **32%** (\"smashed\") falsely recalled **broken glass** vs **14%** (\"hit\") and **12%** (control)!",
+     "who": "schema"
+    },
+    {
+     "id": "mall",
+     "start": 372.725,
+     "end": 388.619,
+     "cap": "**Method:** **Loftus & Pickrell (1995)** implanted \"lost in the mall\" in **25% (6 of 24)** adults — demanding debriefing **Responsibility**. Math: **28/80 (35%)** vs **10/80 (12.5%)** yields **Relative Risk = 35 ÷ 12.5 = 2.8×**!",
+     "who": "method"
+    },
+    {
+     "id": "yuille",
+     "start": 388.899,
+     "end": 404.472,
+     "cap": "**Dr Bose:** Balance **Measurement**! Loftus has high **internal**, low **ecological validity**. In a real Canadian gun-shop shooting, **Yuille & Cutshall (1986)** found **79–84%** accuracy across **13** witnesses **4–5 months later** despite misleading questions!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "encoding",
+     "start": 404.752,
+     "end": 423.675,
+     "cap": "**Synapse:** **Encoding** fails early! **Weapon focus** (**Loftus, Loftus & Messo, 1987**) cut lineup accuracy from **38.9%** (cheque) to **11.1%** (gun) via **Easterbrook's** narrowing. Extreme **cortisol** impairs encoding (**Deffenbacher et al., 2004**, **27** studies). **Own-race bias** (**Meissner & Brigham, 2001**, **39** studies, ~**5,000** people) brings **1.40×** own-race hits and **1.56×** cross-race false alarms!",
+     "who": "synapse"
+    },
+    {
+     "id": "ci",
+     "start": 423.955,
+     "end": 443.539,
+     "cap": "**Dr Bose:** Witness errors drove ~**two-thirds** of early US DNA wrongful convictions. **Fisher & Geiselman's (1992) Cognitive Interview** (**C–R–R–C**: **Context, Report all, Reverse order, Change view**) yields **35–41% more correct details** (**Köhnken et al., 1999**, **55** studies) — paired with **double-blind sequential lineups**!",
+     "who": "dr_bose"
+    }
+   ]
+  },
+  {
+   "id": "thinking",
+   "title": "6.5 Problem Solving & Executive Control",
+   "short": "6.5 Problem Solving",
+   "card": true,
+   "start": 444.439,
+   "end": 524.76,
+   "lines": [
+    {
+     "id": "algheur",
+     "start": 446.239,
+     "end": 459.401,
+     "cap": "**Schema:** Problem solvers weigh **algorithms** (step-by-step accuracy, high WM cost) against **heuristics** (fast rules like means–ends analysis, working backward, or analogy — efficient, yet fallible).",
+     "who": "schema"
+    },
+    {
+     "id": "fixedness",
+     "start": 459.681,
+     "end": 474.615,
+     "cap": "**Dr Bose:** In **Duncker's (1945)** candle problem (**Adamson, 1952**), a tack-filled box succeeded only **41%** — vs **86%** when tacks sat beside the empty box! Seeing \"box = container\" creates **functional fixedness**; emptying it sparks Gestalt **insight** and **incubation**.",
+     "who": "dr_bose"
+    },
+    {
+     "id": "einstellung",
+     "start": 474.895,
+     "end": 493.561,
+     "cap": "**Maya:** Separate **functional fixedness** (rigid **object** use) from **mental set / Einstellung** (rigid **formula** reuse)! In **Luchins (1942)**, five **B − A − 2C** jar trials blinded **> 80%** of solvers to an easy **A − C** shortcut — vs **< 5%** of controls!",
+     "who": "maya12"
+    },
+    {
+     "id": "miyake",
+     "start": 493.841,
+     "end": 510.289,
+     "cap": "**Synapse:** Breaking habits needs prefrontal **Executive Function**! **Miyake et al. (2000)** mapped **I–F–U**: **Inhibitory control** (**Stroop** / Go–No-Go), **Cognitive flexibility** (**WCST** perseverative errors), and **WM updating** (**n-back** / backward digit span).",
+     "who": "synapse"
+    },
+    {
+     "id": "stroop",
+     "start": 510.569,
+     "end": 523.86,
+     "cap": "**Method:** Stroop **Measurement** math: congruent (\"GREEN\" in green) = **600 ms**; incongruent (\"GREEN\" in red) = **780 ms**. **Interference = 780 − 600 = 180 ms** — a **30%** slowdown indexing inhibitory control!",
+     "who": "method"
+    }
+   ]
+  },
+  {
+   "id": "contexts",
+   "title": "6.6 SES, Stereotype & Bilingual Contexts",
+   "short": "6.6 Social Contexts",
+   "card": true,
+   "start": 524.76,
+   "end": 601.943,
+   "lines": [
+    {
+     "id": "ses",
+     "start": 526.56,
+     "end": 544.672,
+     "cap": "**Synapse:** **Farah et al. (2006)** and **Noble et al. (2015)** found low **SES** hits language and prefrontal/hippocampal systems via **chronic HPA cortisol**, iron/iodine gaps (**Grantham-McGregor**), and crowded noise. **Causality:** modifiable environment, NOT genetic determinism — **Abecedarian** enrichment and income support prove neurocognitive **Change**!",
+     "who": "synapse"
+    },
+    {
+     "id": "stereotype",
+     "start": 544.952,
+     "end": 562.36,
+     "cap": "**Schema:** Under **stereotype threat** (**Steele & Aronson, 1995; Schmader & Johns, 2003**), fearing you will confirm a negative stereotype triggers anxious self-monitoring that hijacks **working memory** — though field meta-analyses find smaller, context-sensitive effects.",
+     "who": "schema"
+    },
+    {
+     "id": "bilingual",
+     "start": 562.64,
+     "end": 579.109,
+     "cap": "**Dr Bose:** **HL Debate — Bilingual Executive Control!** **Bialystok et al. (2004, 2009)** proposed language switching trains domain-general EF. Yet **Paap & Greenberg (2013)** failed to replicate across Simon, Flanker, and Stroop, exposing **task impurity**!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "lehtonen",
+     "start": 579.389,
+     "end": 601.043,
+     "cap": "**Method:** **Lehtonen et al.'s (2018)** **152-study** meta-analysis settled **Bias** and **Causality**: correcting **publication bias** (\"file-drawer effect\") and **SES/immigrant confounds** cut the advantage to **Hedges' g ≈ 0**! At **HL**, weigh **Cohen's d** (0.2 small, 0.5 medium, 0.8 large) — separating Singapore's multilingualism from SES!",
+     "who": "method"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 601.943,
+   "end": 690.933,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 603.743,
+     "end": 608.415,
+     "cap": "**Dr Bose:** Four Topic 6 memory hooks and six high-yield examiner traps — lock these in.",
+     "who": "dr_bose"
+    },
+    {
+     "id": "hooks",
+     "start": 608.695,
+     "end": 620.257,
+     "cap": "**Maya:** **ARRM** (Bandura)! **I–E–G** (Cognitive Load)! **C–R–R–C** (Cognitive Interview)! And **I–F–U** (Miyake's Executive Function triad)!",
+     "who": "maya12"
+    },
+    {
+     "id": "t1",
+     "start": 620.537,
+     "end": 631.609,
+     "cap": "**Method:** Trap 1: calling **negative reinforcement** a punishment! Check behaviour direction first: **reinforcement** ALWAYS increases behaviour (removing an aversive alarm); **punishment** decreases it!",
+     "who": "method"
+    },
+    {
+     "id": "t2",
+     "start": 631.889,
+     "end": 643.964,
+     "cap": "**Synapse:** Trap 2: saying **extinction** erases classical learning — **spontaneous recovery** proves new inhibitory learning! Always pair **UCR** with **UCS**, and **CR** with **CS**.",
+     "who": "synapse"
+    },
+    {
+     "id": "t3",
+     "start": 644.244,
+     "end": 656.319,
+     "cap": "**Schema:** Trap 3: aiming for **zero** cognitive load — cut **extraneous** load to expand **germane** growth! Never confuse **percentage points** (22 pp) with **relative gain** (55%).",
+     "who": "schema"
+    },
+    {
+     "id": "t4",
+     "start": 656.599,
+     "end": 668.14,
+     "cap": "**Dr Bose:** Trap 4: citing **Loftus & Palmer** Exp 1 without **Exp 2's** broken glass (**32% vs 14% vs 12%**) — and balance lab videos with **Yuille & Cutshall (1986)**!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "t5",
+     "start": 668.42,
+     "end": 678.809,
+     "cap": "**Maya:** Trap 5: mixing **functional fixedness** (**Duncker**: object) with **Einstellung** (**Luchins**: formula), or confusing **FI** (clock time) with **FR** (response count)!",
+     "who": "maya12"
+    },
+    {
+     "id": "t6",
+     "start": 679.089,
+     "end": 690.033,
+     "cap": "**Method:** Trap 6: treating low-**SES** EF gaps as genetic determinism, or at **HL** citing **Bialystok** without **Lehtonen et al.'s (2018)** **publication-bias** audit!",
+     "who": "method"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 690.933,
+   "end": 840.069,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 692.733,
+     "end": 698.109,
+     "cap": "**Maya:** Five rapid Topic 6 questions! Say each answer out loud before the timer closes.",
+     "who": "maya12"
+    },
+    {
+     "id": "q1",
+     "start": 698.389,
+     "end": 707.776,
+     "cap": "**Method:** Question 1: Silencing an alarm strengthens waking up fast, while unannounced pop quizzes arrive after unpredictable days. Name the **operant quadrant** and **schedule**!",
+     "who": "method"
+    },
+    {
+     "id": "a1",
+     "start": 712.056,
+     "end": 719.587,
+     "cap": "**Method:** **Negative reinforcement** (removes aversive alarm → ↑ behaviour) and **Variable-Interval (VI)** (unpredictable time)!",
+     "who": "method"
+    },
+    {
+     "id": "q2",
+     "start": 719.867,
+     "end": 729.872,
+     "cap": "**Schema:** Question 2: Massed rereaders recall **32%** after one week while spaced testers recall **48%**. Calculate the **relative percentage improvement**!",
+     "who": "schema"
+    },
+    {
+     "id": "a2",
+     "start": 734.152,
+     "end": 743.56,
+     "cap": "**Maya:** **(48 − 32) ÷ 32 × 100 = 16 ÷ 32 × 100 = 50%** relative improvement — driven by retrieval practice and LTP!",
+     "who": "maya12"
+    },
+    {
+     "id": "q3",
+     "start": 743.84,
+     "end": 752.139,
+     "cap": "**Dr Bose:** Question 3: Which **Cognitive Interview** pillar disrupts schema script-filling by recalling backward — and which field study counters Loftus's lab clips?",
+     "who": "dr_bose"
+    },
+    {
+     "id": "a3",
+     "start": 756.419,
+     "end": 765.421,
+     "cap": "**Dr Bose:** **Reverse order** (Fisher & Geiselman, 1992), and **Yuille & Cutshall (1986)** (**79–84%** accuracy among 13 shooting witnesses)!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "q4",
+     "start": 765.701,
+     "end": 776.176,
+     "cap": "**Synapse:** Question 4: Congruent Stroop reaction time is **520 ms** and incongruent is **695 ms**. Find the **Stroop interference** and the **Miyake EF component**!",
+     "who": "synapse"
+    },
+    {
+     "id": "a4",
+     "start": 780.456,
+     "end": 789.203,
+     "cap": "**Synapse:** **695 − 520 = 175 ms**, operationalizing prefrontal **inhibitory control**!",
+     "who": "synapse"
+    },
+    {
+     "id": "q5",
+     "start": 789.483,
+     "end": 799.851,
+     "cap": "**Method:** Question 5 (HL): What methodological bias in **Lehtonen et al. (2018)** inflated early bilingual EF claims while null replications went unpublished?",
+     "who": "method"
+    },
+    {
+     "id": "a5",
+     "start": 804.131,
+     "end": 812.6,
+     "cap": "**Schema:** **Publication bias** (the **file-drawer effect**), reducing the bias-corrected domain-general effect to **Hedges' g ≈ 0**!",
+     "who": "schema"
+    },
+    {
+     "id": "outro",
+     "start": 812.88,
+     "end": 819.963,
+     "cap": "**Dr Bose:** Sharp three-approach synthesis. Open **Practise** for drills, flashcards, and AI-marked IB Learning and Cognition questions!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "sting1",
+     "start": 820.243,
+     "end": 828.093,
+     "cap": "**Method:** Five out of five, Maya! Negative reinforcement nailed, spaced retrieval live, broken glass audited — officially Context 4 ready!",
+     "who": "method"
+    },
+    {
+     "id": "sting2",
+     "start": 828.373,
+     "end": 838.869,
+     "cap": "**Maya:** Wait — my study alarm just buzzed, I solved one flashcard to silence it, and my brain didn't call it punishment! See you in **Topic 7: HL Extensions**!",
+     "who": "maya12"
+    }
+   ]
+  }
+ ],
+ "total": 840.069
+}

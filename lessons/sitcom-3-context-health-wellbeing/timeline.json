@@ -1,0 +1,566 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Sticky Label",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 62.82,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 8.579,
+     "cap": "IB Psych Seminar P1, Singapore. Episode 3: **Context 1 — Health and Well-being** (SL & HL).",
+     "who": "narr"
+    },
+    {
+     "id": "maya1",
+     "start": 8.859,
+     "end": 21.979,
+     "cap": "**Maya:** Dr Bose! App one said **MDD**, app two said **GAD**, one serotonin gene causes it since SSRIs work, and exam colds are adrenal-cortex adrenaline!",
+     "who": "maya12"
+    },
+    {
+     "id": "bose1",
+     "start": 22.259,
+     "end": 25.779,
+     "cap": "**Dr Bose:** Three **biomedical reductionism** traps in ten seconds, Maya.",
+     "who": "dr_bose"
+    },
+    {
+     "id": "synapse1",
+     "start": 26.059,
+     "end": 36.213,
+     "cap": "**Synapse:** Unlike a narrow **biomedical model**, **Engel's (1977) Biopsychosocial Model** links **biological**, **cognitive**, and **sociocultural** factors!",
+     "who": "synapse"
+    },
+    {
+     "id": "schema1",
+     "start": 36.493,
+     "end": 45.347,
+     "cap": "**Schema:** Today: diagnosis bias, **diathesis–stress**, **SSRIs vs CBT**, community care, stress immunity, addiction, and health promotion.",
+     "who": "schema"
+    },
+    {
+     "id": "method1",
+     "start": 45.627,
+     "end": 53.904,
+     "cap": "**Method:** Audited via all **6 Core Concepts** (**Bias, Causality, Change, Measurement, Perspective, Responsibility**), tagging **SL** and **HL**!",
+     "who": "method"
+    },
+    {
+     "id": "maya2",
+     "start": 54.184,
+     "end": 57.384,
+     "cap": "**Maya:** Deleting both apps — biopsychosocial mode on!",
+     "who": "maya12"
+    },
+    {
+     "id": "title",
+     "start": 57.664,
+     "end": 61.12,
+     "cap": "**NULL HYPOTHESIS** — Episode 3: The Sticky Label.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "diagnosis",
+   "title": "3.1 Diagnosis, Reliability & Validity",
+   "short": "3.1 Diagnosis & Bias",
+   "card": true,
+   "start": 62.82,
+   "end": 181.312,
+   "lines": [
+    {
+     "id": "nobio",
+     "start": 64.62,
+     "end": 77.932,
+     "cap": "**Dr Bose:** One 17-year-old reports fatigue, stomach aches, and poor sleep: Clinician A says **MDD**, B says **GAD**, an East Asian doctor notes **neurasthenia**. Unlike an X-ray, mental disorders have **no objective biomarker**!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "manuals",
+     "start": 78.212,
+     "end": 93.188,
+     "cap": "**Schema:** **DSM-5-TR (2022, APA)** covers mental disorders with a **Cultural Formulation Interview (CFI)**; **ICD-11 (WHO, 2022)** covers physical and mental health globally with **dimensional specifiers** and **Gaming Disorder**.",
+     "who": "schema"
+    },
+    {
+     "id": "relval",
+     "start": 93.468,
+     "end": 112.348,
+     "cap": "**Method:** **Reliability** is consistency (**inter-rater**, **test–retest**); **validity** is accuracy (**construct**, **concurrent**, **predictive**). **HL:** **Cohen's kappa (κ)** adjusts for chance (**≥ 0.60** substantial; MDD **0.28** vs PTSD **0.67**). Reliability is **necessary, never sufficient**, for validity!",
+     "who": "method"
+    },
+    {
+     "id": "overlap",
+     "start": 112.628,
+     "end": 127.817,
+     "cap": "**Maya:** Agreeing on **52 of 80** youths gives **65%** concordance. Splits reflect **symptom overlap** (insomnia, fatigue) and **comorbidity** (over **50%** with MDD also meet anxiety criteria)!",
+     "who": "maya12"
+    },
+    {
+     "id": "rosenhan",
+     "start": 128.097,
+     "end": 147.596,
+     "cap": "**Dr Bose:** **Rosenhan (1973)** (\"On being sane in insane places\"): **8** sane pseudopatients entered **12** US hospitals claiming \"empty, hollow, thud\", then acted normally. Averaging **19 days** (range **7–52**), all left with **\"schizophrenia in remission\"**, notes logged as \"writing behaviour\" — and a warned hospital later suspected **41 of 193** real patients when **zero** fakes came!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "rosecrit",
+     "start": 147.876,
+     "end": 158.521,
+     "cap": "**Method:** Critique Rosenhan: outdated **DSM-II** (low temporal validity), deception, and **Cahalan (2019)** found record discrepancies — yet **diagnostic overshadowing** and **self-stigma** persist.",
+     "who": "method"
+    },
+    {
+     "id": "culture",
+     "start": 158.801,
+     "end": 180.412,
+     "cap": "**Schema:** **HL Culture:** Western **etic** labels risk **category fallacy** (**Kleinman, 1977**). **Kleinman (1982)** found **87%** of Chinese **shenjing shuairuo** patients met DSM MDD criteria yet felt somatic pain, not guilt! DSM-5-TR **Cultural Concepts** (ataque de nervios, khyâl cap, hikikomori) and the **CFI** restore an **emic** lens.",
+     "who": "schema"
+    }
+   ]
+  },
+  {
+   "id": "aetiology",
+   "title": "3.2 Biopsychosocial Aetiology of Disorders",
+   "short": "3.2 Aetiology",
+   "card": true,
+   "start": 181.312,
+   "end": 287.9,
+   "lines": [
+    {
+     "id": "diathesis",
+     "start": 183.112,
+     "end": 191.688,
+     "cap": "**Dr Bose:** **Aetiology** means causal origins. Reject **reductionism**: **diathesis–stress** shows predisposition (**diathesis**) × **stressors** − **protective buffers** crossing the clinical threshold!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "twins",
+     "start": 191.968,
+     "end": 207.84,
+     "cap": "**Synapse:** **Kendler et al. (2006)** (**42,161** Swedish twins) found **~38%** MDD heritability (**42%** women, **29%** men). At **44%** MZ vs **20%** DZ concordance, **56%** of MZ pairs are **discordant** — watch **equal environments** too!",
+     "who": "synapse"
+    },
+    {
+     "id": "caspi",
+     "start": 208.12,
+     "end": 223.011,
+     "cap": "**Method:** **Caspi et al. (2003)** (**847** New Zealanders) linked short **5-HTTLPR** to MDD after **4+** stressors (**33% vs 17%**). Yet **Culverhouse (2018, N > 38,000)** and **Border (2019, N > 62,000)** failed to replicate it: MDD is **polygenic**!",
+     "who": "method"
+    },
+    {
+     "id": "serotonin",
+     "start": 223.291,
+     "end": 240.613,
+     "cap": "**Synapse:** **Moncrieff et al. (2022)** found no simple low-serotonin cause — saying SSRIs prove it is the **treatment–aetiology fallacy**! Modern models stress **BDNF** neuroplasticity, **HPA cortisol**, and in anxiety: overactive **amygdala**, weaker **vmPFC**, and **GABA**.",
+     "who": "synapse"
+    },
+    {
+     "id": "beck",
+     "start": 240.893,
+     "end": 253.843,
+     "cap": "**Schema:** **Beck (1967, 1976)**: **depressogenic schemas** drive distortions and **Beck's Negative Triad** (**Self, World, Future**). **Seligman (1975)** and **Abramson (1978)** added **internal, stable, global** helplessness attributions.",
+     "who": "schema"
+    },
+    {
+     "id": "alloy",
+     "start": 254.123,
+     "end": 268.864,
+     "cap": "**Method:** Solving **bidirectional causality**, **Alloy et al. (1999)** tracked non-depressed students for **2.5 years**: **17%** high-risk vs **1%** low-risk developed first MDD! In anxiety, threat bias, **Clark's panic model**, and **negative-reinforcement** avoidance sustain fear.",
+     "who": "method"
+    },
+    {
+     "id": "brown",
+     "start": 269.144,
+     "end": 287.0,
+     "cap": "**Dr Bose:** **Brown & Harris (1978)** (**458** London women): **C–M–3–U** (**no Confiding bond, lost Mother < 11, 3+ kids, Unemployed**) + **provoking agent** gave working-class women ~**4×** MDD risk (1970s London limits). **Ryder (2008)** showed Changsha **somatic** vs Toronto **affective** distress.",
+     "who": "dr_bose"
+    }
+   ]
+  },
+  {
+   "id": "treatments",
+   "title": "3.3 Biomedical (SSRI) vs CBT & Combined",
+   "short": "3.3 SSRI vs CBT",
+   "card": true,
+   "start": 287.9,
+   "end": 383.712,
+   "lines": [
+    {
+     "id": "clinsig",
+     "start": 289.7,
+     "end": 303.567,
+     "cap": "**Method:** In an RCT (**N = 2,000**), SSRIs cut **HAM-D** by **10** vs **8** placebo (**p < 0.01**). Large samples inflate **statistical significance**; **clinical significance** demands real relief (**≥ 3 points**)!",
+     "who": "method"
+    },
+    {
+     "id": "ssri",
+     "start": 303.847,
+     "end": 319.505,
+     "cap": "**Synapse:** **SSRIs** (fluoxetine, sertraline) block presynaptic **SERT** reuptake (functional agonists!). Relief takes **2–6 weeks** via receptor adaptation, **BDNF** neuroplasticity, and positive appraisal shifts (**Harmer, 2009**).",
+     "who": "synapse"
+    },
+    {
+     "id": "kirsch",
+     "start": 319.785,
+     "end": 341.396,
+     "cap": "**Method:** **Kirsch (2008)** added unpublished FDA trials (**publication bias**): mild–moderate gaps missed clinical significance, peaking in **very severe** MDD. **Cipriani (2018)** (**522 RCTs**, **N = 116,477**) found all **21** drugs beat placebo (OR **1.37–2.13**). Weigh side effects, **active-placebo unblinding**, and relapse!",
+     "who": "method"
+    },
+    {
+     "id": "cbt",
+     "start": 341.676,
+     "end": 353.793,
+     "cap": "**Schema:** Beck's **CBT** (**12–20 weeks**) combines **cognitive restructuring** (thought records and **behavioural experiments**) with **behavioural activation** in depression, or **graded exposure** in anxiety!",
+     "who": "schema"
+    },
+    {
+     "id": "relapse",
+     "start": 354.073,
+     "end": 370.692,
+     "cap": "**Dr Bose:** **Elkin (1989, N = 250)** showed CBT, **IPT**, and imipramine matched (**common factors**). **DeRubeis** & **Hollon (2005)** showed CBT matched SSRIs in severe MDD and halved relapse (**31% vs 76%**) via durable skills — though literacy load and Western **Bias** limit access.",
+     "who": "dr_bose"
+    },
+    {
+     "id": "combined",
+     "start": 370.972,
+     "end": 382.812,
+     "cap": "**Synapse:** **Cuijpers et al. (2014)** showed **combined therapy (CBT + SSRI)** outperformed either alone in severe and chronic MDD — medication eases distress so CBT skills stick!",
+     "who": "synapse"
+    }
+   ]
+  },
+  {
+   "id": "community",
+   "title": "3.4 Culturally Adapted & Community Care",
+   "short": "3.4 Community Care",
+   "card": true,
+   "start": 383.712,
+   "end": 450.529,
+   "lines": [
+    {
+     "id": "gap",
+     "start": 385.512,
+     "end": 394.365,
+     "cap": "**Dr Bose:** Over **75%** needing care in low- and middle-income countries receive none — language, cost, and stigma make equity a core ethical **Responsibility**.",
+     "who": "dr_bose"
+    },
+    {
+     "id": "griner",
+     "start": 394.645,
+     "end": 409.707,
+     "cap": "**Schema:** **Griner & Smith (2006)** (**76 studies**, **N = 25,225**) showed **culturally adapted therapy** beat unadapted care (**d = 0.45**). **HL:** Embed local language, family norms, and **emic** idioms — NOT literal translation!",
+     "who": "schema"
+    },
+    {
+     "id": "bench",
+     "start": 409.987,
+     "end": 423.704,
+     "cap": "**Method:** **Chibanda et al. (2016)** ran Zimbabwe's **Friendship Bench** RCT (**N = 573**): trained lay \"grandmothers\" gave **6** problem-solving sessions using Shona **kufungisisa** (\"thinking too much\"), cutting 6-month caseness to **14% vs 50%**!",
+     "who": "method"
+    },
+    {
+     "id": "nnt",
+     "start": 423.984,
+     "end": 438.533,
+     "cap": "**Maya:** Remission **68% vs 28%**: **ARR = 0.40** → **NNT = 1 ÷ 0.40 = 2.5** (≈ **3** patients) vs an SSRI at **52% vs 42%** (**NNT = 10**)!",
+     "who": "maya12"
+    },
+    {
+     "id": "digital",
+     "start": 438.813,
+     "end": 449.629,
+     "cap": "**Synapse:** **HL Tech:** Guided **iCBT** and Singapore's **CHAT** youth hubs cut stigma — whereas unguided commercial apps suffer high dropout and **data-privacy Responsibility** risks!",
+     "who": "synapse"
+    }
+   ]
+  },
+  {
+   "id": "stress",
+   "title": "3.5 Stress Pathways, Immunity & Coping",
+   "short": "3.5 Stress & Coping",
+   "card": true,
+   "start": 450.529,
+   "end": 525.392,
+   "lines": [
+    {
+     "id": "acute",
+     "start": 452.329,
+     "end": 459.604,
+     "cap": "**Dr Bose:** A **90-second** road scare saves you, whereas **two years** of caregiving slows healing — chronic stress builds toxic **allostatic load** (wear-and-tear)!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "dual",
+     "start": 459.884,
+     "end": 476.695,
+     "cap": "**Synapse:** Fast neural **SAM**: Hypothalamus → **Adrenal Medulla** → **adrenaline** (fight-or-flight). Slow hormonal **HPA Axis**: **CRH** → Pituitary **ACTH** → **Adrenal Cortex** → **cortisol** — chronic cortisol suppresses immunity and hippocampal dendrites (**Sapolsky**)!",
+     "who": "synapse"
+    },
+    {
+     "id": "pni1",
+     "start": 476.975,
+     "end": 486.489,
+     "cap": "**Method:** **Psychoneuroimmunology** links stress to immunity! **Kiecolt-Glaser (1984)** (**75** med students): **NK cells** plunged in finals — steepest in high-**loneliness** students!",
+     "who": "method"
+    },
+    {
+     "id": "pni2",
+     "start": 486.769,
+     "end": 503.153,
+     "cap": "**Maya:** **Kiecolt-Glaser (1995)** (**3.5 mm** biopsies, **13** caregivers vs **13** controls): **48.7 vs 39.3 days** (**23.9%**, ~**24% longer**) with lower **IL-1β**. **Causality:** caregiving isn't randomised, so sleep or diet may confound!",
+     "who": "maya12"
+    },
+    {
+     "id": "taylor",
+     "start": 503.433,
+     "end": 510.324,
+     "cap": "**Dr Bose:** **Taylor et al. (2000)** flagged **androcentric Bias** in male-heavy studies and proposed **tend-and-befriend** (**oxytocin** + social affiliation)!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "lazarus",
+     "start": 510.604,
+     "end": 524.492,
+     "cap": "**Schema:** **Lazarus & Folkman (1984)**: **Primary Appraisal** judges **threat** vs **challenge**; **Secondary** checks coping resources. Use **problem-focused** coping when **controllable**, **emotion-focused** (mindfulness, acceptance) when **uncontrollable**!",
+     "who": "schema"
+    }
+   ]
+  },
+  {
+   "id": "addiction",
+   "title": "3.6 Addiction & Health Promotion",
+   "short": "3.6 Addiction & HBM",
+   "card": true,
+   "start": 525.392,
+   "end": 604.671,
+   "lines": [
+    {
+     "id": "dopamine",
+     "start": 527.192,
+     "end": 542.936,
+     "cap": "**Synapse:** Addiction hijacks **mesolimbic dopamine** (**VTA → nucleus accumbens**). **HL:** **Berridge & Robinson's Incentive Sensitization** splits cue-driven **\"wanting\"** from falling **\"liking\"** (**tolerance**), while **withdrawal** drives **negative reinforcement**!",
+     "who": "synapse"
+    },
+    {
+     "id": "cogtech",
+     "start": 543.216,
+     "end": 558.64,
+     "cap": "**Schema:** Cognitive & **HL Tech**: **classical cue reactivity**, weaker PFC control, and **abstinence violation** (one slip → relapse) — plus **variable-ratio schedules** in infinite-scroll apps and **ICD-11 Gaming Disorder**!",
+     "who": "schema"
+    },
+    {
+     "id": "hbm",
+     "start": 558.92,
+     "end": 570.504,
+     "cap": "**Method:** **Health Belief Model (Rosenstock, 1974)** — **SS–BB–CS**: **Susceptibility** + **Severity**, **Benefits − Barriers**, **Cues**, and **Self-Efficacy**. Good for vaccines; weak on habits, norms, and poverty!",
+     "who": "method"
+    },
+    {
+     "id": "tpb",
+     "start": 570.784,
+     "end": 581.664,
+     "cap": "**Dr Bose:** **Ajzen's (1991) Theory of Planned Behaviour (TPB)**: **Attitudes** + **Subjective Norms** + **PBC** → **Intention** → **Behaviour** — still facing the **intention–behaviour gap**!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "vaping",
+     "start": 581.944,
+     "end": 592.739,
+     "cap": "**Maya:** Fear posters fail for teen vaping due to low **susceptibility**, social **norms**, and dopamine — combine norm/self-efficacy workshops with flavour bans and taxes!",
+     "who": "maya12"
+    },
+    {
+     "id": "nudges",
+     "start": 593.019,
+     "end": 603.771,
+     "cap": "**Method:** Top **Responsibility**: combine **nudges** (**Thaler & Sunstein** — Singapore's A–D **Nutri-Grade** & Grade D ad bans) with **upstream taxes** and **smoke-free laws** to avoid **victim-blaming**!",
+     "who": "method"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 604.671,
+   "end": 676.915,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 606.471,
+     "end": 610.183,
+     "cap": "**Dr Bose:** Three Topic 3 memory hooks and six examiner traps — lock these in.",
+     "who": "dr_bose"
+    },
+    {
+     "id": "hooks",
+     "start": 610.463,
+     "end": 623.54,
+     "cap": "**Maya:** **C–M–3–U** (**Brown & Harris**)! **SAM** = Speed, Adrenaline, Medulla vs **HPA** = Hours, ACTH, Cortex Cortisol! And **SS–BB–CS** (**HBM**)!",
+     "who": "maya12"
+    },
+    {
+     "id": "t1",
+     "start": 623.82,
+     "end": 630.625,
+     "cap": "**Method:** Trap 1: claiming high **reliability** proves **validity** — consistent bias gives **High Reliability, Low Validity**!",
+     "who": "method"
+    },
+    {
+     "id": "t2",
+     "start": 630.905,
+     "end": 640.548,
+     "cap": "**Synapse:** Trap 2: citing **Caspi** or **Rosenhan** without **Border**, **DSM-II**, or **Cahalan** — or the **treatment–aetiology fallacy** (**Moncrieff, 2022**)!",
+     "who": "synapse"
+    },
+    {
+     "id": "t3",
+     "start": 640.828,
+     "end": 648.103,
+     "cap": "**Schema:** Trap 3: listing Bio, Cog, and Socio in silos instead of tracing **biopsychosocial interaction**!",
+     "who": "schema"
+    },
+    {
+     "id": "t4",
+     "start": 648.383,
+     "end": 658.431,
+     "cap": "**Dr Bose:** Trap 4: mixing **statistical** vs **clinical significance** (**NNT**), or saying **Kirsch** proved SSRIs are useless — balance with **Cipriani (2018)**!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "t5",
+     "start": 658.711,
+     "end": 666.775,
+     "cap": "**Synapse:** Trap 5: swapping **adrenal medulla** (SAM) with **adrenal cortex** (HPA), or calling **emotion-focused coping** always bad!",
+     "who": "synapse"
+    },
+    {
+     "id": "t6",
+     "start": 667.055,
+     "end": 676.015,
+     "cap": "**Maya:** Trap 6: relying on fear posters alone — never ignore the **intention–behaviour gap**, **structural policy**, or **HL emic** adaptation!",
+     "who": "maya12"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 676.915,
+   "end": 810.52,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 678.715,
+     "end": 683.045,
+     "cap": "**Maya:** Five rapid Topic 3 questions! Say each answer out loud before it appears.",
+     "who": "maya12"
+    },
+    {
+     "id": "q1",
+     "start": 683.325,
+     "end": 691.048,
+     "cap": "**Method:** Q1: Clinicians agree on **93 of 120** ICD-11 cases. Find concordance (%) — and does reliability prove **validity**?",
+     "who": "method"
+    },
+    {
+     "id": "a1",
+     "start": 695.328,
+     "end": 701.173,
+     "cap": "**Method:** **(93 ÷ 120) × 100 = 77.5%**! **NO** — consistent bias gives **High Reliability, Low Validity**!",
+     "who": "method"
+    },
+    {
+     "id": "q2",
+     "start": 701.453,
+     "end": 711.437,
+     "cap": "**Synapse:** Q2: GAD concordance is **36%** MZ vs **14%** DZ. What % of MZ pairs are **discordant** — and what did **Border (2019)** show?",
+     "who": "synapse"
+    },
+    {
+     "id": "a2",
+     "start": 715.717,
+     "end": 721.2,
+     "cap": "**Synapse:** **64%** MZ discordant, and **Border (2019)** refuted one 5-HTTLPR gene — MDD is **polygenic**!",
+     "who": "synapse"
+    },
+    {
+     "id": "q3",
+     "start": 721.48,
+     "end": 730.717,
+     "cap": "**Dr Bose:** Q3: Remission is **52%** SSRI vs **42%** placebo. Find **NNT** — and why did **Hollon (2005)** find lower CBT relapse (**31% vs 76%**)?",
+     "who": "dr_bose"
+    },
+    {
+     "id": "a3",
+     "start": 734.997,
+     "end": 741.973,
+     "cap": "**Dr Bose:** **ARR = 0.10** → **NNT = 10**! CBT halves relapse via durable **restructuring** and **activation** skills!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "q4",
+     "start": 742.253,
+     "end": 751.725,
+     "cap": "**Schema:** Q4: **NK cells** drop from **40** to **31**. Find **% decrease** — and which gland releases **cortisol** vs **adrenaline**?",
+     "who": "schema"
+    },
+    {
+     "id": "a4",
+     "start": 756.005,
+     "end": 764.603,
+     "cap": "**Maya:** **(9 ÷ 40) × 100 = 22.5%**! **Cortisol** = **adrenal cortex (HPA)**; **adrenaline** = **adrenal medulla (SAM)**!",
+     "who": "maya12"
+    },
+    {
+     "id": "q5",
+     "start": 764.883,
+     "end": 773.395,
+     "cap": "**Method:** Q5 (**HL**): Contrast **\"wanting\"** vs **\"liking\"** (**Berridge & Robinson**), and give two teen-vaping fixes beyond fear posters!",
+     "who": "method"
+    },
+    {
+     "id": "a5",
+     "start": 777.675,
+     "end": 784.544,
+     "cap": "**Dr Bose:** **\"Wanting\"** is dopamine craving while **\"liking\"** drops with tolerance; combine **norm/self-efficacy** workshops with **flavour bans** and **taxes**!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "outro",
+     "start": 784.824,
+     "end": 792.376,
+     "cap": "**Dr Bose:** Brilliant biopsychosocial synthesis. Open **Practise** for drills, flashcards, and AI-marked IB Paper 1 and Paper 2 questions!",
+     "who": "dr_bose"
+    },
+    {
+     "id": "sting1",
+     "start": 792.656,
+     "end": 800.443,
+     "cap": "**Synapse:** Five out of five, Maya! Zero reductionism, exact NNT math, and adrenal medulla separated from cortex!",
+     "who": "synapse"
+    },
+    {
+     "id": "sting2",
+     "start": 800.723,
+     "end": 809.32,
+     "cap": "**Maya:** Quiz apps deleted, pounding heart was fast **SAM adrenaline** — taking my biopsychosocial shield into **Topic 4: Human Development**!",
+     "who": "maya12"
+    }
+   ]
+  }
+ ],
+ "total": 810.52
+}
