@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Correlation Isn't Causation",
     "dek": "Maya cites a 45-student coffee survey as causal proof and plans covert mall filming for her FA2027 IA, so Dr Bose, Method, Schema and Synapse rebuild the 6 Core Concepts, 4 Class Practicals, validity vs reliability, ethics and Paper 2 C-E-I-M — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "BjLFSDYJO2Q"
   },
   "2-core-approaches": {
     "href": "/lessons/sitcom-2-core-approaches.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Three Lenses, One Brain",
     "dek": "Maya claims a single London taxi MRI proves driving grows brains, shouts $0.10 on the bat-and-ball puzzle, and declares war on Team Kandinsky — so Dr Bose, Synapse, Schema and Method unpack the Biological, Cognitive and Sociocultural approaches — nine scenes.",
     "minutes": 13,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "VwEE4tgOT_s"
   },
   "3-context-health-wellbeing": {
     "href": "/lessons/sitcom-3-context-health-wellbeing.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Sticky Label",
     "dek": "Maya gets conflicting MDD and GAD quiz labels, blames one low-serotonin gene, and swaps adrenaline with cortisol — so Dr Bose, Synapse, Schema and Method unpack diagnosis bias, biopsychosocial aetiology, SSRIs vs CBT, community care, stress immunity, addiction and health promotion — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "4sFwYz1wOPo"
   },
   "4-context-human-development": {
     "href": "/lessons/sitcom-4-context-human-development.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Pruning Paradox",
     "dek": "Maya panics that synaptic pruning shrinks intelligence, blames Japanese and German parenting for Strange Situation scores, and trusts a cross-sectional tablet headline — so Dr Bose, Synapse, Schema and Method rebuild brain maturation, Piaget vs Vygotsky, attachment, identity, resilience, developmental designs and child ethics — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "k3Cq-LVc9Dk"
   },
   "5-context-human-relationships": {
     "href": "/lessons/sitcom-5-context-human-relationships.html",
@@ -49,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Five-to-One Rule",
     "dek": "Maya treats Human Relationships as an optional Paper 2 topic, claims oxytocin scans dictate love, blames crowds for real-life apathy, and expects shared lunches to erase rivalry — so Dr Bose, Synapse, Schema and Method rebuild attraction, Gottman's 5:1 ratio, Rusbult, Duck, Hamilton's Rule, bystanderism, prejudice and Allport's Contact Hypothesis — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "4VIFBjFR8o8"
   },
   "6-context-learning-cognition": {
     "href": "/lessons/sitcom-6-context-learning-cognition.html",
@@ -57,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Conditioned to Cram",
     "dek": "Maya calls silencing a study alarm negative punishment, rereads her notes four times expecting 78% recall, and trusts a 100%-confident eyewitness on broken glass — so Dr Bose, Synapse, Schema and Method rebuild classical and operant conditioning, LTP, cognitive load, spaced retrieval, eyewitness distortion, executive function and the bilingualism debate — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "NiC97rF2jrI"
   },
   "7-hl-extensions": {
     "href": "/lessons/sitcom-7-hl-extensions.html",
@@ -65,7 +72,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The 120-Day Streak",
     "dek": "Maya calls her 120-day streak pure dopamine pleasure, panics over a p below 0.001 phone headline, and treats Western labs as universal, so Dr Bose, Synapse, Schema and Method unpack Culture, Motivation, Technology and the 3x3x6 HL Synthesis — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "qASpa_Kx_fk"
   },
   "8-hl-paper3-data-analysis": {
     "href": "/lessons/sitcom-8-hl-paper3-data-analysis.html",
@@ -73,6 +81,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The 132-Minute Outlier",
     "dek": "Maya falls for a skewed 40-minute study-app headline, calls p = 0.008 99.2% proof, and writes generic small-sample boilerplate, so Dr Bose, Method, Schema and Synapse dissect FA2027 HL Paper 3 descriptive stats, p-values, Cohen's d, qualitative coding and source-packet synthesis — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "XscqOlkzhjY"
   }
 };
